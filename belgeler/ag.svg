@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 514" width="1110" height="514" role="img" aria-labelledby="title desc">
+<title id="title">AVUL 0.1 • Ders 000</title>
+<desc id="desc">Üç boyutlu ağda 27 hücre ve 54 komşu bağlantı var. Dört turkuaz girişten gelen işaretler turuncu merkeze iletiliyor.</desc>
+<rect width="1110" height="514" rx="26" fill="#0d2130"/>
+<path d="M539 56V458" stroke="#2a4050" stroke-width="2"/>
+<g stroke-linecap="round">
+<path d="M231 306L344 338" stroke="#375569" stroke-width="2.2"/>
+<path d="M231 306L157 360" stroke="#388c92" stroke-width="2.7"/>
+<path d="M231 306L231 171" stroke="#375569" stroke-width="2.2"/>
+<path d="M344 338L457 370" stroke="#375569" stroke-width="2.2"/>
+<path d="M344 338L270 392" stroke="#375569" stroke-width="2.2"/>
+<path d="M344 338L344 203" stroke="#375569" stroke-width="2.2"/>
+<path d="M457 370L383 424" stroke="#388c92" stroke-width="2.7"/>
+<path d="M457 370L457 235" stroke="#375569" stroke-width="2.2"/>
+<path d="M157 360L270 392" stroke="#388c92" stroke-width="2.7"/>
+<path d="M157 360L83 414" stroke="#388c92" stroke-width="2.7"/>
+<path d="M157 360L157 225" stroke="#388c92" stroke-width="2.7"/>
+<path d="M270 392L383 424" stroke="#388c92" stroke-width="2.7"/>
+<path d="M270 392L196 446" stroke="#375569" stroke-width="2.2"/>
+<path d="M383 424L309 478" stroke="#388c92" stroke-width="2.7"/>
+<path d="M383 424L383 289" stroke="#388c92" stroke-width="2.7"/>
+<path d="M83 414L196 446" stroke="#375569" stroke-width="2.2"/>
+<path d="M83 414L83 279" stroke="#375569" stroke-width="2.2"/>
+<path d="M196 446L309 478" stroke="#375569" stroke-width="2.2"/>
+<path d="M196 446L196 311" stroke="#375569" stroke-width="2.2"/>
+<path d="M309 478L309 343" stroke="#375569" stroke-width="2.2"/>
+<path d="M231 171L344 203" stroke="#375569" stroke-width="2.2"/>
+<path d="M231 171L157 225" stroke="#375569" stroke-width="2.2"/>
+<path d="M231 171L231 36" stroke="#375569" stroke-width="2.2"/>
+<path d="M344 203L457 235" stroke="#375569" stroke-width="2.2"/>
+<path d="M344 203L344 68" stroke="#388c92" stroke-width="2.7"/>
+<path d="M457 235L383 289" stroke="#375569" stroke-width="2.2"/>
+<path d="M457 235L457 100" stroke="#375569" stroke-width="2.2"/>
+<path d="M157 225L83 279" stroke="#375569" stroke-width="2.2"/>
+<path d="M157 225L157 90" stroke="#375569" stroke-width="2.2"/>
+<path d="M383 289L309 343" stroke="#375569" stroke-width="2.2"/>
+<path d="M383 289L383 154" stroke="#375569" stroke-width="2.2"/>
+<path d="M83 279L196 311" stroke="#375569" stroke-width="2.2"/>
+<path d="M83 279L83 144" stroke="#375569" stroke-width="2.2"/>
+<path d="M196 311L309 343" stroke="#375569" stroke-width="2.2"/>
+<path d="M196 311L196 176" stroke="#388c92" stroke-width="2.7"/>
+<path d="M309 343L309 208" stroke="#375569" stroke-width="2.2"/>
+<path d="M231 36L344 68" stroke="#388c92" stroke-width="2.7"/>
+<path d="M231 36L157 90" stroke="#375569" stroke-width="2.2"/>
+<path d="M344 68L457 100" stroke="#388c92" stroke-width="2.7"/>
+<path d="M344 68L270 122" stroke="#388c92" stroke-width="2.7"/>
+<path d="M457 100L383 154" stroke="#375569" stroke-width="2.2"/>
+<path d="M157 90L270 122" stroke="#375569" stroke-width="2.2"/>
+<path d="M157 90L83 144" stroke="#375569" stroke-width="2.2"/>
+<path d="M270 122L383 154" stroke="#375569" stroke-width="2.2"/>
+<path d="M270 122L196 176" stroke="#388c92" stroke-width="2.7"/>
+<path d="M383 154L309 208" stroke="#375569" stroke-width="2.2"/>
+<path d="M83 144L196 176" stroke="#388c92" stroke-width="2.7"/>
+<path d="M196 176L309 208" stroke="#388c92" stroke-width="2.7"/>
+<path d="M270 392L270 257" stroke="#edbc70" stroke-width="3.4"/>
+<path d="M344 203L270 257" stroke="#edbc70" stroke-width="3.4"/>
+<path d="M157 225L270 257" stroke="#edbc70" stroke-width="3.4"/>
+<path d="M270 257L383 289" stroke="#edbc70" stroke-width="3.4"/>
+<path d="M270 257L196 311" stroke="#edbc70" stroke-width="3.4"/>
+<path d="M270 257L270 122" stroke="#edbc70" stroke-width="3.4"/>
+<circle cx="231" cy="306" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="344" cy="338" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="457" cy="370" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="157" cy="360" r="20" fill="#4de3c0" fill-opacity="0.16"/>
+<circle cx="157" cy="360" r="12" fill="#4de3c0" stroke="#0d2130" stroke-width="3"/>
+<circle cx="270" cy="392" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="383" cy="424" r="20" fill="#4de3c0" fill-opacity="0.16"/>
+<circle cx="383" cy="424" r="12" fill="#4de3c0" stroke="#0d2130" stroke-width="3"/>
+<circle cx="83" cy="414" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="196" cy="446" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="309" cy="478" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="231" cy="171" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="344" cy="203" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="457" cy="235" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="157" cy="225" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="270" cy="257" r="24" fill="#ffbf65" fill-opacity="0.16"/>
+<circle cx="270" cy="257" r="16" fill="#ffbf65" stroke="#0d2130" stroke-width="3"/>
+<circle cx="383" cy="289" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="83" cy="279" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="196" cy="311" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="309" cy="343" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="231" cy="36" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="344" cy="68" r="20" fill="#4de3c0" fill-opacity="0.16"/>
+<circle cx="344" cy="68" r="12" fill="#4de3c0" stroke="#0d2130" stroke-width="3"/>
+<circle cx="457" cy="100" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="157" cy="90" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="270" cy="122" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="383" cy="154" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="83" cy="144" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+<circle cx="196" cy="176" r="20" fill="#4de3c0" fill-opacity="0.16"/>
+<circle cx="196" cy="176" r="12" fill="#4de3c0" stroke="#0d2130" stroke-width="3"/>
+<circle cx="309" cy="208" r="6" fill="#aac4d4" stroke="#0d2130" stroke-width="3"/>
+</g><g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="596" y="81" font-weight="bold" fill="#62e2c2" font-size="21" letter-spacing="3">AVUL 0.1   /   DERS 000</text>
+<g font-size="45" font-weight="bold" fill="#f3f8fa">
+<text x="593" y="160">Önce deneyim,</text>
+<text x="593" y="214">sonra dil.</text>
+</g>
+<path d="M595 253H1044" stroke="#375569" stroke-width="2"/>
+<circle cx="605" cy="303" r="8" fill="#4de3c0"/><text x="634" y="312" fill="#dce9ef" font-size="26">4 yönden algı</text>
+<circle cx="605" cy="359" r="8" fill="#ffbf65"/><text x="634" y="368" fill="#dce9ef" font-size="26">1 merkezde karar</text>
+<circle cx="605" cy="415" r="8" fill="#aac4d4"/><text x="634" y="424" fill="#dce9ef" font-size="26">27 hücre  ·  54 bağlantı</text>
+</g></svg>
