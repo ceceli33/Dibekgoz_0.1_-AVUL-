@@ -2,7 +2,9 @@
 
 [Colab’da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/001/AVUL_001.ipynb) · [Kod](secici.py) · [Önceki ders](../000/SONUC.md)
 
-**R1 · Tam koşu bekleniyor.** CPU yeterli. Tek hücreyi çalıştır. Varsayılan kayıt açık. Drive izni verirsen her çalışma AVUL/001 altında yeni bir klasöre özet ve ayrıntılı JSON yazar. Kapalıysa özet indirilir. Defter GitHub’a yazmaz. Yerel çalışma için depoyu indirip bu dizinde Python 3.10+ ve NumPy ile `python3 secici.py --out sonuc.json` komutunu kullan. Ayrı prova tohumu için `--quick` ekle.
+**R1 · Tam koşu doğrulandı.** [Sonuç raporu](SONUC.md) · [Kimliksiz ölçümler](sonuc.json) · [Yayılım denetimi](denetim.py)
+
+ CPU yeterli. Tek hücreyi çalıştır. Varsayılan kayıt açık. Drive izni verirsen her çalışma AVUL/001 altında yeni bir klasöre özet ve ayrıntılı JSON yazar. Kapalıysa özet indirilir. Defter GitHub’a yazmaz. Yerel çalışma için depoyu indirip bu dizinde Python 3.10+ ve NumPy ile `python3 secici.py --out sonuc.json` komutunu kullan. Ayrı prova tohumu için `--quick` ekle.
 
 ## A · Hangi hatıraya inanmalı?
 

@@ -1,20 +1,53 @@
 # Dibekgöz 0.1 · AVUL
+**Deneyimden öğrenen, ihtiyacına göre karar veren küçük bir yapay zekâ**  
+Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy · CPU
 
-![AVUL ağı. Turkuaz girişler dört yönü, turuncu hücre karar merkezini gösterir.](belgeler/ag.svg)
+**Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
 
-**Bir makine, herhangi bir sözcük öğrenmeden önce neye ihtiyacı olduğunu ve hangi davranışın buna iyi geldiğini öğrenebilir mi?**
+**Bugünkü yanıt.** Ajan, iki görüntüden hangisine güveneceğini bedensel geri bildirimle öğrendi. Su kararlarında %90,58 doğruluğa ulaştı. Aynı bellek kuralıyla küpsüz model %91,44 aldı ve 9,3 kat hızlıydı. Ayrı bir yayılım deneyinde 3B ağ, olaylar üç boyutlu komşulukları izlediğinde ve az sayıda noktadan yayıldığında avantaj sağladı.
 
-AVUL, Mustafa Akbaş’ın sıfırdan geliştirdiği bir araştırma projesidir. Uzun vadeli hedef, yaşadıklarını hatırlayan ve bunlar üzerine Türkçe konuşabilen küçük bir sistem yetiştirmek. İlk sürüm yalnızca görür, bir iz tutar ve seçim yapar. Transformer, Qwen, hazır ağırlık, metin verisi veya GPU kullanmaz.
+[001’i Colab’da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/001/AVUL_001.ipynb) · [001 raporu](deneyler/001/SONUC.md) · [Ölçümler](deneyler/001/sonuc.json) · [Kod](deneyler/001/secici.py) · [Akademik arka plan](belgeler/ARASTIRMA.md)
 
-[**Colab’da ilk dersi aç**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/000/AVUL_000.ipynb) · [Deney raporu](deneyler/000/SONUC.md) · [Ön araştırma ve mimari](belgeler/ARASTIRMA.md) · [Kaynak kodu](deneyler/000/avul.py)
+## Bir bakışta araştırma programı
 
-## Güncel çalışma · Ders 001
+| Aşama | Soru | Kanıt ve karar |
+|---|---|---|
+| [000 · İlk seçim](deneyler/000/SONUC.md) | İhtiyaç değişince aynı anıdan farklı yön seçilebilir mi? | 6.111 / 6.144 doğru. İz silinince %25. Tüm küpe göre süre %33,9 kısaldı. Düz model daha hızlıydı. |
+| [001 A · Seçici hafıza](deneyler/001/SONUC.md) | Yeni görüntüye ne zaman güvenmeli? | Yanıltıcı görüntüde %91,31 koruma, gerçek taşınmada %89,84 güncelleme. Bellek eşiği geçti. 3B üstünlük eşiği geçmedi. |
+| [001 B · Bağlantılar](deneyler/001/SONUC.md#yayilim) | Hangi ağ yerel yayılımı öngörüyor? | Bir kaynak ve bir adımda kısmen bozulmuş 3B dünyada küp, 2B dünyada düzlem önde. Burada öğrenme yok. |
+| 002 · Öneri | Uygun bağlantıları ajan kendi deneyiminden seçebilir mi? | Henüz çalıştırılmadı. Sabit ağlar ve öğrenen bağlantılar aynı bütçede karşılaştırılacak. |
+| Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
-[**Seçici hafızayı Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/001/AVUL_001.ipynb) · [Deney planı ve 3B araştırması](deneyler/001/README.md)
+**Kapsam.** AVUL bugün sayısal işaretleri algılayıp dört yönden birini seçer. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
 
-Suyun yeri gerçekten değişti mi, yoksa gördüğüm ikinci görüntü yanıltıcı mı? 001, önce bu kararı sonra farklı ağlarda yerel yayılımı sınar. Tam Colab sonucu bekleniyor.
+## Mimari ve öğrenilen kısım
 
-## İlk ders · Bir kez gör, iki farklı karar ver
+![27 hücre, 54 bağlantı, turkuaz algı girişleri ve turuncu merkez](belgeler/ag.svg)
+
+Dört yönden sekizer sayı gelir. 3 × 3 × 3 küpte sabit ağırlıklı hücreler dört tur komşularıyla bilgi alışverişi yapar. Merkezdeki 32 sayılık izden her eylemin açlığa ve susuzluğa etkisini tahmin eden 264 katsayı öğrenilir. Denge merkezi bu iki etkiyi mevcut ihtiyaçlarla ağırlıklandırır. Küpsüz kontrol aynı 32 giriş sayısını doğrudan okur.
+
+001’de her iki görüntü de işlenir. Altı ek katsayı, gürültülü bir işaretten hangi görüntüye güvenileceğini öğrenir. **Bellek seçimi öğrenilir. Hücrelerin hesaplanıp hesaplanmayacağını belirleyen kural sabittir.** Gövde dondurulduğu için eski görevin korunması kendiliğinden unutmayı önleme kanıtı sayılmaz.
+
+![Su kararlarında öğrenilmiş seçim ve dört kontrol](belgeler/hafiza.svg)
+
+## Üç boyutun katkısı
+
+Aşağıdaki panel farklı bir deneydir. Her ağda 64 hücre, hücre başına altı komşu ve 192 bağlantı vardır. Soru, bir olayın hangi noktalara yayılacağını tahmin etmektir. F1, kaçırılan ve yanlış seçilen noktaları birlikte değerlendirir.
+
+![Kısmen bozulan bir dünyada kendi komşuluğuna uygun ağın F1 puanı daha yüksek](belgeler/komsuluk.svg)
+
+Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19’una ulaşıldı. Her yeri seçen basit kontrol bile 0,996 F1 aldı. Yoğun koşuldaki yüksek puan, geometrinin yararını göstermiyor. Elektrik tüketimi ölçülmedi.
+
+## Araştırmayı devralacak kişi veya model için
+
+1. Önce [001 planını](deneyler/001/README.md), [sonuçları](deneyler/001/SONUC.md) ve [denetimi](deneyler/001/denetim.py) oku. 000’ın çekirdeği [avul.py](deneyler/000/avul.py), 001’in öğrenme ve yayılım kodu [secici.py](deneyler/001/secici.py). 001 bağımsız bir ağırlık dosyasına ihtiyaç duymaz.
+2. **002 için önerilen ilk deney** aynı kaynakların zaman içinde yer değiştirdiği üç ortam kurmak. Bağlantıları doğrudan göstermeden 3B, 2B ve karışık geçişleri deneyimden tahmin ettir. Bir öğrencinin bağlantı tercihlerini ortam değişince güncelleyip güncelleyemediğini ölç.
+3. Sabit küpü, düzlemi, karışık ağı ve küpsüz modeli koru. Öğrenen yönlendirmeyi eşit örnek ve bağlantı bütçesinde karşılaştır. Seyrek ve yoğun olayları ayır. Her noktayı seçme kontrolünü, eski beceriyi, yanlış alarmı, süreyi ve belleği kaydet. Yeni doğrulama tohumlarını ve eşikleri sonuçlardan önce belirle.
+4. Her deneyi ayrı dizinde tut. Olumsuz sonuçları da kaydet. Özel arşivlerden yalnız kimliksiz ölçümleri yayımla. Üstteki tabloya son doğrulanmış kararı ve sıradaki soruyu yaz.
+
+## Ders 000 · Başlangıç deneyi
+
+[Colab 000](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/000/AVUL_000.ipynb) · [Rapor](deneyler/000/SONUC.md)
 
 Ajan dört yöndeki nesneleri kısa bir an görür. Keşif sırasında rastgele bir yöne uzanır ve yalnızca o seçimin bedeninde yaptığı değişimi hisseder. Nesnelerin adlarını ya da doğru yönü kimse söylemez. Sınavda görüntü kapandıktan sonra önce açlık, sonra aynı görüntü iziyle susuzluk sinyali verilir.
 
@@ -39,18 +72,7 @@ Ajan dört yöndeki nesneleri kısa bir an görür. Keşif sırasında rastgele 
 
 **Kararımız.** Gereksiz hesapları atlamak işe yaradı. Ancak sabit yollar daha hızlıydı. En iyi sonuç bu basit dünyada küpsüz modelden geldi. Üç boyutun üstünlüğü açık bir araştırma sorusu. Süreler tek CPU ortamında ölçüldü. Elektrik tüketimi ölçülmedi. [Altı karşılaştırma, bellek bedeli ve sınırlar](deneyler/000/SONUC.md)
 
-## Gelişim günlüğü
-
-| Ders | Öğrencinin karşılaştığı ihtiyaç | Durum |
-|---|---|---|
-| 000 · İlk seçim | Gördüğüm şey, şu anki ihtiyacıma iyi gelir mi? | [CPU pilotu tamamlandı](deneyler/000/sonuc.json) |
-| 001 · Araya giren olay | Son gördüğüm şey, önceki yararlı bilgiyi siliyor mu? | [Koşuya hazır](deneyler/001/README.md) |
-| Sonraki dersler | Yanlış beklentiyi düzeltmek, eski beceriyi korumak ve gerekirse yeni yol açmak | Araştırma hedefi |
-| İlk sözcükler | Bildiğim bir nesneyi başkasından nasıl isterim? | Uzun vadeli hedef |
-
-Bir sonraki dersin gerekçesi öğrencinin yaptığı hatadan çıkacak. İleride aynı bireyin gelişimini izlemek istiyoruz. Bu ilk deney her çalıştırmada yeni öğrenciler başlatır.
-
-## Bilgisayarda çalıştır
+## Ders 000’ı bilgisayarda çalıştır
 
 Python 3.10 veya üzeri ve NumPy yeterli. Aşağıdaki komutları deponun ana klasöründe çalıştır. Birinci komut yalnızca NumPy eksikse gerekir.
 
