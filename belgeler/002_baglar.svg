@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 496" font-family="DejaVu Sans,Arial,sans-serif" role="img" aria-labelledby="t d"><title id="t">Ağ, değişen bağlantı ihtiyacını izledi</title><desc id="d">64 hücre sabit  ·  Son dört turun ortalama etkin bağ sayısı  ·  8 başlangıç</desc>
+<rect x="0" y="0" width="1040" height="496" fill="#0d2232" rx="18"/>
+<text x="36" y="52" font-size="32" font-weight="700" fill="#f4f8fb" text-anchor="start">Ağ, değişen bağlantı ihtiyacını izledi</text>
+<text x="36" y="90" font-size="21" font-weight="400" fill="#b4cad8" text-anchor="start">64 hücre sabit  ·  Son dört turun ortalama etkin bağ sayısı  ·  8 başlangıç</text>
+<rect x="40" y="122" width="18" height="18" fill="#5edec1" rx="3"/>
+<text x="69" y="137" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="start">Budama + tek bağ belleği</text>
+<rect x="404" y="122" width="18" height="18" fill="#ffbf75" rx="3"/>
+<text x="433" y="137" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="start">Budamasız</text>
+<rect x="635" y="122" width="18" height="18" fill="#f4f8fb" rx="3"/>
+<text x="664" y="137" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="start">Gerçek hedef sayısı</text>
+<path d="M98 427 L1000 427" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="80" y="433" font-size="18" font-weight="400" fill="#b4cad8" text-anchor="end">0</text>
+<path d="M98 365.25 L1000 365.25" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="80" y="371.25" font-size="18" font-weight="400" fill="#b4cad8" text-anchor="end">250</text>
+<path d="M98 303.5 L1000 303.5" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="80" y="309.5" font-size="18" font-weight="400" fill="#b4cad8" text-anchor="end">500</text>
+<path d="M98 241.75 L1000 241.75" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="80" y="247.75" font-size="18" font-weight="400" fill="#b4cad8" text-anchor="end">750</text>
+<path d="M98 180 L1000 180" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="80" y="186" font-size="18" font-weight="400" fill="#b4cad8" text-anchor="end">1000</text>
+<rect x="118" y="332.19059375" width="44" height="94.80940625" fill="#5edec1" rx="3"/>
+<text x="140" y="322.19059375" font-size="20" font-weight="700" fill="#5edec1" text-anchor="middle">384</text>
+<rect x="178" y="332.121125" width="44" height="94.878875" fill="#ffbf75" rx="3"/>
+<text x="200" y="322.121125" font-size="20" font-weight="700" fill="#ffbf75" text-anchor="middle">384</text>
+<path d="M113 332.152 L227 332.152" stroke="#f4f8fb" stroke-width="3" fill="none"/>
+<text x="170" y="464" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">Küp</text>
+<rect x="268" y="329.898125" width="44" height="97.101875" fill="#5edec1" rx="3"/>
+<text x="290" y="319.898125" font-size="20" font-weight="700" fill="#5edec1" text-anchor="middle">393</text>
+<rect x="328" y="316.25909375000003" width="44" height="110.74090624999997" fill="#ffbf75" rx="3"/>
+<text x="350" y="306.25909375000003" font-size="20" font-weight="700" fill="#ffbf75" text-anchor="middle">448</text>
+<path d="M263 332.152 L377 332.152" stroke="#f4f8fb" stroke-width="3" fill="none"/>
+<text x="320" y="464" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">Gürültü</text>
+<rect x="418" y="395.2450625" width="44" height="31.754937499999983" fill="#5edec1" rx="3"/>
+<text x="440" y="385.2450625" font-size="20" font-weight="700" fill="#5edec1" text-anchor="middle">129</text>
+<rect x="478" y="313.50350000000003" width="44" height="113.49649999999997" fill="#ffbf75" rx="3"/>
+<text x="500" y="303.50350000000003" font-size="20" font-weight="700" fill="#ffbf75" text-anchor="middle">460</text>
+<path d="M413 395.384 L527 395.384" stroke="#f4f8fb" stroke-width="3" fill="none"/>
+<text x="470" y="464" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">Daralma</text>
+<rect x="568" y="332.059375" width="44" height="94.94062500000001" fill="#5edec1" rx="3"/>
+<text x="590" y="322.059375" font-size="20" font-weight="700" fill="#5edec1" text-anchor="middle">384</text>
+<rect x="628" y="243.6796875" width="44" height="183.3203125" fill="#ffbf75" rx="3"/>
+<text x="650" y="233.6796875" font-size="20" font-weight="700" fill="#ffbf75" text-anchor="middle">742</text>
+<path d="M563 332.152 L677 332.152" stroke="#f4f8fb" stroke-width="3" fill="none"/>
+<text x="620" y="464" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">Düzlem</text>
+<rect x="718" y="363.274" width="44" height="63.726" fill="#5edec1" rx="3"/>
+<text x="740" y="353.274" font-size="20" font-weight="700" fill="#5edec1" text-anchor="middle">258</text>
+<rect x="778" y="191.578125" width="44" height="235.421875" fill="#ffbf75" rx="3"/>
+<text x="800" y="181.578125" font-size="20" font-weight="700" fill="#ffbf75" text-anchor="middle">953</text>
+<path d="M713 363.76800000000003 L827 363.76800000000003" stroke="#f4f8fb" stroke-width="3" fill="none"/>
+<text x="770" y="464" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">Uzak</text>
+<rect x="868" y="332.00534375" width="44" height="94.99465624999999" fill="#5edec1" rx="3"/>
+<text x="890" y="322.00534375" font-size="20" font-weight="700" fill="#5edec1" text-anchor="middle">385</text>
+<rect x="928" y="191.392875" width="44" height="235.607125" fill="#ffbf75" rx="3"/>
+<text x="950" y="181.392875" font-size="20" font-weight="700" fill="#ffbf75" text-anchor="middle">954</text>
+<path d="M863 332.152 L977 332.152" stroke="#f4f8fb" stroke-width="3" fill="none"/>
+<text x="920" y="464" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">Dönüş</text>
+</svg>

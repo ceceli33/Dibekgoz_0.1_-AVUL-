@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" font-family="DejaVu Sans,Arial,sans-serif" role="img" aria-labelledby="t d"><title id="t">Geri çağırmanın etkisi ikinci turda görüldü</title><desc id="d">İlk küpe dönüş  ·  Her turdaki ortalama F1  ·  Yüksek değer daha iyi</desc>
+<rect x="0" y="0" width="1040" height="500" fill="#0d2232" rx="18"/>
+<text x="36" y="52" font-size="32" font-weight="700" fill="#f4f8fb" text-anchor="start">Geri çağırmanın etkisi ikinci turda görüldü</text>
+<text x="36" y="90" font-size="21" font-weight="400" fill="#b4cad8" text-anchor="start">İlk küpe dönüş  ·  Her turdaki ortalama F1  ·  Yüksek değer daha iyi</text>
+<rect x="42" y="122" width="18" height="18" fill="#5edec1" rx="3"/>
+<text x="71" y="137" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="start">6 grup</text>
+<rect x="233" y="122" width="18" height="18" fill="#88bdf8" rx="3"/>
+<text x="262" y="137" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="start">Basit kural</text>
+<rect x="460" y="122" width="18" height="18" fill="#ffbf75" rx="3"/>
+<text x="489" y="137" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="start">Tek bağ</text>
+<rect x="675" y="122" width="18" height="18" fill="#b4cad8" rx="3"/>
+<text x="704" y="137" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="start">Pasif arşiv</text>
+<path d="M104 427 L980 427" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="85" y="433" font-size="19" font-weight="400" fill="#b4cad8" text-anchor="end">0,00</text>
+<path d="M104 365.75 L980 365.75" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="85" y="371.75" font-size="19" font-weight="400" fill="#b4cad8" text-anchor="end">0,25</text>
+<path d="M104 304.5 L980 304.5" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="85" y="310.5" font-size="19" font-weight="400" fill="#b4cad8" text-anchor="end">0,50</text>
+<path d="M104 243.25 L980 243.25" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="85" y="249.25" font-size="19" font-weight="400" fill="#b4cad8" text-anchor="end">0,75</text>
+<path d="M104 182 L980 182" stroke="#334e61" stroke-width="1" fill="none"/>
+<text x="85" y="188" font-size="19" font-weight="400" fill="#b4cad8" text-anchor="end">1,00</text>
+<text x="117" y="466" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">1. tur</text>
+<text x="327" y="466" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">2. tur</text>
+<text x="537" y="466" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">3. tur</text>
+<text x="747" y="466" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">4. tur</text>
+<text x="957" y="466" font-size="20" font-weight="400" fill="#f4f8fb" text-anchor="middle">5. tur</text>
+<path d="M117 408.13402 L327 407.63838499999997" stroke="#b4cad8" stroke-width="4" fill="none"/>
+<path d="M327 407.63838499999997 L537 400.83596" stroke="#b4cad8" stroke-width="4" fill="none"/>
+<path d="M537 400.83596 L747 214.92702" stroke="#b4cad8" stroke-width="4" fill="none"/>
+<path d="M747 214.92702 L957 188.72598499999998" stroke="#b4cad8" stroke-width="4" fill="none"/>
+<circle cx="117" cy="408.13402" r="6" fill="#b4cad8"/>
+<circle cx="327" cy="407.63838499999997" r="6" fill="#b4cad8"/>
+<circle cx="537" cy="400.83596" r="6" fill="#b4cad8"/>
+<circle cx="747" cy="214.92702" r="6" fill="#b4cad8"/>
+<circle cx="957" cy="188.72598499999998" r="6" fill="#b4cad8"/>
+<path d="M117 407.056265 L327 396.970105" stroke="#ffbf75" stroke-width="4" fill="none"/>
+<path d="M327 396.970105 L537 269.042375" stroke="#ffbf75" stroke-width="4" fill="none"/>
+<path d="M537 269.042375 L747 188.92811" stroke="#ffbf75" stroke-width="4" fill="none"/>
+<path d="M747 188.92811 L957 184.8028" stroke="#ffbf75" stroke-width="4" fill="none"/>
+<circle cx="117" cy="407.056265" r="6" fill="#ffbf75"/>
+<circle cx="327" cy="396.970105" r="6" fill="#ffbf75"/>
+<circle cx="537" cy="269.042375" r="6" fill="#ffbf75"/>
+<circle cx="747" cy="188.92811" r="6" fill="#ffbf75"/>
+<circle cx="957" cy="184.8028" r="6" fill="#ffbf75"/>
+<path d="M117 407.66068 L327 399.625905" stroke="#88bdf8" stroke-width="4" fill="none"/>
+<path d="M327 399.625905 L537 204.91044000000002" stroke="#88bdf8" stroke-width="4" fill="none"/>
+<path d="M537 204.91044000000002 L747 185.32856999999998" stroke="#88bdf8" stroke-width="4" fill="none"/>
+<path d="M747 185.32856999999998 L957 185.33004000000003" stroke="#88bdf8" stroke-width="4" fill="none"/>
+<circle cx="117" cy="407.66068" r="6" fill="#88bdf8"/>
+<circle cx="327" cy="399.625905" r="6" fill="#88bdf8"/>
+<circle cx="537" cy="204.91044000000002" r="6" fill="#88bdf8"/>
+<circle cx="747" cy="185.32856999999998" r="6" fill="#88bdf8"/>
+<circle cx="957" cy="185.33004000000003" r="6" fill="#88bdf8"/>
+<path d="M117 408.13402 L327 183.44109" stroke="#5edec1" stroke-width="4" fill="none"/>
+<path d="M327 183.44109 L537 183.31246499999997" stroke="#5edec1" stroke-width="4" fill="none"/>
+<path d="M537 183.31246499999997 L747 183.352155" stroke="#5edec1" stroke-width="4" fill="none"/>
+<path d="M747 183.352155 L957 183.073345" stroke="#5edec1" stroke-width="4" fill="none"/>
+<circle cx="117" cy="408.13402" r="6" fill="#5edec1"/>
+<circle cx="327" cy="183.44109" r="6" fill="#5edec1"/>
+<circle cx="537" cy="183.31246499999997" r="6" fill="#5edec1"/>
+<circle cx="747" cy="183.352155" r="6" fill="#5edec1"/>
+<circle cx="957" cy="183.073345" r="6" fill="#5edec1"/>
+<text x="330" y="169" font-size="21" font-weight="700" fill="#5edec1" text-anchor="middle">0,994</text>
+<text x="164" y="387" font-size="21" font-weight="700" fill="#5edec1" text-anchor="start">0,077</text>
+</svg>

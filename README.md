@@ -4,7 +4,9 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 
 **Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
 
-**Bugünkü yanıt.** Ajan, iki görüntüden hangisine güveneceğini bedensel geri bildirimle öğrendi. Su kararlarında %90,58 doğruluğa ulaştı. Aynı bellek kuralıyla küpsüz model %91,44 aldı ve 9,3 kat hızlıydı. Ayrı bir yayılım deneyinde 3B ağ, olaylar üç boyutlu komşulukları izlediğinde ve az sayıda noktadan yayıldığında avantaj sağladı.
+**Son bulgu · 002.** Ağ, çevrenin gerektirdiği bağlantı sayısı azalınca ortalama 384 etkin bağdan 129’a indi, sonra yeniden 384’e çıktı. Eski ortama dönünce birlikte çalışan bağları grup halinde hatırlamak ilk beş turda basit kuralı sekiz doğrulama başlangıcının tamamında geçti. İlk kez görülen düzlemde basit kural daha hızlı öğrendi.
+
+[**002 sonuçlarını oku**](deneyler/002/SONUC.md) · [Kimliksiz ölçümler](deneyler/002/sonuc.json) · [Bağımsız denetim](deneyler/002/denetim.py)
 
 [**002’yi Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/002/AVUL_002.ipynb) · [002 deney planı](deneyler/002/README.md)
 
@@ -17,12 +19,24 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 | [000 · İlk seçim](deneyler/000/SONUC.md) | İhtiyaç değişince aynı anıdan farklı yön seçilebilir mi? | 6.111 / 6.144 doğru. İz silinince %25. Tüm küpe göre süre %33,9 kısaldı. Düz model daha hızlıydı. |
 | [001 A · Seçici hafıza](deneyler/001/SONUC.md) | Yeni görüntüye ne zaman güvenmeli? | Yanıltıcı görüntüde %91,31 koruma, gerçek taşınmada %89,84 güncelleme. Bellek eşiği geçti. 3B üstünlük eşiği geçmedi. |
 | [001 B · Bağlantılar](deneyler/001/SONUC.md#yayilim) | Hangi ağ yerel yayılımı öngörüyor? | Bir kaynak ve bir adımda kısmen bozulmuş 3B dünyada küp, 2B dünyada düzlem önde. Burada öğrenme yok. |
-| [002 · Bağlantı gelişimi](deneyler/002/README.md) | Uygun bağlantıları ajan kendi deneyiminden seçebilir mi? | Tam koşu bekleniyor. On kol, büyüme, budama, tek tek ve grup halinde geri çağırma. |
+| [002 A · Bağlantı gelişimi](deneyler/002/SONUC.md) | Ağ hangi bağlantıları koruyor? | 11 kol, 16 başlangıç. Tek bağ belleğinde budamasız kola göre %49,88 daha az etkin bağ kullanımı. Hız kazancı belirsiz. |
+| [002 B · Grup belleği](deneyler/002/SONUC.md) | Tanıdık ortam ne kadar hızlı geri geliyor? | Dönüşün ilk beş turunda altı grup 0,837 F1, basit kural 0,652 F1. Tek tek adresleri geri açmak 0,595 F1 verdi. |
+| [002 C · Çok boyutlu bellek](deneyler/002/SONUC.md) | Tek vektörde 16 ilişkinin tümü doğru okunuyor mu? | Ek denetimde 512 boyutta 316/512, 1.024 boyutta 508/512 hatasız paket. Doğrudan adres listesi daha az yer tutuyor. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
-**Kapsam.** AVUL bugün sayısal işaretleri algılayıp dört yönden birini seçer. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
+**Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
 
-## Mimari ve öğrenilen kısım
+## 002 · Değişen çevrede bellek
+
+Her kaynak hücre önce tahmin yapar, sonra eksik ve gürültülü bir gözlem alır. Öğrenciye ortamın adı, değişme anı ve doğru bağlantı haritası verilmez. 64 hücre sabit kalır. Bağlantılar eklenir ve kaldırılır.
+
+![Tek bağ belleği ve budamasız kontrolün karşılaştırması](belgeler/002_baglar.svg)
+
+İlk ortama dönüşte altı grup saklayan ağın F1 puanı bir tur gözlemden sonra 0,077’den 0,994’e çıktı. Aynı akışın ek denetiminde, o anki gözlemde bulunmayan 228 bağlantı geri açıldı. 226’sı doğruydu. İlk ortam bu deneyde aynen geri geldi. Bir kısmı değişmişse ne olacağı henüz bilinmiyor.
+
+![Altı grup, basit kural, tek bağ ve pasif arşiv için dönüşün ilk beş turu](belgeler/002_donus.svg)
+
+## 000 ve 001 · Mimari ve öğrenilen kısım
 
 ![27 hücre, 54 bağlantı, turkuaz algı girişleri ve turuncu merkez](belgeler/ag.svg)
 
@@ -32,7 +46,7 @@ Dört yönden sekizer sayı gelir. 3 × 3 × 3 küpte sabit ağırlıklı hücre
 
 ![Su kararlarında öğrenilmiş seçim ve dört kontrol](belgeler/hafiza.svg)
 
-## Üç boyutun katkısı
+## 001 · Üç boyutun katkısı
 
 Aşağıdaki panel farklı bir deneydir. Her ağda 64 hücre, hücre başına altı komşu ve 192 bağlantı vardır. Soru, bir olayın hangi noktalara yayılacağını tahmin etmektir. F1, kaçırılan ve yanlış seçilen noktaları birlikte değerlendirir.
 
@@ -42,9 +56,9 @@ Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19�
 
 ## Araştırmayı devralacak kişi veya model için
 
-1. Önce [001 planını](deneyler/001/README.md), [sonuçları](deneyler/001/SONUC.md) ve [denetimi](deneyler/001/denetim.py) oku. 000’ın çekirdeği [avul.py](deneyler/000/avul.py), 001’in öğrenme ve yayılım kodu [secici.py](deneyler/001/secici.py). 001 bağımsız bir ağırlık dosyasına ihtiyaç duymaz.
-2. **002 için ilk taslak** (güncel uygulama için [002 planına](deneyler/002/README.md) bak). aynı kaynakların zaman içinde yer değiştirdiği üç ortam kurmak. Bağlantıları doğrudan göstermeden 3B, 2B ve karışık geçişleri deneyimden tahmin ettir. Bir öğrencinin bağlantı tercihlerini ortam değişince güncelleyip güncelleyemediğini ölç.
-3. Sabit küpü, düzlemi, karışık ağı ve küpsüz modeli koru. Öğrenen yönlendirmeyi eşit örnek ve bağlantı bütçesinde karşılaştır. Seyrek ve yoğun olayları ayır. Her noktayı seçme kontrolünü, eski beceriyi, yanlış alarmı, süreyi ve belleği kaydet. Yeni doğrulama tohumlarını ve eşikleri sonuçlardan önce belirle.
+1. Önce [002 sonuçlarını](deneyler/002/SONUC.md), [önceden belirlenen ölçütleri](deneyler/002/README.md) ve [ek hesapları](deneyler/002/denetim.py) incele. 002’nin [öğrenme kodu](deneyler/002/avul002.py) doğrudan çalışır. Önceki derslerin ağırlıklarını gerektirmez.
+2. **Bir sonraki araştırma sorusu** eski bir ortam kısmen değiştiğinde, hâlâ doğru olan bağlantılar geri çağrılırken yanlış olanların elenip elenemeyeceği. Tam dönüşü, kısmi değişimi ve tümüyle yeni ortamı ayır. Bu bir deney önerisidir.
+3. Basit kuralı, pasif arşivi ve doğrudan adres listesini koru. Depolama bütçesini eşitle, yanlış geri çağırmayı ve toparlanma süresini birlikte ölç. Deneye başlamadan yeni doğrulama tohumlarını ve karar eşiklerini belirle.
 4. Her deneyi ayrı dizinde tut. Olumsuz sonuçları da kaydet. Özel arşivlerden yalnız kimliksiz ölçümleri yayımla. Üstteki tabloya son doğrulanmış kararı ve sıradaki soruyu yaz.
 
 ## Ders 000 · Başlangıç deneyi

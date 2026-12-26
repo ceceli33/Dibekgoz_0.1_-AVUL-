@@ -2,7 +2,11 @@
 
 [Colab’da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/002/AVUL_002.ipynb) · [Kod](avul002.py) · [Denetimler](test_002.py) · [001](../001/SONUC.md)
 
-**Durum · Tam koşu bekleniyor.** 001’de eşleşen geometri hazır verilmişti. Burada öğrenciye yalnız bir kaynak hücre ve tahmininden sonra o olayda etkinleşmiş gürültülü noktalar gösterilir. 64 hücre sabit, yönlü bağlantılar değişkendir. İhtiyaç, kaynağın etkisini doğru tahmin etmek olarak tanımlandı. Deney, 001’in yayılım kolunun devamıdır. Önceki besin ve su ağırlıklarını kullanmaz.
+**Tam Colab koşusu doğrulandı.** [Sonuçları oku](SONUC.md) · [Ölçümler](sonuc.json) · [Ek denetim](ek_olcumler.json) · [Tekrar kodu](denetim.py)
+
+İlk ortama dönüldüğünde grup belleği sekiz doğrulama başlangıcının tamamında basit kuralı geçti. Tek tek bağları geri açmak aynı eşiği geçemedi. Aşağıdaki deney planı için [koşu öncesi sürüme](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/8daef7e80235d6cf609111f724206e3cece2abbb/deneyler/002/README.md) de bakılabilir.
+
+001’de eşleşen geometri hazır verilmişti. Burada öğrenciye yalnız bir kaynak hücre ve tahmininden sonra o olayda etkinleşmiş gürültülü noktalar gösterilir. 64 hücre sabit, yönlü bağlantılar değişkendir. İhtiyaç, kaynağın etkisini doğru tahmin etmek olarak tanımlandı. Deney, 001’in yayılım kolunun devamıdır. Önceki besin ve su ağırlıklarını kullanmaz.
 
 ## Neden bu tasarım?
 
