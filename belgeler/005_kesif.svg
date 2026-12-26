@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="992" viewBox="0 0 840 992" role="img" aria-labelledby="title desc" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">AVUL 005-D · Gizli sırayı bulma ve kararı yeniden sınama</title>
+<desc id="desc">Doğrulamada 1, 2, 3 ve 4 adımlı 32’şer yoldan sırasıyla 32, 32, 30 ve 9’u doğru bulunup kabul edildi. İlk kararda 32 yakın kuralın 27’si yanlış kabul edildi. Dört rastgele sorudan sonra bu sayı 24, öğrencinin seçtiği dört sorudan sonra 19 oldu. 128 bilinen yolun doğru kabul sayısı aynı sırayla 103, 98 ve 99’du.</desc>
+<rect width="840" height="992" fill="#ffffff"/>
+<text x="32" y="46" font-size="26" font-weight="700" fill="#007263" text-anchor="start">AVUL 005-D</text>
+<text x="808" y="46" font-size="24" font-weight="400" fill="#485e6f" text-anchor="end">Doğrulama  ·  8 bağımsız başlangıç</text>
+<path d="M32 68 H808" stroke="#d6e1e7" stroke-width="2"/>
+<text x="32" y="121" font-size="36" font-weight="700" fill="#112d40" text-anchor="start">Kaç gizli yolu doğru buldu?</text>
+<text x="32" y="163" font-size="26" font-weight="400" fill="#485e6f" text-anchor="start">Sekiz gösterimden sonra doğru sıra ve kabul</text>
+<text x="32" y="224" font-size="27" font-weight="400" fill="#112d40" text-anchor="start">1 adım</text>
+<rect x="180" y="201" width="481" height="27" rx="6" fill="#e7eef2"/>
+<rect x="180" y="201" width="481" height="27" rx="6" fill="#007263"/>
+<text x="808" y="224" font-size="27" font-weight="700" fill="#007263" text-anchor="end">32 / 32</text>
+<text x="32" y="281" font-size="27" font-weight="400" fill="#112d40" text-anchor="start">2 adım</text>
+<rect x="180" y="258" width="481" height="27" rx="6" fill="#e7eef2"/>
+<rect x="180" y="258" width="481" height="27" rx="6" fill="#007263"/>
+<text x="808" y="281" font-size="27" font-weight="700" fill="#007263" text-anchor="end">32 / 32</text>
+<text x="32" y="338" font-size="27" font-weight="400" fill="#112d40" text-anchor="start">3 adım</text>
+<rect x="180" y="315" width="481" height="27" rx="6" fill="#e7eef2"/>
+<rect x="180" y="315" width="450" height="27" rx="6" fill="#007263"/>
+<text x="808" y="338" font-size="27" font-weight="700" fill="#007263" text-anchor="end">30 / 32</text>
+<text x="32" y="395" font-size="27" font-weight="400" fill="#112d40" text-anchor="start">4 adım</text>
+<rect x="180" y="372" width="481" height="27" rx="6" fill="#e7eef2"/>
+<rect x="180" y="372" width="135" height="27" rx="6" fill="#007263"/>
+<text x="808" y="395" font-size="27" font-weight="700" fill="#007263" text-anchor="end">9 / 32</text>
+<path d="M32 436 H808" stroke="#d6e1e7" stroke-width="2"/>
+<text x="32" y="491" font-size="34" font-weight="700" fill="#112d40" text-anchor="start">Ek sorular hangi kararı değiştirdi?</text>
+<text x="32" y="535" font-size="26" font-weight="400" fill="#485e6f" text-anchor="start">Yanlış kabul sayısı  ·  Düşük değer daha iyi</text>
+<text x="32" y="594" font-size="26" font-weight="400" fill="#112d40" text-anchor="start">İlk karar</text>
+<rect x="266" y="571" width="395" height="27" rx="6" fill="#e7eef2"/>
+<rect x="266" y="571" width="333" height="27" rx="6" fill="#b34224"/>
+<text x="808" y="594" font-size="27" font-weight="700" fill="#b34224" text-anchor="end">27 / 32</text>
+<text x="32" y="651" font-size="26" font-weight="400" fill="#112d40" text-anchor="start">4 rastgele soru</text>
+<rect x="266" y="628" width="395" height="27" rx="6" fill="#e7eef2"/>
+<rect x="266" y="628" width="296" height="27" rx="6" fill="#b34224"/>
+<text x="808" y="651" font-size="27" font-weight="700" fill="#b34224" text-anchor="end">24 / 32</text>
+<text x="32" y="708" font-size="26" font-weight="400" fill="#112d40" text-anchor="start">4 seçilmiş soru</text>
+<rect x="266" y="685" width="395" height="27" rx="6" fill="#e7eef2"/>
+<rect x="266" y="685" width="234" height="27" rx="6" fill="#b34224"/>
+<text x="808" y="708" font-size="27" font-weight="700" fill="#b34224" text-anchor="end">19 / 32</text>
+<rect x="32" y="752" width="776" height="124" rx="12" fill="#eef6f6"/>
+<text x="54" y="793" font-size="25" font-weight="700" fill="#112d40" text-anchor="start">Bilinen 128 işarette doğru kabul sayısı</text>
+<text x="54" y="844" font-size="24" font-weight="700" fill="#007263" text-anchor="start">İlk karar  103</text>
+<text x="307" y="844" font-size="24" font-weight="700" fill="#007263" text-anchor="start">Rastgele  98</text>
+<text x="561" y="844" font-size="24" font-weight="700" fill="#007263" text-anchor="start">Seçilmiş  99</text>
+<text x="32" y="927" font-size="26" font-weight="700" fill="#112d40" text-anchor="start">Öğrenci sekiz yanlış kabulü geri çekti.</text>
+<text x="32" y="964" font-size="26" font-weight="400" fill="#485e6f" text-anchor="start">Dört doğru işlem sırasını da reddetti.</text>
+</svg>

@@ -4,13 +4,15 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 
 **Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
 
-[**005’i Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/005/AVUL_005.ipynb) · [Deney planı ve 14 pilot ölçütü](deneyler/005/README.md) · [005 kodu](deneyler/005/avul005.py) · [Yazılım testleri](deneyler/005/test_005.py)
+[**005 sonuçları**](deneyler/005/SONUC.md) · [Toplu ölçümler](deneyler/005/sonuc.json) · [Bağımsız denetim](deneyler/005/denetim.py) · [Ek deneyler](deneyler/005/ek_kontrol.py)
 
-**Yeni deney · 005-D.** Bir işaret için yalnızca başlangıç ve gürültülü son görüntüleri gören öğrenci, arada kaç hareket olduğunu ve hangisinin tekrarlandığını bulabilir mi? Öğrenci dört kapının her birinde altı hareketten birini seçmeyi veya o adımı atlamayı dener. İlk kararını verdikten sonra şüpheli bağlantıları sınamak için dört ek soru seçer. Ana doğrulama sonuçları bekleniyor.
+[005’i Colab’da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/005/AVUL_005.ipynb) · [Deney planı ve 14 pilot ölçütü](deneyler/005/README.md) · [005 kodu](deneyler/005/avul005.py) · [Yazılım testleri](deneyler/005/test_005.py)
+
+**Son bulgu · 005.** Ağ, sekiz gürültülü örnekten 128 gizli sıranın 103’ünü bulup kabul etti. Üç adımda 30/32 olan başarı dört adımda 9/32’ye düştü. Kendi sorularıyla sekiz hatalı kabulü geri çekti. Eski kuralın yanlış cevap verdiği 249 ayırt edici soruda hiç tam isabet sağlayamadı. 005’te bağlantıları değiştirme yetkisi yoktu.
 
 [**004 sonuçları**](deneyler/004/SONUC.md) · [Toplu ölçümler](deneyler/004/sonuc.json) · [Doğrulama kodu](deneyler/004/denetim.py) · [004 Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/004/AVUL_004.ipynb)
 
-**Son bulgu · 004.** Öğrenci daha önce birlikte görmediği üç işlemi 4.608 sorunun 4.113’ünde eksiksiz uyguladı. Adları saklanan işlemleri dört gürültülü gösterimden tanırken 96 işaretten 92’sini doğru sırayla kabul etti. 96 ilgisiz işarette yanlış kabul gözlenmedi. 30 olası sırayı tarama yöntemi hazır verildi. 005 bu sınırı araştırıyor.
+**004.** Öğrenci daha önce birlikte görmediği üç işlemi 4.608 sorunun 4.113’ünde eksiksiz uyguladı. Adları saklanan işlemleri dört gürültülü gösterimden tanırken 96 işaretten 92’sini doğru sırayla kabul etti. 96 ilgisiz işarette yanlış kabul gözlenmedi. 30 olası sırayı tarama yöntemi hazır verildi. 005’te hazır sıralar ana öğrenciden kaldırıldı.
 
 **003.** Ortamdaki bağların %10’u değiştiğinde grup belleği ilk eksik ipucunda 17,53 F1 puanı kazandırdı. %25 değişimde kazanç 5,99 puana indi. %50 değişimde 1,82 puan kaybettirdi. Birlikte görülen bağları gruplamak yararlıydı. Basit adres listesi, çok boyutlu vektörle benzer başarıyı 4,57 kat daha küçük arşivle sağladı.
 
@@ -35,12 +37,18 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 | [003 · Birleşik bellek](deneyler/003/SONUC.md) | Hangi bağlar birlikte hatırlanmalı? | %10 ve %25 değişim ortalamasında grupları karıştırmak 11,84 puan kaybettirdi. Küçülme sonrasında eski grubu koruma ölçütü geçmedi. |
 | [004 A–C · Kalıcı bağlantılar](deneyler/004/SONUC.md) | Geçici örnekler silinince ne kalır? | Öğrenilen harita ve yönler 146 bayt tuttu. Seçici basit uyumu tutarlı geçemedi. Üç merkez doğrudan tablodan 12,67 F1 puanı geride kaldı. |
 | [004 D · Yeni duruma aktarım](deneyler/004/SONUC.md) | Yeni diziler ve gizli işaretler çözülebilir mi? | Yeni ikili F1 0,9833 ve üçlü F1 0,9754. D’de 5/5, tüm deneyde 8/11 ölçüt geçti. |
-| [005 A–B · Bellek ve ağ](deneyler/005/README.md) | Ajan hangi kayıtları tutmalı, hangi bağları silmeli? | Yazma kotası kaldırılıyor. Ayrı bir ağda genişleme, daralma ve eski ihtiyacın geri dönüşündeki maliyet izleniyor. |
-| [005 C · Ortak kural](deneyler/005/README.md) | Hareketlerin etkisi değişse de sıra taşınabilir mi? | Üç dünyadan ikişer örnek ile tek dünyadan altı örnek aynı yeni dünyada karşılaştırılacak. |
-| [005 D · Gizli sıra](deneyler/005/README.md) | İşlem adları, uzunluk ve ara adımlar gizliyken yol bulunabilir mi? | Ana öğrenci hazır liste almaz. Öğrenilen yol, yeni sorulardaki tam isabet, yanıltıcı yakın kurallar ve ek soruların katkısı ölçülecek. |
+| [005 A–B · Bellek ve ağ](deneyler/005/SONUC.md) | Ajan hangi kayıtları tutmalı, hangi bağları silmeli? | Yazma oranı %32,03. Ayrı ağda bağ × tur maliyeti %39,84 azaldı. İlk altı dönüş turunda 7,11 F1 puanı kaybedildi. |
+| [005 C · Ortak kural](deneyler/005/SONUC.md) | Hareketlerin etkisi değişse de sıra taşınabilir mi? | Hedef dünyada 100/128 doğru kabul. Aynı sayıda örneği tek dünyadan almaya göre fark yeterli bulunmadı. |
+| [005 D · Gizli sıra](deneyler/005/SONUC.md) | İşlem adları, uzunluk ve ara adımlar gizliyken yol bulunabilir mi? | 103/128 doğru yol ve 2.306/3.072 eksiksiz çıktı. Kendi soru seçiminin tutarlı üstünlüğü gösterilemedi. Doğrulamada genel sonuç 8/14. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
 **Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. 004’te ayrı bir yapay dünyada yeni konum eşlemeleri öğreniyor. 005’te sıra ve tekrarlar son gözlemden öğrenilmeye çalışılıyor. Bire bir dönüşüm ailesi, ardışık hesaplama düzeni ve adım üst sınırı önceden tanımlı. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
+
+## 005 · Gizli işlem sırası ve yanlış kabul
+
+![005-D, yol uzunluğu ve soru seçiminden sonra değişen kararlar](belgeler/005_kesif.svg)
+
+[Ek kontrollerde](deneyler/005/ek_kontrol.py) temel adresler kusursuz verildiğinde bile 24 yol kaçtı. Aynı ek sorulara gelen yanıtların gürültüsü 1.000 kez yeniden üretildiğinde kendi seçtiği sorularla 8,505, rastgele sorularla 8,698 yanlış kabul geri çekildi. Bu sonuçlar eski kuralı sorgulamanın ve onu gerçekten düzeltmenin ayrı ölçülmesi gerektiğini gösteriyor.
 
 ## 004 · Önceden öğrenilen hareketleri birleştirme
 
@@ -86,7 +94,7 @@ Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19�
 
 ## Araştırmayı devralacak kişi veya model için
 
-1. Önce [005 planını](deneyler/005/README.md), [kodu](deneyler/005/avul005.py) ve [testleri](deneyler/005/test_005.py) oku. D’nin ana sonucu sekiz gürültülü gösterimden sonraki ilk karardır. Dört ek sorunun etkisini ayrı tut. Her işaret için doğru yol, tam çıktı ve yanlış kabul farklı ölçümlerdir.
+1. Önce [005 sonuçlarını](deneyler/005/SONUC.md), [005 planını](deneyler/005/README.md), [kodu](deneyler/005/avul005.py) ve [testleri](deneyler/005/test_005.py) oku. D’nin ana sonucu sekiz gürültülü gösterimden sonraki ilk karardır. Dört ek sorunun etkisini ayrı tut. Her işaret için doğru yol, tam çıktı ve yanlış kabul farklı ölçümlerdir.
 2. [003 bulgularını](deneyler/003/SONUC.md), [deney tasarımını](deneyler/003/README.md) ve [ek denetimi](deneyler/003/denetim.py) birlikte oku. 003’te grup ve vektör aynı kararda kullanıldı. Vektörün kendi katkısını ayırmak için kayıpsız kontroller gerekli.
 3. [004 planını](deneyler/004/README.md), [sonuçları](deneyler/004/SONUC.md) ve [uygulamayı](deneyler/004/avul004.py) incele. Ana karşılaştırma hareket başına 24 blokta, yeni işaret sınaması dört gösterimdedir. Tarama ve doğrulama gruplarını ayrı tut.
 4. İlk doğru yön seçimini, tüm hedefleri bulmayı ve ilgisiz bir işareti yanlış kabul etmeyi ayrı raporla. Yakın örnek, basit duyusal uyum ve doğrudan tablo kontrollerini koru. Arşiv boyutu toplam RAM tüketimini göstermez.

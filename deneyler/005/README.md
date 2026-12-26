@@ -2,7 +2,11 @@
 
 [**Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/005/AVUL_005.ipynb) · [Python kodu](avul005.py) · [Denetimler](test_005.py) · [004 bulguları](../004/SONUC.md)
 
-**Deney planı · Ana sonuçlar bekleniyor.** 004-D’de 30 olası işlem sırasını kod hazırladı. Dört gürültülü gösterim sonunda öğrenci 96 işaretin 92’sini doğru sırayla kabul etti. 005-D’de bu listeyi ana öğrenciden kaldırıyoruz. Öğrenciye hangi hareketlerin kullanıldığı, sayıları, sıraları ve ara durumlar gösterilmiyor.
+**Tamamlandı · [Sonuç raporu](SONUC.md) · [Toplu ölçümler](sonuc.json) · [Denetim](denetim.py) · [Ek kontroller](ek_kontrol.py)**
+
+14 ölçütten taramada 7’si, doğrulamada 8’i geçti. Üç adımlı 32 yolun 30’u, dört adımlı 32 yolun 9’u bulundu. Ek sorular kararı geri çekebildi. Hatalı bağlantılar sabit kaldı.
+
+**Deney planı.** 004-D’de 30 olası işlem sırasını kod hazırladı. Dört gürültülü gösterim sonunda öğrenci 96 işaretin 92’sini doğru sırayla kabul etti. 005-D’de bu listeyi ana öğrenciden kaldırıyoruz. Öğrenciye hangi hareketlerin kullanıldığı, sayıları, sıraları ve ara durumlar gösterilmiyor.
 
 | Bölüm | Öğrenci ne yapıyor? | Başarının karşılığı |
 |---|---|---|
