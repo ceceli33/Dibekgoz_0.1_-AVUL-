@@ -6,6 +6,8 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 
 **Bugünkü yanıt.** Ajan, iki görüntüden hangisine güveneceğini bedensel geri bildirimle öğrendi. Su kararlarında %90,58 doğruluğa ulaştı. Aynı bellek kuralıyla küpsüz model %91,44 aldı ve 9,3 kat hızlıydı. Ayrı bir yayılım deneyinde 3B ağ, olaylar üç boyutlu komşulukları izlediğinde ve az sayıda noktadan yayıldığında avantaj sağladı.
 
+[**002’yi Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/002/AVUL_002.ipynb) · [002 deney planı](deneyler/002/README.md)
+
 [001’i Colab’da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/001/AVUL_001.ipynb) · [001 raporu](deneyler/001/SONUC.md) · [Ölçümler](deneyler/001/sonuc.json) · [Kod](deneyler/001/secici.py) · [Akademik arka plan](belgeler/ARASTIRMA.md)
 
 ## Bir bakışta araştırma programı
@@ -15,7 +17,7 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 | [000 · İlk seçim](deneyler/000/SONUC.md) | İhtiyaç değişince aynı anıdan farklı yön seçilebilir mi? | 6.111 / 6.144 doğru. İz silinince %25. Tüm küpe göre süre %33,9 kısaldı. Düz model daha hızlıydı. |
 | [001 A · Seçici hafıza](deneyler/001/SONUC.md) | Yeni görüntüye ne zaman güvenmeli? | Yanıltıcı görüntüde %91,31 koruma, gerçek taşınmada %89,84 güncelleme. Bellek eşiği geçti. 3B üstünlük eşiği geçmedi. |
 | [001 B · Bağlantılar](deneyler/001/SONUC.md#yayilim) | Hangi ağ yerel yayılımı öngörüyor? | Bir kaynak ve bir adımda kısmen bozulmuş 3B dünyada küp, 2B dünyada düzlem önde. Burada öğrenme yok. |
-| 002 · Öneri | Uygun bağlantıları ajan kendi deneyiminden seçebilir mi? | Henüz çalıştırılmadı. Sabit ağlar ve öğrenen bağlantılar aynı bütçede karşılaştırılacak. |
+| [002 · Bağlantı gelişimi](deneyler/002/README.md) | Uygun bağlantıları ajan kendi deneyiminden seçebilir mi? | Tam koşu bekleniyor. On kol, büyüme, budama, tek tek ve grup halinde geri çağırma. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
 **Kapsam.** AVUL bugün sayısal işaretleri algılayıp dört yönden birini seçer. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
@@ -41,7 +43,7 @@ Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19�
 ## Araştırmayı devralacak kişi veya model için
 
 1. Önce [001 planını](deneyler/001/README.md), [sonuçları](deneyler/001/SONUC.md) ve [denetimi](deneyler/001/denetim.py) oku. 000’ın çekirdeği [avul.py](deneyler/000/avul.py), 001’in öğrenme ve yayılım kodu [secici.py](deneyler/001/secici.py). 001 bağımsız bir ağırlık dosyasına ihtiyaç duymaz.
-2. **002 için önerilen ilk deney** aynı kaynakların zaman içinde yer değiştirdiği üç ortam kurmak. Bağlantıları doğrudan göstermeden 3B, 2B ve karışık geçişleri deneyimden tahmin ettir. Bir öğrencinin bağlantı tercihlerini ortam değişince güncelleyip güncelleyemediğini ölç.
+2. **002 için ilk taslak** (güncel uygulama için [002 planına](deneyler/002/README.md) bak). aynı kaynakların zaman içinde yer değiştirdiği üç ortam kurmak. Bağlantıları doğrudan göstermeden 3B, 2B ve karışık geçişleri deneyimden tahmin ettir. Bir öğrencinin bağlantı tercihlerini ortam değişince güncelleyip güncelleyemediğini ölç.
 3. Sabit küpü, düzlemi, karışık ağı ve küpsüz modeli koru. Öğrenen yönlendirmeyi eşit örnek ve bağlantı bütçesinde karşılaştır. Seyrek ve yoğun olayları ayır. Her noktayı seçme kontrolünü, eski beceriyi, yanlış alarmı, süreyi ve belleği kaydet. Yeni doğrulama tohumlarını ve eşikleri sonuçlardan önce belirle.
 4. Her deneyi ayrı dizinde tut. Olumsuz sonuçları da kaydet. Özel arşivlerden yalnız kimliksiz ölçümleri yayımla. Üstteki tabloya son doğrulanmış kararı ve sıradaki soruyu yaz.
 
