@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1170" viewBox="0 0 960 1170" role="img" aria-labelledby="title desc" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">AVUL 004-D · Yeni dizilere aktarım ve gizli işlemi tanıma</title>
+<desc id="desc">Birleşik yöntem, sekiz doğrulama başlangıcı. Hareket başına 8, 16, 24 ve 40 blokla yeni ikililerde ortalama F1 sırasıyla 0,414 · 0,813 · 0,983 · 1,000. Yeni üçlülerde 0,306 · 0,743 · 0,975 · 1,000. 1, 2, 4 ve 8 gürültülü gösterimde açıklanabilir 96 işaretten doğru sırayla kabul edilenlerin sayısı 53, 92, 92, 91. Ayrı 96 ilgisiz işarette yanlış kabul sayıları 47, 9, 0, 0.</desc>
+<rect width="960" height="1170" fill="white"/>
+<text x="36" y="43.00" text-anchor="start" fill="#007263" font-size="23" font-weight="700">AVUL 004-D</text>
+<text x="924" y="43.00" text-anchor="end" fill="#485e6f" font-size="22" font-weight="400">Birleşik yöntem · 8 doğrulama başlangıcı</text>
+<line x1="36" y1="64" x2="924" y2="64" stroke="#d5dee5" stroke-width="1.8"/>
+<text x="36" y="115.00" text-anchor="start" fill="#112d40" font-size="36" font-weight="700">Yeni işlem dizilerine aktarım</text>
+<text x="36" y="153.00" text-anchor="start" fill="#485e6f" font-size="23" font-weight="400">Ortalama F1 · Beş hedeften doğru bulunanların payı</text>
+<line x1="155" y1="198" x2="219" y2="198" stroke="#007263" stroke-width="5"/>
+<circle cx="187" cy="198.00" r="6.5" fill="#007263" stroke="white" stroke-width="1.2"/>
+<text x="238" y="206.00" text-anchor="start" fill="#007263" font-size="25" font-weight="700">Yeni ikililer</text>
+<line x1="540" y1="198" x2="604" y2="198" stroke="#304e88" stroke-width="5" stroke-dasharray="12 7"/>
+<rect x="562" y="188.00" width="20" height="20" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<text x="623" y="206.00" text-anchor="start" fill="#304e88" font-size="25" font-weight="700">Yeni üçlüler</text>
+<line x1="100" y1="552" x2="913" y2="552" stroke="#d5dee5" stroke-width="1.8"/>
+<text x="84" y="560.00" text-anchor="end" fill="#485e6f" font-size="22" font-weight="400">0,00</text>
+<line x1="100" y1="483.0" x2="913" y2="483.0" stroke="#d5dee5" stroke-width="1.8"/>
+<text x="84" y="491.00" text-anchor="end" fill="#485e6f" font-size="22" font-weight="400">0,25</text>
+<line x1="100" y1="414.0" x2="913" y2="414.0" stroke="#d5dee5" stroke-width="1.8"/>
+<text x="84" y="422.00" text-anchor="end" fill="#485e6f" font-size="22" font-weight="400">0,50</text>
+<line x1="100" y1="345.0" x2="913" y2="345.0" stroke="#d5dee5" stroke-width="1.8"/>
+<text x="84" y="353.00" text-anchor="end" fill="#485e6f" font-size="22" font-weight="400">0,75</text>
+<line x1="100" y1="276" x2="913" y2="276" stroke="#d5dee5" stroke-width="1.8"/>
+<text x="84" y="284.00" text-anchor="end" fill="#485e6f" font-size="22" font-weight="400">1,00</text>
+<line x1="131" y1="552" x2="131" y2="560" stroke="#485e6f" stroke-width="1.8"/>
+<text x="131" y="591.00" text-anchor="middle" fill="#112d40" font-size="25" font-weight="700">8</text>
+<line x1="315" y1="552" x2="315" y2="560" stroke="#485e6f" stroke-width="1.8"/>
+<text x="315" y="591.00" text-anchor="middle" fill="#112d40" font-size="25" font-weight="700">16</text>
+<line x1="499" y1="552" x2="499" y2="560" stroke="#485e6f" stroke-width="1.8"/>
+<text x="499" y="591.00" text-anchor="middle" fill="#112d40" font-size="25" font-weight="700">24</text>
+<line x1="867" y1="552" x2="867" y2="560" stroke="#485e6f" stroke-width="1.8"/>
+<text x="867" y="591.00" text-anchor="middle" fill="#112d40" font-size="25" font-weight="700">40</text>
+<text x="506" y="630.00" text-anchor="middle" fill="#485e6f" font-size="24" font-weight="400">Hareket başına eğitim bloğu</text>
+<polyline points="131,437.75 315,327.69 499,280.61 867,276.00" fill="none" stroke="#007263" stroke-linejoin="round" stroke-width="5"/>
+<polyline points="131,467.52 315,347.04 499,282.78 867,276.00" fill="none" stroke="#304e88" stroke-linejoin="round" stroke-width="5" stroke-dasharray="12 7"/>
+<rect x="121" y="457.52" width="20" height="20" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<text x="138" y="510.52" text-anchor="middle" fill="#304e88" font-size="24" font-weight="700">0,306</text>
+<rect x="305" y="337.04" width="20" height="20" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<text x="322" y="390.04" text-anchor="middle" fill="#304e88" font-size="24" font-weight="700">0,743</text>
+<rect x="489" y="272.78" width="20" height="20" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<text x="499" y="325.78" text-anchor="middle" fill="#304e88" font-size="24" font-weight="700">0,975</text>
+<rect x="857" y="266.00" width="20" height="20" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<text x="867" y="319.00" text-anchor="middle" fill="#304e88" font-size="24" font-weight="700">1,000</text>
+<circle cx="131" cy="437.75" r="6.5" fill="#007263" stroke="white" stroke-width="1.2"/>
+<text x="138" y="401.75" text-anchor="middle" fill="#007263" font-size="24" font-weight="700">0,414</text>
+<circle cx="315" cy="327.69" r="6.5" fill="#007263" stroke="white" stroke-width="1.2"/>
+<text x="307" y="305.69" text-anchor="middle" fill="#007263" font-size="24" font-weight="700">0,813</text>
+<circle cx="499" cy="280.61" r="6.5" fill="#007263" stroke="white" stroke-width="1.2"/>
+<text x="499" y="258.61" text-anchor="middle" fill="#007263" font-size="24" font-weight="700">0,983</text>
+<circle cx="867" cy="276.00" r="6.5" fill="#007263" stroke="white" stroke-width="1.2"/>
+<text x="867" y="254.00" text-anchor="middle" fill="#007263" font-size="24" font-weight="700">1,000</text>
+<line x1="36" y1="663" x2="924" y2="663" stroke="#d5dee5" stroke-width="1.8"/>
+<text x="36" y="718.00" text-anchor="start" fill="#112d40" font-size="36" font-weight="700">Gürültülü gösterimlerden gizli işlemi tanıma</text>
+<text x="36" y="760.00" text-anchor="start" fill="#485e6f" font-size="23" font-weight="400">Her satırda 96 açıklanabilir ve 96 ilgisiz işaret sınandı.</text>
+<text x="112" y="817.00" text-anchor="middle" fill="#485e6f" font-size="23" font-weight="700">Gösterim</text>
+<text x="366" y="817.00" text-anchor="middle" fill="#007263" font-size="25" font-weight="700">Doğru kabul</text>
+<text x="748" y="817.00" text-anchor="middle" fill="#ad451f" font-size="25" font-weight="700">Yanlış kabul</text>
+<text x="112" y="869.00" text-anchor="middle" fill="#112d40" font-size="27" font-weight="700">1</text>
+<rect x="200" y="849" width="220" height="22" fill="#dce4eb" rx="4"/>
+<rect x="200" y="849" width="121.46" height="22" fill="#007263" rx="4"/>
+<text x="521" y="869.00" text-anchor="end" fill="#007263" font-size="25" font-weight="700">53/96</text>
+<rect x="586" y="849" width="220" height="22" fill="#dce4eb" rx="4"/>
+<rect x="586" y="849" width="107.71" height="22" fill="#ad451f" rx="4"/>
+<text x="907" y="869.00" text-anchor="end" fill="#ad451f" font-size="25" font-weight="700">47/96</text>
+<text x="112" y="935.00" text-anchor="middle" fill="#112d40" font-size="27" font-weight="700">2</text>
+<rect x="200" y="915" width="220" height="22" fill="#dce4eb" rx="4"/>
+<rect x="200" y="915" width="210.83" height="22" fill="#007263" rx="4"/>
+<text x="521" y="935.00" text-anchor="end" fill="#007263" font-size="25" font-weight="700">92/96</text>
+<rect x="586" y="915" width="220" height="22" fill="#dce4eb" rx="4"/>
+<rect x="586" y="915" width="20.62" height="22" fill="#ad451f" rx="4"/>
+<text x="907" y="935.00" text-anchor="end" fill="#ad451f" font-size="25" font-weight="700">9/96</text>
+<rect x="36" y="961" width="888" height="62" rx="10" fill="#e9f5f2"/>
+<text x="112" y="1001.00" text-anchor="middle" fill="#112d40" font-size="27" font-weight="700">4</text>
+<rect x="200" y="981" width="220" height="22" fill="#dce4eb" rx="4"/>
+<rect x="200" y="981" width="210.83" height="22" fill="#007263" rx="4"/>
+<text x="521" y="1001.00" text-anchor="end" fill="#007263" font-size="25" font-weight="700">92/96</text>
+<rect x="586" y="981" width="220" height="22" fill="#dce4eb" rx="4"/>
+<text x="907" y="1001.00" text-anchor="end" fill="#ad451f" font-size="25" font-weight="700">0/96</text>
+<text x="112" y="1067.00" text-anchor="middle" fill="#112d40" font-size="27" font-weight="700">8</text>
+<rect x="200" y="1047" width="220" height="22" fill="#dce4eb" rx="4"/>
+<rect x="200" y="1047" width="208.54" height="22" fill="#007263" rx="4"/>
+<text x="521" y="1067.00" text-anchor="end" fill="#007263" font-size="25" font-weight="700">91/96</text>
+<rect x="586" y="1047" width="220" height="22" fill="#dce4eb" rx="4"/>
+<text x="907" y="1067.00" text-anchor="end" fill="#ad451f" font-size="25" font-weight="700">0/96</text>
+<text x="36" y="1129.00" text-anchor="start" fill="#485e6f" font-size="22" font-weight="400">Dört gösterim, deney öncesinde seçilen ana ölçüm noktasıdır.</text>
+</svg>

@@ -1,0 +1,2962 @@
+{
+ "revision": "AVUL_004_R1",
+ "numpy": "2.4.6",
+ "results": {
+  "tarama": {
+   "table": {
+    "birlesik": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.990509,
+      "exact": 0.952546
+     },
+     "tek": {
+      "f1": 0.989236,
+      "exact": 0.946181
+     },
+     "tanidik": {
+      "f1": 0.976562,
+      "exact": 0.885851,
+      "both": 0.821181
+     },
+     "ikili": {
+      "f1": 0.978038,
+      "exact": 0.890191,
+      "both": 0.815972
+     },
+     "uclu": {
+      "f1": 0.964844,
+      "exact": 0.827474,
+      "both": 0.71658
+     },
+     "kuralsiz": {
+      "f1": 0.215278,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "once": {
+     "archive": 1442,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.936285,
+      "exact": 0.791667
+     },
+     "tek": {
+      "f1": 0.989236,
+      "exact": 0.946181
+     },
+     "tanidik": {
+      "f1": 0.976562,
+      "exact": 0.885851,
+      "both": 0.821181
+     },
+     "ikili": {
+      "f1": 0.978038,
+      "exact": 0.890191,
+      "both": 0.815972
+     },
+     "uclu": {
+      "f1": 0.964844,
+      "exact": 0.827474,
+      "both": 0.71658
+     },
+     "kuralsiz": {
+      "f1": 0.215278,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "butce_iz": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.353472,
+      "exact": 0.026331
+     },
+     "tek": {
+      "f1": 0.328038,
+      "exact": 0.001736
+     },
+     "tanidik": {
+      "f1": 0.221094,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.219358,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.205556,
+      "exact": 0.000217,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.209679,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "yeniden": {
+     "archive": 1298,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.990509,
+      "exact": 0.952546
+     },
+     "tek": {
+      "f1": 0.989236,
+      "exact": 0.946181
+     },
+     "tanidik": {
+      "f1": 0.976562,
+      "exact": 0.885851,
+      "both": 0.821181
+     },
+     "ikili": {
+      "f1": 0.978038,
+      "exact": 0.890191,
+      "both": 0.815972
+     },
+     "uclu": {
+      "f1": 0.964844,
+      "exact": 0.827474,
+      "both": 0.71658
+     },
+     "kuralsiz": {
+      "f1": 0.215278,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "sil": {
+     "archive": 0,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.211516,
+      "exact": 0.0
+     },
+     "tek": {
+      "f1": 0.215625,
+      "exact": 0.0
+     },
+     "tanidik": {
+      "f1": 0.211458,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.211068,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.210286,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.206554,
+      "exact": 0.000217,
+      "both": 0.0
+     }
+    },
+    "son": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.925405,
+      "exact": 0.699653
+     },
+     "tek": {
+      "f1": 0.914323,
+      "exact": 0.65842
+     },
+     "tanidik": {
+      "f1": 0.836198,
+      "exact": 0.419705,
+      "both": 0.267361
+     },
+     "ikili": {
+      "f1": 0.83737,
+      "exact": 0.424696,
+      "both": 0.282552
+     },
+     "uclu": {
+      "f1": 0.768056,
+      "exact": 0.266493,
+      "both": 0.135851
+     },
+     "kuralsiz": {
+      "f1": 0.217318,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "rastgele": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.892245,
+      "exact": 0.597512
+     },
+     "tek": {
+      "f1": 0.885417,
+      "exact": 0.570747
+     },
+     "tanidik": {
+      "f1": 0.777604,
+      "exact": 0.302517,
+      "both": 0.189236
+     },
+     "ikili": {
+      "f1": 0.784462,
+      "exact": 0.325738,
+      "both": 0.186632
+     },
+     "uclu": {
+      "f1": 0.696137,
+      "exact": 0.167752,
+      "both": 0.064236
+     },
+     "kuralsiz": {
+      "f1": 0.211936,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "uyum": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.974132,
+      "exact": 0.891204
+     },
+     "tek": {
+      "f1": 0.969531,
+      "exact": 0.874566
+     },
+     "tanidik": {
+      "f1": 0.938542,
+      "exact": 0.74783,
+      "both": 0.644097
+     },
+     "ikili": {
+      "f1": 0.941363,
+      "exact": 0.768229,
+      "both": 0.672743
+     },
+     "uclu": {
+      "f1": 0.91441,
+      "exact": 0.672526,
+      "both": 0.55816
+     },
+     "kuralsiz": {
+      "f1": 0.214887,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "ters_deger": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.66985,
+      "exact": 0.10272
+     },
+     "tek": {
+      "f1": 0.646875,
+      "exact": 0.087674
+     },
+     "tanidik": {
+      "f1": 0.458767,
+      "exact": 0.010851,
+      "both": 0.000868
+     },
+     "ikili": {
+      "f1": 0.455859,
+      "exact": 0.00803,
+      "both": 0.000434
+     },
+     "uclu": {
+      "f1": 0.344488,
+      "exact": 0.000651,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.211415,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "ters_akis": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.983391,
+      "exact": 0.924769
+     },
+     "tek": {
+      "f1": 0.980816,
+      "exact": 0.913194
+     },
+     "tanidik": {
+      "f1": 0.958681,
+      "exact": 0.81684,
+      "both": 0.731771
+     },
+     "ikili": {
+      "f1": 0.96237,
+      "exact": 0.835286,
+      "both": 0.763021
+     },
+     "uclu": {
+      "f1": 0.942882,
+      "exact": 0.763455,
+      "both": 0.664931
+     },
+     "kuralsiz": {
+      "f1": 0.214844,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "tum": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 432,
+     "eski": {
+      "f1": 1.0,
+      "exact": 1.0
+     },
+     "tek": {
+      "f1": 1.0,
+      "exact": 1.0
+     },
+     "tanidik": {
+      "f1": 1.0,
+      "exact": 1.0,
+      "both": 1.0
+     },
+     "ikili": {
+      "f1": 1.0,
+      "exact": 1.0,
+      "both": 1.0
+     },
+     "uclu": {
+      "f1": 1.0,
+      "exact": 1.0,
+      "both": 1.0
+     },
+     "kuralsiz": {
+      "f1": 0.215668,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "yakin": {
+     "archive": 1298,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.641667,
+      "exact": 0.195891
+     },
+     "tek": {
+      "f1": 0.536979,
+      "exact": 0.002604
+     },
+     "tanidik": {
+      "f1": 0.34566,
+      "exact": 0.000868,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.347049,
+      "exact": 0.000651,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.269184,
+      "exact": 0.000651,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.208854,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "tek_adim": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.990509,
+      "exact": 0.952546
+     },
+     "tek": {
+      "f1": 0.989236,
+      "exact": 0.946181
+     },
+     "tanidik": {
+      "f1": 0.208333,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.211979,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.211111,
+      "exact": 0.000217,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.205295,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "baglam_yok": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.990509,
+      "exact": 0.952546
+     },
+     "tek": {
+      "f1": 0.989236,
+      "exact": 0.946181
+     },
+     "tanidik": {
+      "f1": 0.588976,
+      "exact": 0.436632,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.589714,
+      "exact": 0.442491,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.582595,
+      "exact": 0.40842,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.215582,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "ters_sira": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.990509,
+      "exact": 0.952546
+     },
+     "tek": {
+      "f1": 0.989236,
+      "exact": 0.946181
+     },
+     "tanidik": {
+      "f1": 0.204774,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.203168,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.202951,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.212066,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "karisik": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.220197,
+      "exact": 0.0
+     },
+     "tek": {
+      "f1": 0.222222,
+      "exact": 0.0
+     },
+     "tanidik": {
+      "f1": 0.213889,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.210764,
+      "exact": 0.000217,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.207509,
+      "exact": 0.000217,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.212891,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "dogrudan": {
+     "archive": 3458,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.990914,
+      "exact": 0.954572
+     },
+     "tek": {
+      "f1": 0.989062,
+      "exact": 0.945312
+     },
+     "tanidik": {
+      "f1": 0.975781,
+      "exact": 0.881944,
+      "both": 0.815972
+     },
+     "ikili": {
+      "f1": 0.977865,
+      "exact": 0.89171,
+      "both": 0.820312
+     },
+     "uclu": {
+      "f1": 0.965668,
+      "exact": 0.837023,
+      "both": 0.738281
+     },
+     "kuralsiz": {
+      "f1": 0.214931,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "cok": {
+     "archive": 3458,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.911863,
+      "exact": 0.645255
+     },
+     "tek": {
+      "f1": 0.896441,
+      "exact": 0.590712
+     },
+     "tanidik": {
+      "f1": 0.804253,
+      "exact": 0.332899,
+      "both": 0.171007
+     },
+     "ikili": {
+      "f1": 0.813151,
+      "exact": 0.371962,
+      "both": 0.239149
+     },
+     "uclu": {
+      "f1": 0.740365,
+      "exact": 0.238064,
+      "both": 0.12066
+     },
+     "kuralsiz": {
+      "f1": 0.214193,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "tek_merkez": {
+     "archive": 3458,
+     "codebook": 3264,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.900984,
+      "exact": 0.586806
+     },
+     "tek": {
+      "f1": 0.890885,
+      "exact": 0.548177
+     },
+     "tanidik": {
+      "f1": 0.792101,
+      "exact": 0.290365,
+      "both": 0.150174
+     },
+     "ikili": {
+      "f1": 0.795833,
+      "exact": 0.297309,
+      "both": 0.138889
+     },
+     "uclu": {
+      "f1": 0.713976,
+      "exact": 0.161241,
+      "both": 0.051215
+     },
+     "kuralsiz": {
+      "f1": 0.210981,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "eksik_1": {
+     "archive": 2882,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.893981,
+      "exact": 0.566262
+     },
+     "tek": {
+      "f1": 0.877344,
+      "exact": 0.509115
+     },
+     "tanidik": {
+      "f1": 0.772135,
+      "exact": 0.252604,
+      "both": 0.094618
+     },
+     "ikili": {
+      "f1": 0.778082,
+      "exact": 0.272786,
+      "both": 0.144965
+     },
+     "uclu": {
+      "f1": 0.692231,
+      "exact": 0.146484,
+      "both": 0.051649
+     },
+     "kuralsiz": {
+      "f1": 0.212977,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "eksik_2": {
+     "archive": 2306,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.862674,
+      "exact": 0.494502
+     },
+     "tek": {
+      "f1": 0.842535,
+      "exact": 0.4375
+     },
+     "tanidik": {
+      "f1": 0.720399,
+      "exact": 0.200087,
+      "both": 0.076389
+     },
+     "ikili": {
+      "f1": 0.719358,
+      "exact": 0.204427,
+      "both": 0.09375
+     },
+     "uclu": {
+      "f1": 0.623915,
+      "exact": 0.089844,
+      "both": 0.02474
+     },
+     "kuralsiz": {
+      "f1": 0.210373,
+      "exact": 0.000217,
+      "both": 0.0
+     }
+    },
+    "eksik_3": {
+     "archive": 1730,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.838657,
+      "exact": 0.432292
+     },
+     "tek": {
+      "f1": 0.818663,
+      "exact": 0.365017
+     },
+     "tanidik": {
+      "f1": 0.663194,
+      "exact": 0.119358,
+      "both": 0.03559
+     },
+     "ikili": {
+      "f1": 0.685851,
+      "exact": 0.132161,
+      "both": 0.03776
+     },
+     "uclu": {
+      "f1": 0.57717,
+      "exact": 0.049045,
+      "both": 0.007812
+     },
+     "kuralsiz": {
+      "f1": 0.209245,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    }
+   },
+   "blind": {
+    "birlesik": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.770833,
+      "accepted": 0.614583,
+      "correct_accepted": 0.59375,
+      "false_accept": 0.416667,
+      "f1": 0.805382,
+      "exact": 0.691406,
+      "novel_f1": 0.223351,
+      "direct": 0.224219,
+      "copy": 0.210938,
+      "accepted_exact": 0.531684,
+      "accepted_f1": 0.586024
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.989583,
+      "accepted": 0.96875,
+      "correct_accepted": 0.958333,
+      "false_accept": 0.0625,
+      "f1": 0.969878,
+      "exact": 0.878906,
+      "novel_f1": 0.224132,
+      "direct": 0.252257,
+      "copy": 0.266753,
+      "accepted_exact": 0.855035,
+      "accepted_f1": 0.940104
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.96875,
+      "correct_accepted": 0.96875,
+      "false_accept": 0.0,
+      "f1": 0.977083,
+      "exact": 0.885417,
+      "novel_f1": 0.225781,
+      "direct": 0.319618,
+      "copy": 0.315017,
+      "accepted_exact": 0.865451,
+      "accepted_f1": 0.94809
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.989583,
+      "correct_accepted": 0.989583,
+      "false_accept": 0.0,
+      "f1": 0.977083,
+      "exact": 0.885417,
+      "novel_f1": 0.237674,
+      "direct": 0.479427,
+      "copy": 0.359115,
+      "accepted_exact": 0.878906,
+      "accepted_f1": 0.967448
+     }
+    },
+    "uyum": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.729167,
+      "accepted": 0.625,
+      "correct_accepted": 0.5625,
+      "false_accept": 0.354167,
+      "f1": 0.759983,
+      "exact": 0.60026,
+      "novel_f1": 0.216493,
+      "accepted_exact": 0.467014,
+      "accepted_f1": 0.551476
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.895833,
+      "accepted": 0.885417,
+      "correct_accepted": 0.854167,
+      "false_accept": 0.0625,
+      "f1": 0.882292,
+      "exact": 0.735243,
+      "novel_f1": 0.221615,
+      "accepted_exact": 0.710069,
+      "accepted_f1": 0.828646
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.989583,
+      "accepted": 0.854167,
+      "correct_accepted": 0.854167,
+      "false_accept": 0.010417,
+      "f1": 0.935677,
+      "exact": 0.765625,
+      "novel_f1": 0.219271,
+      "accepted_exact": 0.713542,
+      "accepted_f1": 0.821007
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.864583,
+      "correct_accepted": 0.864583,
+      "false_accept": 0.0,
+      "f1": 0.941146,
+      "exact": 0.768663,
+      "novel_f1": 0.230903,
+      "accepted_exact": 0.721788,
+      "accepted_f1": 0.832639
+     }
+    },
+    "rastgele": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.458333,
+      "accepted": 0.458333,
+      "correct_accepted": 0.291667,
+      "false_accept": 0.416667,
+      "f1": 0.494358,
+      "exact": 0.177083,
+      "novel_f1": 0.21684,
+      "accepted_exact": 0.106337,
+      "accepted_f1": 0.273003
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.71875,
+      "accepted": 0.489583,
+      "correct_accepted": 0.479167,
+      "false_accept": 0.0625,
+      "f1": 0.653472,
+      "exact": 0.273438,
+      "novel_f1": 0.220052,
+      "accepted_exact": 0.209635,
+      "accepted_f1": 0.407813
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.875,
+      "accepted": 0.46875,
+      "correct_accepted": 0.46875,
+      "false_accept": 0.0,
+      "f1": 0.742014,
+      "exact": 0.315104,
+      "novel_f1": 0.234375,
+      "accepted_exact": 0.243924,
+      "accepted_f1": 0.411719
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.958333,
+      "accepted": 0.427083,
+      "correct_accepted": 0.427083,
+      "false_accept": 0.0,
+      "f1": 0.770833,
+      "exact": 0.318576,
+      "novel_f1": 0.238455,
+      "accepted_exact": 0.245226,
+      "accepted_f1": 0.38533
+     }
+    },
+    "karisik": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.020833,
+      "accepted": 0.447917,
+      "correct_accepted": 0.010417,
+      "false_accept": 0.375,
+      "f1": 0.225174,
+      "exact": 0.0,
+      "novel_f1": 0.215451,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.103559
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.041667,
+      "accepted": 0.0625,
+      "correct_accepted": 0.0,
+      "false_accept": 0.072917,
+      "f1": 0.223785,
+      "exact": 0.0,
+      "novel_f1": 0.22309,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.015625
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.03125,
+      "accepted": 0.0,
+      "correct_accepted": 0.0,
+      "false_accept": 0.0,
+      "f1": 0.223264,
+      "exact": 0.0,
+      "novel_f1": 0.227431,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.0
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.0625,
+      "accepted": 0.0,
+      "correct_accepted": 0.0,
+      "false_accept": 0.0,
+      "f1": 0.230816,
+      "exact": 0.0,
+      "novel_f1": 0.240278,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.0
+     }
+    },
+    "cok": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.53125,
+      "accepted": 0.520833,
+      "correct_accepted": 0.395833,
+      "false_accept": 0.458333,
+      "f1": 0.546354,
+      "exact": 0.229167,
+      "novel_f1": 0.209983,
+      "accepted_exact": 0.169705,
+      "accepted_f1": 0.352951
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.739583,
+      "accepted": 0.635417,
+      "correct_accepted": 0.604167,
+      "false_accept": 0.083333,
+      "f1": 0.678906,
+      "exact": 0.31684,
+      "novel_f1": 0.220573,
+      "accepted_exact": 0.291233,
+      "accepted_f1": 0.525
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.9375,
+      "accepted": 0.59375,
+      "correct_accepted": 0.59375,
+      "false_accept": 0.0,
+      "f1": 0.786024,
+      "exact": 0.375868,
+      "novel_f1": 0.219444,
+      "accepted_exact": 0.3125,
+      "accepted_f1": 0.517014
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.510417,
+      "correct_accepted": 0.510417,
+      "false_accept": 0.0,
+      "f1": 0.809549,
+      "exact": 0.380208,
+      "novel_f1": 0.236111,
+      "accepted_exact": 0.300347,
+      "accepted_f1": 0.457118
+     }
+    },
+    "tek_merkez": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.5,
+      "accepted": 0.53125,
+      "correct_accepted": 0.354167,
+      "false_accept": 0.364583,
+      "f1": 0.521007,
+      "exact": 0.182292,
+      "novel_f1": 0.221354,
+      "accepted_exact": 0.148003,
+      "accepted_f1": 0.337066
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.708333,
+      "accepted": 0.645833,
+      "correct_accepted": 0.552083,
+      "false_accept": 0.072917,
+      "f1": 0.649913,
+      "exact": 0.247396,
+      "novel_f1": 0.221181,
+      "accepted_exact": 0.207465,
+      "accepted_f1": 0.481684
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.947917,
+      "accepted": 0.5625,
+      "correct_accepted": 0.5625,
+      "false_accept": 0.0,
+      "f1": 0.770573,
+      "exact": 0.292969,
+      "novel_f1": 0.219444,
+      "accepted_exact": 0.206597,
+      "accepted_f1": 0.464149
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.989583,
+      "accepted": 0.479167,
+      "correct_accepted": 0.479167,
+      "false_accept": 0.0,
+      "f1": 0.792708,
+      "exact": 0.303819,
+      "novel_f1": 0.224826,
+      "accepted_exact": 0.203125,
+      "accepted_f1": 0.408941
+     }
+    },
+    "dogrudan": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.78125,
+      "accepted": 0.614583,
+      "correct_accepted": 0.59375,
+      "false_accept": 0.40625,
+      "f1": 0.81441,
+      "exact": 0.702257,
+      "novel_f1": 0.222135,
+      "accepted_exact": 0.536458,
+      "accepted_f1": 0.586719
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.979167,
+      "accepted": 0.958333,
+      "correct_accepted": 0.947917,
+      "false_accept": 0.072917,
+      "f1": 0.962326,
+      "exact": 0.873698,
+      "novel_f1": 0.222917,
+      "accepted_exact": 0.849826,
+      "accepted_f1": 0.930469
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.958333,
+      "correct_accepted": 0.958333,
+      "false_accept": 0.0,
+      "f1": 0.976823,
+      "exact": 0.885417,
+      "novel_f1": 0.224392,
+      "accepted_exact": 0.860243,
+      "accepted_f1": 0.938455
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.979167,
+      "correct_accepted": 0.979167,
+      "false_accept": 0.0,
+      "f1": 0.976823,
+      "exact": 0.885417,
+      "novel_f1": 0.234635,
+      "accepted_exact": 0.874132,
+      "accepted_f1": 0.958073
+     }
+    },
+    "tum": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.8125,
+      "accepted": 0.645833,
+      "correct_accepted": 0.635417,
+      "false_accept": 0.3125,
+      "f1": 0.85434,
+      "exact": 0.8125,
+      "novel_f1": 0.221094,
+      "accepted_exact": 0.635417,
+      "accepted_f1": 0.63776
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.989583,
+      "accepted": 0.96875,
+      "correct_accepted": 0.96875,
+      "false_accept": 0.0625,
+      "f1": 0.992014,
+      "exact": 0.989583,
+      "novel_f1": 0.220139,
+      "accepted_exact": 0.96875,
+      "accepted_f1": 0.96875
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 1.0,
+      "correct_accepted": 1.0,
+      "false_accept": 0.0,
+      "f1": 1.0,
+      "exact": 1.0,
+      "novel_f1": 0.219965,
+      "accepted_exact": 1.0,
+      "accepted_f1": 1.0
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 1.0,
+      "correct_accepted": 1.0,
+      "false_accept": 0.0,
+      "f1": 1.0,
+      "exact": 1.0,
+      "novel_f1": 0.229774,
+      "accepted_exact": 1.0,
+      "accepted_f1": 1.0
+     }
+    }
+   },
+   "curve": {
+    "8": {
+     "birlesik": {
+      "ikili": 0.413498,
+      "uclu": 0.3148
+     },
+     "uyum": {
+      "ikili": 0.397179,
+      "uclu": 0.281597
+     },
+     "rastgele": {
+      "ikili": 0.312891,
+      "uclu": 0.246918
+     },
+     "son": {
+      "ikili": 0.317795,
+      "uclu": 0.247439
+     },
+     "tum": {
+      "ikili": 0.830859,
+      "uclu": 0.760981
+     }
+    },
+    "16": {
+     "birlesik": {
+      "ikili": 0.808724,
+      "uclu": 0.734201
+     },
+     "uyum": {
+      "ikili": 0.754818,
+      "uclu": 0.665017
+     },
+     "rastgele": {
+      "ikili": 0.582899,
+      "uclu": 0.456337
+     },
+     "son": {
+      "ikili": 0.60651,
+      "uclu": 0.48303
+     },
+     "tum": {
+      "ikili": 0.994097,
+      "uclu": 0.990712
+     }
+    },
+    "24": {
+     "birlesik": {
+      "ikili": 0.978038,
+      "uclu": 0.964844
+     },
+     "uyum": {
+      "ikili": 0.941363,
+      "uclu": 0.91441
+     },
+     "rastgele": {
+      "ikili": 0.784462,
+      "uclu": 0.696137
+     },
+     "son": {
+      "ikili": 0.83737,
+      "uclu": 0.768056
+     },
+     "tum": {
+      "ikili": 1.0,
+      "uclu": 1.0
+     }
+    },
+    "40": {
+     "birlesik": {
+      "ikili": 0.996875,
+      "uclu": 0.995313
+     },
+     "uyum": {
+      "ikili": 1.0,
+      "uclu": 1.0
+     },
+     "rastgele": {
+      "ikili": 0.975087,
+      "uclu": 0.962587
+     },
+     "son": {
+      "ikili": 0.979253,
+      "uclu": 0.968837
+     },
+     "tum": {
+      "ikili": 1.0,
+      "uclu": 1.0
+     }
+    }
+   },
+   "retention": {
+    "once": {
+     "kept": 0.83125,
+     "skipped": 0.988802
+    },
+    "birlesik": {
+     "kept": 0.993924,
+     "skipped": 0.988802
+    },
+    "butce_iz": {
+     "kept": 0.397049,
+     "skipped": 0.331684
+    },
+    "yeniden": {
+     "kept": 0.993924,
+     "skipped": 0.988802
+    }
+   },
+   "n": 8,
+   "decision": {
+    "checks": {
+     "A_konsolidasyon": true,
+     "B_secim": true,
+     "B_basit_kurali_gecme": false,
+     "B_sira_dayanimi": true,
+     "C_cok_merkez": false,
+     "C_merkez_kaybi": false,
+     "D_yeni_ikili": true,
+     "D_baglam": true,
+     "D_yeni_uclu": true,
+     "D_isaret": true,
+     "D_yanlis_kabul": true
+    },
+    "contrasts": {
+     "son": {
+      "pp": 14.06684,
+      "wins": 8,
+      "avg_abs_pp": 14.06684
+     },
+     "rastgele": {
+      "pp": 19.35764,
+      "wins": 8,
+      "avg_abs_pp": 19.35764
+     },
+     "uyum": {
+      "pp": 3.66753,
+      "wins": 5,
+      "avg_abs_pp": 3.71094
+     },
+     "ters_akis": {
+      "pp": 1.56684,
+      "wins": 5,
+      "avg_abs_pp": 2.67795
+     },
+     "ters_deger": {
+      "pp": 52.21788,
+      "wins": 8,
+      "avg_abs_pp": 52.21788
+     },
+     "tum": {
+      "pp": -2.19618,
+      "wins": 0,
+      "avg_abs_pp": 2.19618
+     },
+     "yakin": {
+      "pp": 63.09896,
+      "wins": 8,
+      "avg_abs_pp": 63.09896
+     },
+     "baglam_yok": {
+      "pp": 38.83247,
+      "wins": 8,
+      "avg_abs_pp": 38.83247
+     },
+     "karisik": {
+      "pp": 76.72743,
+      "wins": 8,
+      "avg_abs_pp": 76.72743
+     },
+     "tek_adim": {
+      "pp": 76.6059,
+      "wins": 8,
+      "avg_abs_pp": 76.6059
+     },
+     "ters_sira": {
+      "pp": 77.48698,
+      "wins": 8,
+      "avg_abs_pp": 77.48698
+     },
+     "butce_iz": {
+      "pp": 75.86806,
+      "wins": 8,
+      "avg_abs_pp": 75.86806
+     },
+     "uc_yakin": {
+      "pp": 69.56597,
+      "wins": 8,
+      "avg_abs_pp": 69.56597
+     },
+     "uc_karisik": {
+      "pp": 75.73351,
+      "wins": 8,
+      "avg_abs_pp": 75.73351
+     },
+     "c_tek": {
+      "pp": 1.73177,
+      "wins": 5,
+      "avg_abs_pp": 5.13455
+     },
+     "c_dogrudan": {
+      "pp": -16.47135,
+      "wins": 0,
+      "avg_abs_pp": 16.47135
+     },
+     "isaret_direct": {
+      "pp": 62.84722,
+      "wins": 8,
+      "avg_abs_pp": 62.84722
+     },
+     "isaret_copy": {
+      "pp": 63.30729,
+      "wins": 8,
+      "avg_abs_pp": 63.30729
+     }
+    },
+    "worst_center_loss_pp": 12.73
+   }
+  },
+  "dogrulama": {
+   "table": {
+    "birlesik": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.993345,
+      "exact": 0.968171
+     },
+     "tek": {
+      "f1": 0.990885,
+      "exact": 0.955729
+     },
+     "tanidik": {
+      "f1": 0.980816,
+      "exact": 0.911458,
+      "both": 0.87066
+     },
+     "ikili": {
+      "f1": 0.98329,
+      "exact": 0.925781,
+      "both": 0.884549
+     },
+     "uclu": {
+      "f1": 0.975434,
+      "exact": 0.892578,
+      "both": 0.838542
+     },
+     "kuralsiz": {
+      "f1": 0.209852,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "once": {
+     "archive": 1442,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.936863,
+      "exact": 0.801215
+     },
+     "tek": {
+      "f1": 0.990885,
+      "exact": 0.955729
+     },
+     "tanidik": {
+      "f1": 0.980816,
+      "exact": 0.911458,
+      "both": 0.87066
+     },
+     "ikili": {
+      "f1": 0.98329,
+      "exact": 0.925781,
+      "both": 0.884549
+     },
+     "uclu": {
+      "f1": 0.975434,
+      "exact": 0.892578,
+      "both": 0.838542
+     },
+     "kuralsiz": {
+      "f1": 0.209852,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "butce_iz": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.360012,
+      "exact": 0.021412
+     },
+     "tek": {
+      "f1": 0.343403,
+      "exact": 0.001736
+     },
+     "tanidik": {
+      "f1": 0.224826,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.216406,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.21276,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.208767,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "yeniden": {
+     "archive": 1298,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.993345,
+      "exact": 0.968171
+     },
+     "tek": {
+      "f1": 0.990885,
+      "exact": 0.955729
+     },
+     "tanidik": {
+      "f1": 0.980816,
+      "exact": 0.911458,
+      "both": 0.87066
+     },
+     "ikili": {
+      "f1": 0.98329,
+      "exact": 0.925781,
+      "both": 0.884549
+     },
+     "uclu": {
+      "f1": 0.975434,
+      "exact": 0.892578,
+      "both": 0.838542
+     },
+     "kuralsiz": {
+      "f1": 0.209852,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "sil": {
+     "archive": 0,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.201505,
+      "exact": 0.0
+     },
+     "tek": {
+      "f1": 0.202517,
+      "exact": 0.000434
+     },
+     "tanidik": {
+      "f1": 0.20599,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.212804,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.211328,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.210894,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "son": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.90081,
+      "exact": 0.605903
+     },
+     "tek": {
+      "f1": 0.889844,
+      "exact": 0.565538
+     },
+     "tanidik": {
+      "f1": 0.795573,
+      "exact": 0.315104,
+      "both": 0.169271
+     },
+     "ikili": {
+      "f1": 0.791667,
+      "exact": 0.327691,
+      "both": 0.183594
+     },
+     "uclu": {
+      "f1": 0.712587,
+      "exact": 0.192491,
+      "both": 0.080295
+     },
+     "kuralsiz": {
+      "f1": 0.210677,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "rastgele": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.913194,
+      "exact": 0.63831
+     },
+     "tek": {
+      "f1": 0.901389,
+      "exact": 0.59375
+     },
+     "tanidik": {
+      "f1": 0.811198,
+      "exact": 0.351128,
+      "both": 0.185764
+     },
+     "ikili": {
+      "f1": 0.811328,
+      "exact": 0.340278,
+      "both": 0.184896
+     },
+     "uclu": {
+      "f1": 0.737934,
+      "exact": 0.207248,
+      "both": 0.074653
+     },
+     "kuralsiz": {
+      "f1": 0.207856,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "uyum": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.984028,
+      "exact": 0.925637
+     },
+     "tek": {
+      "f1": 0.982292,
+      "exact": 0.915365
+     },
+     "tanidik": {
+      "f1": 0.964757,
+      "exact": 0.848958,
+      "both": 0.787326
+     },
+     "ikili": {
+      "f1": 0.963194,
+      "exact": 0.833333,
+      "both": 0.761285
+     },
+     "uclu": {
+      "f1": 0.946701,
+      "exact": 0.770833,
+      "both": 0.671441
+     },
+     "kuralsiz": {
+      "f1": 0.209418,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "ters_deger": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.703414,
+      "exact": 0.188079
+     },
+     "tek": {
+      "f1": 0.691753,
+      "exact": 0.160156
+     },
+     "tanidik": {
+      "f1": 0.498611,
+      "exact": 0.019097,
+      "both": 0.002604
+     },
+     "ikili": {
+      "f1": 0.501302,
+      "exact": 0.025825,
+      "both": 0.004774
+     },
+     "uclu": {
+      "f1": 0.388194,
+      "exact": 0.003255,
+      "both": 0.000434
+     },
+     "kuralsiz": {
+      "f1": 0.203559,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "ters_akis": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.989873,
+      "exact": 0.950521
+     },
+     "tek": {
+      "f1": 0.988889,
+      "exact": 0.946181
+     },
+     "tanidik": {
+      "f1": 0.978819,
+      "exact": 0.89974,
+      "both": 0.846354
+     },
+     "ikili": {
+      "f1": 0.97678,
+      "exact": 0.892578,
+      "both": 0.838976
+     },
+     "uclu": {
+      "f1": 0.964583,
+      "exact": 0.836589,
+      "both": 0.772135
+     },
+     "kuralsiz": {
+      "f1": 0.210634,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "tum": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 432,
+     "eski": {
+      "f1": 1.0,
+      "exact": 1.0
+     },
+     "tek": {
+      "f1": 1.0,
+      "exact": 1.0
+     },
+     "tanidik": {
+      "f1": 1.0,
+      "exact": 1.0,
+      "both": 1.0
+     },
+     "ikili": {
+      "f1": 1.0,
+      "exact": 1.0,
+      "both": 1.0
+     },
+     "uclu": {
+      "f1": 1.0,
+      "exact": 1.0,
+      "both": 1.0
+     },
+     "kuralsiz": {
+      "f1": 0.2102,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "yakin": {
+     "archive": 1298,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.643808,
+      "exact": 0.188947
+     },
+     "tek": {
+      "f1": 0.541493,
+      "exact": 0.006944
+     },
+     "tanidik": {
+      "f1": 0.348003,
+      "exact": 0.001736,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.345356,
+      "exact": 0.000651,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.271484,
+      "exact": 0.000651,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.20842,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "tek_adim": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.993345,
+      "exact": 0.968171
+     },
+     "tek": {
+      "f1": 0.990885,
+      "exact": 0.955729
+     },
+     "tanidik": {
+      "f1": 0.206076,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.206597,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.213715,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.212457,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "baglam_yok": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.993345,
+      "exact": 0.968171
+     },
+     "tek": {
+      "f1": 0.990885,
+      "exact": 0.955729
+     },
+     "tanidik": {
+      "f1": 0.592882,
+      "exact": 0.453993,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.596398,
+      "exact": 0.462023,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.594661,
+      "exact": 0.445095,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.205512,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "ters_sira": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.993345,
+      "exact": 0.968171
+     },
+     "tek": {
+      "f1": 0.990885,
+      "exact": 0.955729
+     },
+     "tanidik": {
+      "f1": 0.205469,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.209592,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.214193,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.20408,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "karisik": {
+     "archive": 146,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.239699,
+      "exact": 0.000289
+     },
+     "tek": {
+      "f1": 0.231076,
+      "exact": 0.0
+     },
+     "tanidik": {
+      "f1": 0.208854,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "ikili": {
+      "f1": 0.205165,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "uclu": {
+      "f1": 0.205816,
+      "exact": 0.0,
+      "both": 0.0
+     },
+     "kuralsiz": {
+      "f1": 0.214193,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "dogrudan": {
+     "archive": 3458,
+     "codebook": 0,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.994155,
+      "exact": 0.972222
+     },
+     "tek": {
+      "f1": 0.992535,
+      "exact": 0.963976
+     },
+     "tanidik": {
+      "f1": 0.983333,
+      "exact": 0.924045,
+      "both": 0.892361
+     },
+     "ikili": {
+      "f1": 0.985981,
+      "exact": 0.939236,
+      "both": 0.90842
+     },
+     "uclu": {
+      "f1": 0.97947,
+      "exact": 0.91276,
+      "both": 0.870226
+     },
+     "kuralsiz": {
+      "f1": 0.209983,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "cok": {
+     "archive": 3458,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.934375,
+      "exact": 0.710069
+     },
+     "tek": {
+      "f1": 0.923872,
+      "exact": 0.666233
+     },
+     "tanidik": {
+      "f1": 0.850347,
+      "exact": 0.423177,
+      "both": 0.261285
+     },
+     "ikili": {
+      "f1": 0.859288,
+      "exact": 0.474609,
+      "both": 0.309028
+     },
+     "uclu": {
+      "f1": 0.800868,
+      "exact": 0.318576,
+      "both": 0.154514
+     },
+     "kuralsiz": {
+      "f1": 0.208333,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "tek_merkez": {
+     "archive": 3458,
+     "codebook": 3264,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.919965,
+      "exact": 0.644676
+     },
+     "tek": {
+      "f1": 0.909115,
+      "exact": 0.599826
+     },
+     "tanidik": {
+      "f1": 0.826389,
+      "exact": 0.390191,
+      "both": 0.25
+     },
+     "ikili": {
+      "f1": 0.828863,
+      "exact": 0.379123,
+      "both": 0.221354
+     },
+     "uclu": {
+      "f1": 0.765451,
+      "exact": 0.273655,
+      "both": 0.141493
+     },
+     "kuralsiz": {
+      "f1": 0.209418,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "eksik_1": {
+     "archive": 2882,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.912442,
+      "exact": 0.633102
+     },
+     "tek": {
+      "f1": 0.896701,
+      "exact": 0.577257
+     },
+     "tanidik": {
+      "f1": 0.811111,
+      "exact": 0.348958,
+      "both": 0.179688
+     },
+     "ikili": {
+      "f1": 0.812283,
+      "exact": 0.3648,
+      "both": 0.198351
+     },
+     "uclu": {
+      "f1": 0.738715,
+      "exact": 0.225477,
+      "both": 0.080295
+     },
+     "kuralsiz": {
+      "f1": 0.207509,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "eksik_2": {
+     "archive": 2306,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.885475,
+      "exact": 0.558449
+     },
+     "tek": {
+      "f1": 0.867622,
+      "exact": 0.501736
+     },
+     "tanidik": {
+      "f1": 0.767795,
+      "exact": 0.292101,
+      "both": 0.141493
+     },
+     "ikili": {
+      "f1": 0.77322,
+      "exact": 0.295139,
+      "both": 0.14974
+     },
+     "uclu": {
+      "f1": 0.691493,
+      "exact": 0.184896,
+      "both": 0.065104
+     },
+     "kuralsiz": {
+      "f1": 0.205295,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    },
+    "eksik_3": {
+     "archive": 1730,
+     "codebook": 5568,
+     "accepted": 144,
+     "eski": {
+      "f1": 0.863252,
+      "exact": 0.467014
+     },
+     "tek": {
+      "f1": 0.851823,
+      "exact": 0.429688
+     },
+     "tanidik": {
+      "f1": 0.728472,
+      "exact": 0.200955,
+      "both": 0.082465
+     },
+     "ikili": {
+      "f1": 0.731858,
+      "exact": 0.207682,
+      "both": 0.096354
+     },
+     "uclu": {
+      "f1": 0.635373,
+      "exact": 0.103299,
+      "both": 0.036458
+     },
+     "kuralsiz": {
+      "f1": 0.208767,
+      "exact": 0.0,
+      "both": 0.0
+     }
+    }
+   },
+   "blind": {
+    "birlesik": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.677083,
+      "accepted": 0.59375,
+      "correct_accepted": 0.552083,
+      "false_accept": 0.489583,
+      "f1": 0.736806,
+      "exact": 0.634983,
+      "novel_f1": 0.214931,
+      "direct": 0.22717,
+      "copy": 0.211285,
+      "accepted_exact": 0.521267,
+      "accepted_f1": 0.555382
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.979167,
+      "accepted": 0.958333,
+      "correct_accepted": 0.958333,
+      "false_accept": 0.09375,
+      "f1": 0.968142,
+      "exact": 0.909722,
+      "novel_f1": 0.224132,
+      "direct": 0.253299,
+      "copy": 0.265451,
+      "accepted_exact": 0.895399,
+      "accepted_f1": 0.944705
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.989583,
+      "accepted": 0.958333,
+      "correct_accepted": 0.958333,
+      "false_accept": 0.0,
+      "f1": 0.976389,
+      "exact": 0.920139,
+      "novel_f1": 0.226389,
+      "direct": 0.319618,
+      "copy": 0.310156,
+      "accepted_exact": 0.90191,
+      "accepted_f1": 0.946007
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.947917,
+      "correct_accepted": 0.947917,
+      "false_accept": 0.0,
+      "f1": 0.983333,
+      "exact": 0.923611,
+      "novel_f1": 0.241667,
+      "direct": 0.482899,
+      "copy": 0.355035,
+      "accepted_exact": 0.89974,
+      "accepted_f1": 0.938021
+     }
+    },
+    "uyum": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.6875,
+      "accepted": 0.583333,
+      "correct_accepted": 0.552083,
+      "false_accept": 0.447917,
+      "f1": 0.730903,
+      "exact": 0.575087,
+      "novel_f1": 0.214931,
+      "accepted_exact": 0.465278,
+      "accepted_f1": 0.539583
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.958333,
+      "accepted": 0.927083,
+      "correct_accepted": 0.927083,
+      "false_accept": 0.0625,
+      "f1": 0.93724,
+      "exact": 0.818576,
+      "novel_f1": 0.220486,
+      "accepted_exact": 0.796875,
+      "accepted_f1": 0.898438
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.9375,
+      "correct_accepted": 0.9375,
+      "false_accept": 0.0,
+      "f1": 0.965104,
+      "exact": 0.83941,
+      "novel_f1": 0.226128,
+      "accepted_exact": 0.806424,
+      "accepted_f1": 0.908681
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.916667,
+      "correct_accepted": 0.916667,
+      "false_accept": 0.0,
+      "f1": 0.965104,
+      "exact": 0.83941,
+      "novel_f1": 0.243403,
+      "accepted_exact": 0.802083,
+      "accepted_f1": 0.892882
+     }
+    },
+    "rastgele": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.541667,
+      "accepted": 0.604167,
+      "correct_accepted": 0.416667,
+      "false_accept": 0.46875,
+      "f1": 0.543403,
+      "exact": 0.206597,
+      "novel_f1": 0.214497,
+      "accepted_exact": 0.161892,
+      "accepted_f1": 0.386545
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.8125,
+      "accepted": 0.65625,
+      "correct_accepted": 0.625,
+      "false_accept": 0.0625,
+      "f1": 0.714844,
+      "exact": 0.300781,
+      "novel_f1": 0.218056,
+      "accepted_exact": 0.251302,
+      "accepted_f1": 0.532465
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.947917,
+      "accepted": 0.583333,
+      "correct_accepted": 0.583333,
+      "false_accept": 0.0,
+      "f1": 0.788108,
+      "exact": 0.335938,
+      "novel_f1": 0.232552,
+      "accepted_exact": 0.246528,
+      "accepted_f1": 0.496615
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.46875,
+      "correct_accepted": 0.46875,
+      "false_accept": 0.0,
+      "f1": 0.810937,
+      "exact": 0.341146,
+      "novel_f1": 0.244358,
+      "accepted_exact": 0.231337,
+      "accepted_f1": 0.412066
+     }
+    },
+    "karisik": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.052083,
+      "accepted": 0.416667,
+      "correct_accepted": 0.020833,
+      "false_accept": 0.34375,
+      "f1": 0.212413,
+      "exact": 0.0,
+      "novel_f1": 0.217188,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.08776
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.041667,
+      "accepted": 0.0625,
+      "correct_accepted": 0.0,
+      "false_accept": 0.083333,
+      "f1": 0.221181,
+      "exact": 0.0,
+      "novel_f1": 0.219878,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.012587
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.010417,
+      "accepted": 0.0,
+      "correct_accepted": 0.0,
+      "false_accept": 0.0,
+      "f1": 0.223785,
+      "exact": 0.0,
+      "novel_f1": 0.220052,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.0
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.0,
+      "accepted": 0.0,
+      "correct_accepted": 0.0,
+      "false_accept": 0.0,
+      "f1": 0.245833,
+      "exact": 0.0,
+      "novel_f1": 0.247396,
+      "accepted_exact": 0.0,
+      "accepted_f1": 0.0
+     }
+    },
+    "cok": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.510417,
+      "accepted": 0.53125,
+      "correct_accepted": 0.395833,
+      "false_accept": 0.40625,
+      "f1": 0.549219,
+      "exact": 0.263455,
+      "novel_f1": 0.209809,
+      "accepted_exact": 0.213108,
+      "accepted_f1": 0.376736
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.802083,
+      "accepted": 0.791667,
+      "correct_accepted": 0.75,
+      "false_accept": 0.114583,
+      "f1": 0.737674,
+      "exact": 0.404514,
+      "novel_f1": 0.222222,
+      "accepted_exact": 0.390191,
+      "accepted_f1": 0.66875
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.96875,
+      "accepted": 0.645833,
+      "correct_accepted": 0.645833,
+      "false_accept": 0.0,
+      "f1": 0.840972,
+      "exact": 0.461806,
+      "novel_f1": 0.225174,
+      "accepted_exact": 0.381076,
+      "accepted_f1": 0.584722
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.604167,
+      "correct_accepted": 0.604167,
+      "false_accept": 0.0,
+      "f1": 0.860764,
+      "exact": 0.47526,
+      "novel_f1": 0.240451,
+      "accepted_exact": 0.381944,
+      "accepted_f1": 0.554514
+     }
+    },
+    "tek_merkez": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.614583,
+      "accepted": 0.447917,
+      "correct_accepted": 0.34375,
+      "false_accept": 0.40625,
+      "f1": 0.597656,
+      "exact": 0.259549,
+      "novel_f1": 0.223177,
+      "accepted_exact": 0.182726,
+      "accepted_f1": 0.327083
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.864583,
+      "accepted": 0.739583,
+      "correct_accepted": 0.71875,
+      "false_accept": 0.083333,
+      "f1": 0.753212,
+      "exact": 0.344184,
+      "novel_f1": 0.221528,
+      "accepted_exact": 0.30599,
+      "accepted_f1": 0.6125
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.96875,
+      "accepted": 0.666667,
+      "correct_accepted": 0.666667,
+      "false_accept": 0.0,
+      "f1": 0.812066,
+      "exact": 0.372396,
+      "novel_f1": 0.22283,
+      "accepted_exact": 0.307726,
+      "accepted_f1": 0.573958
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.583333,
+      "correct_accepted": 0.583333,
+      "false_accept": 0.0,
+      "f1": 0.828819,
+      "exact": 0.377604,
+      "novel_f1": 0.243576,
+      "accepted_exact": 0.302951,
+      "accepted_f1": 0.518576
+     }
+    },
+    "dogrudan": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.677083,
+      "accepted": 0.604167,
+      "correct_accepted": 0.5625,
+      "false_accept": 0.479167,
+      "f1": 0.739757,
+      "exact": 0.64974,
+      "novel_f1": 0.215104,
+      "accepted_exact": 0.542969,
+      "accepted_f1": 0.568056
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.979167,
+      "accepted": 0.958333,
+      "correct_accepted": 0.958333,
+      "false_accept": 0.083333,
+      "f1": 0.971094,
+      "exact": 0.924479,
+      "novel_f1": 0.224219,
+      "accepted_exact": 0.910156,
+      "accepted_f1": 0.947656
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.989583,
+      "accepted": 0.958333,
+      "correct_accepted": 0.958333,
+      "false_accept": 0.0,
+      "f1": 0.97934,
+      "exact": 0.934896,
+      "novel_f1": 0.224045,
+      "accepted_exact": 0.916667,
+      "accepted_f1": 0.948958
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 0.947917,
+      "correct_accepted": 0.947917,
+      "false_accept": 0.0,
+      "f1": 0.986285,
+      "exact": 0.938368,
+      "novel_f1": 0.242101,
+      "accepted_exact": 0.914497,
+      "accepted_f1": 0.940972
+     }
+    },
+    "tum": {
+     "1": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.677083,
+      "accepted": 0.604167,
+      "correct_accepted": 0.572917,
+      "false_accept": 0.510417,
+      "f1": 0.746875,
+      "exact": 0.677083,
+      "novel_f1": 0.217361,
+      "accepted_exact": 0.572917,
+      "accepted_f1": 0.580729
+     },
+     "2": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 0.989583,
+      "accepted": 0.979167,
+      "correct_accepted": 0.979167,
+      "false_accept": 0.083333,
+      "f1": 0.992014,
+      "exact": 0.989583,
+      "novel_f1": 0.225694,
+      "accepted_exact": 0.979167,
+      "accepted_f1": 0.979167
+     },
+     "4": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 1.0,
+      "correct_accepted": 1.0,
+      "false_accept": 0.0,
+      "f1": 1.0,
+      "exact": 1.0,
+      "novel_f1": 0.224219,
+      "accepted_exact": 1.0,
+      "accepted_f1": 1.0
+     },
+     "8": {
+      "known": 12.0,
+      "unknown": 12.0,
+      "correct": 1.0,
+      "accepted": 1.0,
+      "correct_accepted": 1.0,
+      "false_accept": 0.0,
+      "f1": 1.0,
+      "exact": 1.0,
+      "novel_f1": 0.240104,
+      "accepted_exact": 1.0,
+      "accepted_f1": 1.0
+     }
+    }
+   },
+   "curve": {
+    "8": {
+     "birlesik": {
+      "ikili": 0.413932,
+      "uclu": 0.306076
+     },
+     "uyum": {
+      "ikili": 0.407292,
+      "uclu": 0.311372
+     },
+     "rastgele": {
+      "ikili": 0.319922,
+      "uclu": 0.241884
+     },
+     "son": {
+      "ikili": 0.330816,
+      "uclu": 0.25421
+     },
+     "tum": {
+      "ikili": 0.800347,
+      "uclu": 0.7148
+     }
+    },
+    "16": {
+     "birlesik": {
+      "ikili": 0.812717,
+      "uclu": 0.742622
+     },
+     "uyum": {
+      "ikili": 0.778776,
+      "uclu": 0.701562
+     },
+     "rastgele": {
+      "ikili": 0.588585,
+      "uclu": 0.471528
+     },
+     "son": {
+      "ikili": 0.605512,
+      "uclu": 0.494965
+     },
+     "tum": {
+      "ikili": 0.997309,
+      "uclu": 0.995573
+     }
+    },
+    "24": {
+     "birlesik": {
+      "ikili": 0.98329,
+      "uclu": 0.975434
+     },
+     "uyum": {
+      "ikili": 0.963194,
+      "uclu": 0.946701
+     },
+     "rastgele": {
+      "ikili": 0.811328,
+      "uclu": 0.737934
+     },
+     "son": {
+      "ikili": 0.791667,
+      "uclu": 0.712587
+     },
+     "tum": {
+      "ikili": 1.0,
+      "uclu": 1.0
+     }
+    },
+    "40": {
+     "birlesik": {
+      "ikili": 1.0,
+      "uclu": 1.0
+     },
+     "uyum": {
+      "ikili": 1.0,
+      "uclu": 1.0
+     },
+     "rastgele": {
+      "ikili": 0.973351,
+      "uclu": 0.961241
+     },
+     "son": {
+      "ikili": 0.973264,
+      "uclu": 0.959505
+     },
+     "tum": {
+      "ikili": 1.0,
+      "uclu": 1.0
+     }
+    }
+   },
+   "retention": {
+    "once": {
+     "kept": 0.827083,
+     "skipped": 0.991753
+    },
+    "birlesik": {
+     "kept": 0.996528,
+     "skipped": 0.991753
+    },
+    "butce_iz": {
+     "kept": 0.411111,
+     "skipped": 0.334462
+    },
+    "yeniden": {
+     "kept": 0.996528,
+     "skipped": 0.991753
+    }
+   },
+   "n": 8,
+   "decision": {
+    "checks": {
+     "A_konsolidasyon": true,
+     "B_secim": true,
+     "B_basit_kurali_gecme": false,
+     "B_sira_dayanimi": true,
+     "C_cok_merkez": false,
+     "C_merkez_kaybi": false,
+     "D_yeni_ikili": true,
+     "D_baglam": true,
+     "D_yeni_uclu": true,
+     "D_isaret": true,
+     "D_yanlis_kabul": true
+    },
+    "contrasts": {
+     "son": {
+      "pp": 19.16233,
+      "wins": 8,
+      "avg_abs_pp": 19.16233
+     },
+     "rastgele": {
+      "pp": 17.19618,
+      "wins": 8,
+      "avg_abs_pp": 17.19618
+     },
+     "uyum": {
+      "pp": 2.00955,
+      "wins": 3,
+      "avg_abs_pp": 2.8776
+     },
+     "ters_akis": {
+      "pp": 0.65104,
+      "wins": 3,
+      "avg_abs_pp": 0.68576
+     },
+     "ters_deger": {
+      "pp": 48.19878,
+      "wins": 8,
+      "avg_abs_pp": 48.19878
+     },
+     "tum": {
+      "pp": -1.67101,
+      "wins": 0,
+      "avg_abs_pp": 1.67101
+     },
+     "yakin": {
+      "pp": 63.7934,
+      "wins": 8,
+      "avg_abs_pp": 63.7934
+     },
+     "baglam_yok": {
+      "pp": 38.68924,
+      "wins": 8,
+      "avg_abs_pp": 38.68924
+     },
+     "karisik": {
+      "pp": 77.8125,
+      "wins": 8,
+      "avg_abs_pp": 77.8125
+     },
+     "tek_adim": {
+      "pp": 77.66927,
+      "wins": 8,
+      "avg_abs_pp": 77.66927
+     },
+     "ters_sira": {
+      "pp": 77.36979,
+      "wins": 8,
+      "avg_abs_pp": 77.36979
+     },
+     "butce_iz": {
+      "pp": 76.68837,
+      "wins": 8,
+      "avg_abs_pp": 76.68837
+     },
+     "uc_yakin": {
+      "pp": 70.39497,
+      "wins": 8,
+      "avg_abs_pp": 70.39497
+     },
+     "uc_karisik": {
+      "pp": 76.96181,
+      "wins": 8,
+      "avg_abs_pp": 76.96181
+     },
+     "c_tek": {
+      "pp": 3.04253,
+      "wins": 5,
+      "avg_abs_pp": 4.24913
+     },
+     "c_dogrudan": {
+      "pp": -12.66927,
+      "wins": 0,
+      "avg_abs_pp": 12.66927
+     },
+     "isaret_direct": {
+      "pp": 62.63889,
+      "wins": 8,
+      "avg_abs_pp": 62.63889
+     },
+     "isaret_copy": {
+      "pp": 63.58507,
+      "wins": 8,
+      "avg_abs_pp": 63.58507
+     }
+    },
+    "worst_center_loss_pp": 12.743
+   }
+  }
+ },
+ "totals": {
+  "tarama": {
+   "tasks": {
+    "eski": {
+     "n": 3456,
+     "hit": 17116,
+     "exact": 3292
+    },
+    "tek": {
+     "n": 2304,
+     "hit": 11396,
+     "exact": 2180
+    },
+    "tanidik": {
+     "n": 2304,
+     "hit": 11250,
+     "exact": 2041,
+     "pairs": 1152,
+     "both": 946
+    },
+    "ikili": {
+     "n": 4608,
+     "hit": 22534,
+     "exact": 4102,
+     "pairs": 2304,
+     "both": 1880
+    },
+    "uclu": {
+     "n": 4608,
+     "hit": 22230,
+     "exact": 3813,
+     "pairs": 2304,
+     "both": 1651
+    },
+    "kuralsiz": {
+     "n": 4608,
+     "hit": 4960,
+     "exact": 0,
+     "pairs": 2304,
+     "both": 0
+    }
+   },
+   "blind": {
+    "1": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 74,
+     "accepted": 59,
+     "correct_accepted": 57,
+     "false_accept": 40,
+     "queries": 2304,
+     "accepted_exact": 1225,
+     "accepted_hits": 6751
+    },
+    "2": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 95,
+     "accepted": 93,
+     "correct_accepted": 92,
+     "false_accept": 6,
+     "queries": 2304,
+     "accepted_exact": 1970,
+     "accepted_hits": 10830
+    },
+    "4": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 96,
+     "accepted": 93,
+     "correct_accepted": 93,
+     "false_accept": 0,
+     "queries": 2304,
+     "accepted_exact": 1994,
+     "accepted_hits": 10922
+    },
+    "8": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 96,
+     "accepted": 95,
+     "correct_accepted": 95,
+     "false_accept": 0,
+     "queries": 2304,
+     "accepted_exact": 2025,
+     "accepted_hits": 11145
+    }
+   }
+  },
+  "dogrulama": {
+   "tasks": {
+    "eski": {
+     "n": 3456,
+     "hit": 17165,
+     "exact": 3346
+    },
+    "tek": {
+     "n": 2304,
+     "hit": 11415,
+     "exact": 2202
+    },
+    "tanidik": {
+     "n": 2304,
+     "hit": 11299,
+     "exact": 2100,
+     "pairs": 1152,
+     "both": 1003
+    },
+    "ikili": {
+     "n": 4608,
+     "hit": 22655,
+     "exact": 4266,
+     "pairs": 2304,
+     "both": 2038
+    },
+    "uclu": {
+     "n": 4608,
+     "hit": 22474,
+     "exact": 4113,
+     "pairs": 2304,
+     "both": 1932
+    },
+    "kuralsiz": {
+     "n": 4608,
+     "hit": 4835,
+     "exact": 0,
+     "pairs": 2304,
+     "both": 0
+    }
+   },
+   "blind": {
+    "1": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 65,
+     "accepted": 57,
+     "correct_accepted": 53,
+     "false_accept": 47,
+     "queries": 2304,
+     "accepted_exact": 1201,
+     "accepted_hits": 6398
+    },
+    "2": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 94,
+     "accepted": 92,
+     "correct_accepted": 92,
+     "false_accept": 9,
+     "queries": 2304,
+     "accepted_exact": 2063,
+     "accepted_hits": 10883
+    },
+    "4": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 95,
+     "accepted": 92,
+     "correct_accepted": 92,
+     "false_accept": 0,
+     "queries": 2304,
+     "accepted_exact": 2078,
+     "accepted_hits": 10898
+    },
+    "8": {
+     "known": 96,
+     "unknown": 96,
+     "correct": 96,
+     "accepted": 91,
+     "correct_accepted": 91,
+     "false_accept": 0,
+     "queries": 2304,
+     "accepted_exact": 2073,
+     "accepted_hits": 10806
+    }
+   }
+  }
+ }
+}

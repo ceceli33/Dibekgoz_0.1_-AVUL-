@@ -2,7 +2,11 @@
 
 [**Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/004/AVUL_004.ipynb) · [Kaynak kod](avul004.py) · [Yazılım testleri](test_004.py) · [003 bulguları](../003/SONUC.md)
 
-**Durum · Deney planı.** Tam Colab sonuçları bekleniyor. CPU, Python ve NumPy yeterli. Transformer, hazır ağırlık, metin derlemi ve önceki koşuların özel dosyaları kullanılmaz.
+**Tamamlandı · [004 sonuçları](SONUC.md) · [Toplu veriler](sonuc.json) · [Yeniden hesapla](denetim.py)**
+
+İki panelde de 11 ölçütten 8’i geçti. 004-D’nin beş ölçütü de geçti.
+
+CPU, Python ve NumPy yeterli. Transformer, hazır ağırlık, metin derlemi ve önceki koşuların özel dosyaları kullanılmaz.
 
 **Ana soru (004-D).** Bir öğrenci, ayrı olaylarda gördüğü hareketleri daha önce yan yana gelmedikleri bir sırada uygulayabilir mi? İşlemlerin adlarını gizlediğimizde birkaç örnekten bu sırayı bulup yeni bir girdiye taşıyabilir mi? Bildiği hiçbir sırayla açıklanamayan hareketleri ne sıklıkla yanlış kabul ediyor?
 
