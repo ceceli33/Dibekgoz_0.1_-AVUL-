@@ -85,7 +85,13 @@ Bir kararın geçmesi diğerini garanti etmez. Özellikle eski grubun eksik doğ
 
 ## Tekrar ve kayıt
 
-Colab’da CPU yeterli. Tek hücreyi çalıştırın. Başlangıçta E/H sorulur. **E** seçildiğinde Google hesabınıza izin verin. Defter, ham ve özet JSON dosyalarını AVUL/003 altında yeni bir özel klasöre kaydeder. İki dosyayı Drive’dan geri okuyup yerel kopyalarıyla karşılaştırdıktan sonra **DRIVE KAYDI DOĞRULANDI · 2/2** yazar. **H** seçildiğinde Drive’a bağlanılmaz. H seçilirse veya kayıt doğrulanamazsa özetin indirilmesi başlatılır. GitHub’a otomatik aktarım yapılmaz. Yerel çalıştırma için bu dizinde Python 3.10+ ve NumPy yeterlidir.
+Colab’da CPU yeterli. Tek hücreyi çalıştırın. Başlangıçta **E** seçerseniz Google Drive’a izin verin. **DRIVE HAZIR** mesajından sonra deney başlar. Bu mesajdan önce bağlantı veya yazma denetimi başarısız olursa hesaplama başlamaz.
+
+Ham ve özet JSON dosyaları AVUL/003 altında her koşuya özel bir klasöre yazılır. Geçici dosya ve son kopya okunarak doğrulanır. İki dosyanın SHA-256 değerlerini içeren `TAMAM.json` en son yazılır. Defterin kendisinin bağladığı Drive oturumunda kapanışta eşitleme yapılır. Önceden bağlı oturum açık bırakılır. **DRIVE KAYDI DOĞRULANDI · 2/2** mesajı bağlı klasördeki dosyaların geri okunduğunu belirtir. **H** veya boş yanıt Drive’a bağlanmadan ZIP indirir. Deney sonundaki yazma veya eşitleme hatasında da yerel ZIP hazırlanır. GitHub’a otomatik aktarım yapılmaz.
+
+Kayıt kodu [Dibekgöz 4J REV2.1](https://github.com/ceceli33/Dibekgoz/blob/8935aaca34005d7ce555ff3312ee0f904d34742d/okul/006B/Ders4J_REV2_1/Dibekgoz_006B_Ders4J_REV2_1_T4.ipynb) içindeki E/H, ZIP ve eşitleme adımlarını, [QHM TEST008](https://github.com/ceceli33/Qwen-H3-Memory-/blob/f7e6e9dce9d4d2de486c099aa17dd763bf5851de/deneyler/TEST008/4447c3997a871db5/K0001-af7b0f6c/QHM_TEST008_CPU.ipynb) içindeki Drive bağlantısını ve [QHM TEST010](https://github.com/ceceli33/Qwen-H3-Memory-/blob/f7e6e9dce9d4d2de486c099aa17dd763bf5851de/deneyler/TEST010/REV1/src/calistir.py) içindeki dosya yazma ve denetleme işlevlerini kullanır. AVUL diğer deneylerin Drive dosyalarını okumaz.
+
+Yerel çalıştırma için bu dizinde Python 3.10+ ve NumPy yeterlidir.
 
 ```bash
 python3 -m unittest -v
