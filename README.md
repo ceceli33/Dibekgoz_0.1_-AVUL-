@@ -8,6 +8,12 @@ AVUL, Mustafa Akbaş’ın sıfırdan geliştirdiği bir araştırma projesidir.
 
 [**Colab’da ilk dersi aç**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/000/AVUL_000.ipynb) · [Deney raporu](deneyler/000/SONUC.md) · [Ön araştırma ve mimari](belgeler/ARASTIRMA.md) · [Kaynak kodu](deneyler/000/avul.py)
 
+## Güncel çalışma · Ders 001
+
+[**Seçici hafızayı Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/001/AVUL_001.ipynb) · [Deney planı ve 3B araştırması](deneyler/001/README.md)
+
+Suyun yeri gerçekten değişti mi, yoksa gördüğüm ikinci görüntü yanıltıcı mı? 001, önce bu kararı sonra farklı ağlarda yerel yayılımı sınar. Tam Colab sonucu bekleniyor.
+
 ## İlk ders · Bir kez gör, iki farklı karar ver
 
 Ajan dört yöndeki nesneleri kısa bir an görür. Keşif sırasında rastgele bir yöne uzanır ve yalnızca o seçimin bedeninde yaptığı değişimi hisseder. Nesnelerin adlarını ya da doğru yönü kimse söylemez. Sınavda görüntü kapandıktan sonra önce açlık, sonra aynı görüntü iziyle susuzluk sinyali verilir.
@@ -38,7 +44,7 @@ Ajan dört yöndeki nesneleri kısa bir an görür. Keşif sırasında rastgele 
 | Ders | Öğrencinin karşılaştığı ihtiyaç | Durum |
 |---|---|---|
 | 000 · İlk seçim | Gördüğüm şey, şu anki ihtiyacıma iyi gelir mi? | [CPU pilotu tamamlandı](deneyler/000/sonuc.json) |
-| 001 · Araya giren olay | Son gördüğüm şey, önceki yararlı bilgiyi siliyor mu? | [Deney önerisi](belgeler/ARASTIRMA.md#ders-001) |
+| 001 · Araya giren olay | Son gördüğüm şey, önceki yararlı bilgiyi siliyor mu? | [Koşuya hazır](deneyler/001/README.md) |
 | Sonraki dersler | Yanlış beklentiyi düzeltmek, eski beceriyi korumak ve gerekirse yeni yol açmak | Araştırma hedefi |
 | İlk sözcükler | Bildiğim bir nesneyi başkasından nasıl isterim? | Uzun vadeli hedef |
 
