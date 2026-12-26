@@ -85,7 +85,7 @@ Bir kararın geçmesi diğerini garanti etmez. Özellikle eski grubun eksik doğ
 
 ## Tekrar ve kayıt
 
-Colab’da CPU yeterli. Tek hücreyi çalıştırın. Varsayılan Drive kaydı açıktır. Her koşu AVUL/003 altında yeni bir klasöre ham ve özet JSON dosyası yazar, kopyaları karşılaştırır. Kayıt kapalıysa veya doğrulanamazsa özet indirilir. GitHub’a otomatik aktarım yapılmaz. Yerel çalıştırma için bu dizinde Python 3.10+ ve NumPy yeterlidir.
+Colab’da CPU yeterli. Tek hücreyi çalıştırın. Başlangıçta E/H sorulur. **E** seçildiğinde Google hesabınıza izin verin. Defter, ham ve özet JSON dosyalarını AVUL/003 altında yeni bir özel klasöre kaydeder. İki dosyayı Drive’dan geri okuyup yerel kopyalarıyla karşılaştırdıktan sonra **DRIVE KAYDI DOĞRULANDI · 2/2** yazar. **H** seçildiğinde Drive’a bağlanılmaz. H seçilirse veya kayıt doğrulanamazsa özetin indirilmesi başlatılır. GitHub’a otomatik aktarım yapılmaz. Yerel çalıştırma için bu dizinde Python 3.10+ ve NumPy yeterlidir.
 
 ```bash
 python3 -m unittest -v
