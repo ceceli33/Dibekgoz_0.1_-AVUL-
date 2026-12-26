@@ -1,8 +1,12 @@
 # Dibekgöz 0.1 · AVUL
 **Deneyimden öğrenen, ihtiyacına göre karar veren küçük bir yapay zekâ**  
-Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy · CPU
+Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python, NumPy ve SciPy · CPU
 
 **Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
+
+[**006’yı Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/006/AVUL_006.ipynb) · [Deney planı ve 14 ölçüt](deneyler/006/README.md) · [Kod](deneyler/006/avul006.py) · [Yazılım testleri](deneyler/006/test_006.py)
+
+**006 hazır · Doğrulama sonuçları bekleniyor.** 006-D’de öğrenci kendi seçtiği 12 sorunun ardından bağlantıları değiştiriyor. Öneriyi dört yeni soruyla denetliyor. Eski cevabın yanlış olduğu yeni girdilerde beş hedefi de bulursa düzeltme başarılı sayılıyor. İlk denetimde reddedilen değişiklikler için ikinci bir deneme var. Aynı sayıda rastgele soru soran öğrenciyle karşılaştırarak seçimin ne kazandırdığını ölçüyoruz.
 
 [**005 sonuçları**](deneyler/005/SONUC.md) · [Toplu ölçümler](deneyler/005/sonuc.json) · [Bağımsız denetim](deneyler/005/denetim.py) · [Ek deneyler](deneyler/005/ek_kontrol.py)
 
@@ -40,6 +44,9 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 | [005 A–B · Bellek ve ağ](deneyler/005/SONUC.md) | Ajan hangi kayıtları tutmalı, hangi bağları silmeli? | Yazma oranı %32,03. Ayrı ağda bağ × tur maliyeti %39,84 azaldı. İlk altı dönüş turunda 7,11 F1 puanı kaybedildi. |
 | [005 C · Ortak kural](deneyler/005/SONUC.md) | Hareketlerin etkisi değişse de sıra taşınabilir mi? | Hedef dünyada 100/128 doğru kabul. Aynı sayıda örneği tek dünyadan almaya göre fark yeterli bulunmadı. |
 | [005 D · Gizli sıra](deneyler/005/SONUC.md) | İşlem adları, uzunluk ve ara adımlar gizliyken yol bulunabilir mi? | 103/128 doğru yol ve 2.306/3.072 eksiksiz çıktı. Kendi soru seçiminin tutarlı üstünlüğü gösterilemedi. Doğrulamada genel sonuç 8/14. |
+| [006 A–B · Yerel düzeltme](deneyler/006/README.md) | Neresi değişti ve eski beceri saklanabilir mi? | Hatanın yerini, sağlam bağları ve eski bağlamdaki isabeti ayrı sınayacak. |
+| [006 C · Uzun yol](deneyler/006/README.md) | Sık karşılaşılan ikililer 4–6 adımlı yolları bulmayı kolaylaştırıyor mu? | Eşit aday sayısıyla öğrenilen çiftler, rastgele çiftler ve tek hareketler karşılaştırılacak. |
+| [006 D · Seçerek öğrenme](deneyler/006/README.md) | Ağ kendi sorularıyla yanlışını düzeltebilir mi? | Önce ilk düzeltme ölçülecek. Geçici yanıltma, eski doğruyu bozma ve ikinci denemenin katkısı ayrıca izlenecek. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
 **Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. 004’te ayrı bir yapay dünyada yeni konum eşlemeleri öğreniyor. 005’te sıra ve tekrarlar son gözlemden öğrenilmeye çalışılıyor. Bire bir dönüşüm ailesi, ardışık hesaplama düzeni ve adım üst sınırı önceden tanımlı. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
@@ -93,6 +100,8 @@ Aşağıdaki panel farklı bir deneydir. Her ağda 64 hücre, hücre başına al
 Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19’una ulaşıldı. Her yeri seçen basit kontrol bile 0,996 F1 aldı. Yoğun koşuldaki yüksek puan, geometrinin yararını göstermiyor. Elektrik tüketimi ölçülmedi.
 
 ## Araştırmayı devralacak kişi veya model için
+
+**Güncel aşama** [006 planı](deneyler/006/README.md). 006-D’de ana karar `D_main.local.recovery` ölçümüdür. Önce ilk denetimden sonra düzeltilen ve doğruyken bozulan cevapları incele. Sonra `D_retry` ile `D_retry_random` kollarını karşılaştır. C’de temel haritalar verilir. A, B ve D’de geçmişten öğrenilir. 005 ile 006 farklı sınavlar kullandığından puanları doğrudan gelişim oranına çevirme.
 
 1. Önce [005 sonuçlarını](deneyler/005/SONUC.md), [005 planını](deneyler/005/README.md), [kodu](deneyler/005/avul005.py) ve [testleri](deneyler/005/test_005.py) oku. D’nin ana sonucu sekiz gürültülü gösterimden sonraki ilk karardır. Dört ek sorunun etkisini ayrı tut. Her işaret için doğru yol, tam çıktı ve yanlış kabul farklı ölçümlerdir.
 2. [003 bulgularını](deneyler/003/SONUC.md), [deney tasarımını](deneyler/003/README.md) ve [ek denetimi](deneyler/003/denetim.py) birlikte oku. 003’te grup ve vektör aynı kararda kullanıldı. Vektörün kendi katkısını ayırmak için kayıpsız kontroller gerekli.
