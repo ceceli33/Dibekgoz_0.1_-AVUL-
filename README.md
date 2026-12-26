@@ -4,6 +4,10 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 
 **Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
 
+[**004’ü Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/004/AVUL_004.ipynb) · [Deney planı ve 11 karar ölçütü](deneyler/004/README.md) · [004 kodu](deneyler/004/avul004.py) · [Yazılım testleri](deneyler/004/test_004.py)
+
+**Yeni deney · 004-D.** Öğrenci iki hareketi ayrı ayrı gördü. Onları daha önce birlikte görmediği bir sırada uygulayabilecek mi? İkinci sınamada hareketlerin adları da gizleniyor. Öğrencinin birkaç örnekten yeni bir işaretin hangi sırayı temsil ettiğini çıkarmasını, başka girdilerde sonucu bulmasını ve tanımadığı bir işlemi reddetmesini sınayacağız. Tam koşunun sonuçları bekleniyor.
+
 **Son bulgu · 003.** Ortamdaki bağların %10’u değiştiğinde grup belleği ilk eksik ipucunda 17,53 F1 puanı kazandırdı. %25 değişimde kazanç 5,99 puana indi. %50 değişimde 1,82 puan kaybettirdi. Birlikte görülen bağları gruplamak yararlıydı. Basit adres listesi, çok boyutlu vektörle benzer başarıyı 4,57 kat daha küçük arşivle sağladı.
 
 [**003 sonuçları**](deneyler/003/SONUC.md) · [Ölçümler](deneyler/003/sonuc.json) · [Sıra deneyi](deneyler/003/ek_olcumler.json) · [Tekrar kodu](deneyler/003/denetim.py) · [003 Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/003/AVUL_003.ipynb)
@@ -25,9 +29,11 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 | [002 B · Grup belleği](deneyler/002/SONUC.md) | Tanıdık ortam ne kadar hızlı geri geliyor? | Dönüşün ilk beş turunda altı grup 0,837 F1, basit kural 0,652 F1. Tek tek adresleri geri açmak 0,595 F1 verdi. |
 | [002 C · Çok boyutlu bellek](deneyler/002/SONUC.md) | Tek vektörde 16 ilişkinin tümü doğru okunuyor mu? | Ek denetimde 512 boyutta 316/512, 1.024 boyutta 508/512 hatasız paket. Doğrudan adres listesi daha az yer tutuyor. |
 | [003 · Birleşik bellek](deneyler/003/SONUC.md) | Hangi bağlar birlikte hatırlanmalı? | %10 ve %25 değişim ortalamasında grupları karıştırmak 11,84 puan kaybettirdi. Küçülme sonrasında eski grubu koruma ölçütü geçmedi. |
+| [004 A–C · Kalıcı bağlantılar](deneyler/004/README.md) | Geçici örnekler silinince ne kalır? | Kayıt yararını öğrenen seçici, kısa adres tablosu ve üç ayrı boyutta birlikte tutulan ilişkiler karşılaştırılacak. |
+| [004 D · Yeni duruma aktarım](deneyler/004/README.md) | Gözlemlerden çıkarılan ilişki yeni bir sırada ve yeni bir işarette kullanılabilir mi? | Yeni ikililer ve üçlüler, değişen bağlam, 1–8 gösterimden sonra tanıma ve hatalı kabul. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
-**Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
+**Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. 004’te ayrı bir yapay dünyada yeni konum eşlemeleri öğreniyor. Bire bir dönüşüm ailesi ve işlemleri sırayla uygulama yöntemi önceden tanımlı. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
 
 ## 003 · Değişim, düzeltme ve unutma
 
@@ -68,8 +74,8 @@ Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19�
 ## Araştırmayı devralacak kişi veya model için
 
 1. [003 bulgularını](deneyler/003/SONUC.md), [deney tasarımını](deneyler/003/README.md) ve [ek denetimi](deneyler/003/denetim.py) birlikte oku. 003’te grup ve vektör aynı kararda kullanıldı. Vektörün kendi katkısını ayırmak için kayıpsız kontroller gerekli.
-2. Ayrı deneyimlerden çıkardığı ortak ilişkiyi yeni bir birleşime taşıyabilen bir öğrenci tasarla. Daha önce görülen örnekler, yeni birleşimler ve yeni sıralar için sonuçları ayrı ölç.
-3. Basit yöntemlere karşı karşılaştırma yap. Kayıtların küçülmesi, hatırlanan bilgi, süre ve toplam bellek farklı ölçülerdir.
+2. [004 planını](deneyler/004/README.md) ve [uygulamayı](deneyler/004/avul004.py) incele. Ana karşılaştırma hareket başına 24 blokta, yeni işaret sınaması dört gösterimdedir. Tarama ve doğrulama gruplarını ayrı tut.
+3. İlk doğru yön seçimini, tüm hedefleri bulmayı ve ilgisiz bir işareti yanlış kabul etmeyi ayrı raporla. Yakın örnek, basit duyusal uyum ve doğrudan tablo kontrollerini koru. Arşiv boyutu toplam RAM tüketimini göstermez.
 4. Her deneyi ayrı dizinde tut. Olumsuz sonuçları da kaydet. Özel arşivlerden yalnız kimliksiz ölçümleri yayımla. Üstteki tabloya son doğrulanmış kararı ve sıradaki soruyu yaz.
 
 ## Ders 000 · Başlangıç deneyi
