@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1180" viewBox="0 0 960 1180" role="img" aria-labelledby="title desc" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="title">AVUL 003 · Bellek ve değişen bağlantılar</title>
+<desc id="desc">Sekiz doğrulama başlangıcının ortalaması. Değişen bağ oranları sırasıyla %0, %10, %25, %50, %75 ve %100. Birleşik belleğin ilk F1 değerleri 0,925, 0,846, 0,728, 0,650, 0,668, 0,665. Bellek okuması kapalıyken 0,671, 0,671, 0,668, 0,669, 0,670, 0,667. Değişim yokken geçersiz bağ yok. Sonraki beş koşulda geçersiz bağların açılma oranı ilk ipucunda %82,0, %61,3, %14,8, %2,0, %1,9, üçüncü ipucunda %4,3, %3,0, %0,9, %0,1, %0,1.</desc>
+<rect width="960" height="1180" fill="#ffffff"/>
+<text x="34.0" y="42.0" fill="#007263" font-size="22" font-weight="700" text-anchor="start">AVUL 003</text>
+<text x="922.0" y="42.0" fill="#485e6f" font-size="21" font-weight="400" text-anchor="end">8 doğrulama başlangıcının ortalaması</text>
+<line x1="34.00" y1="62.00" x2="926.00" y2="62.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="34.0" y="110.0" fill="#112d40" font-size="34" font-weight="700" text-anchor="start">İlk ipucundan sonra bağlantı tahmini</text>
+<text x="34.0" y="148.0" fill="#485e6f" font-size="23" font-weight="400" text-anchor="start">F1 puanı · Yüksek değer daha iyi</text>
+<line x1="110.00" y1="194.00" x2="176.00" y2="194.00" stroke="#007263" stroke-width="4.5"/>
+<circle cx="143.00" cy="194.00" r="6.5" fill="#007263" stroke="#ffffff" stroke-width="1.2"/>
+<text x="192.0" y="202.0" fill="#007263" font-size="24" font-weight="700" text-anchor="start">Birleşik bellek</text>
+<line x1="486.00" y1="194.00" x2="552.00" y2="194.00" stroke="#304e88" stroke-width="4.5" stroke-dasharray="13 9"/>
+<rect x="510.00" y="185.00" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<text x="568.0" y="202.0" fill="#304e88" font-size="24" font-weight="700" text-anchor="start">Bellek okuması kapalı</text>
+<line x1="112.00" y1="490.00" x2="900.00" y2="490.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="66.0" y="497.0" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">0,6</text>
+<line x1="112.00" y1="428.00" x2="900.00" y2="428.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="66.0" y="435.0" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">0,7</text>
+<line x1="112.00" y1="366.00" x2="900.00" y2="366.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="66.0" y="373.0" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">0,8</text>
+<line x1="112.00" y1="304.00" x2="900.00" y2="304.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="66.0" y="311.0" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">0,9</text>
+<line x1="112.00" y1="242.00" x2="900.00" y2="242.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="66.0" y="249.0" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">1,0</text>
+<line x1="112.00" y1="490.00" x2="112.00" y2="497.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="112.0" y="538.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">0</text>
+<line x1="190.80" y1="490.00" x2="190.80" y2="497.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="190.8" y="538.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">10</text>
+<line x1="309.00" y1="490.00" x2="309.00" y2="497.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="309.0" y="538.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">25</text>
+<line x1="506.00" y1="490.00" x2="506.00" y2="497.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="506.0" y="538.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">50</text>
+<line x1="703.00" y1="490.00" x2="703.00" y2="497.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="703.0" y="538.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">75</text>
+<line x1="900.00" y1="490.00" x2="900.00" y2="497.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="900.0" y="538.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">100</text>
+<text x="506.0" y="574.0" fill="#485e6f" font-size="23" font-weight="400" text-anchor="middle">Değişen bağ oranı (%)</text>
+<polyline points="112.00,446.05 190.80,446.00 309.00,447.72 506.00,447.53 703.00,446.90 900.00,448.39" stroke="#304e88" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-dasharray="13 9"/>
+<rect x="103.00" y="437.05" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="181.80" y="437.00" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="300.00" y="438.72" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="497.00" y="438.53" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="694.00" y="437.90" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="891.00" y="439.39" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<polyline points="112.00,288.27 190.80,337.35 309.00,410.61 506.00,458.82 703.00,447.85 900.00,449.43" stroke="#007263" fill="none" stroke-width="4.5" stroke-linejoin="round"/>
+<circle cx="112.00" cy="288.27" r="6.5" fill="#007263" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="190.80" cy="337.35" r="6.5" fill="#007263" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="309.00" cy="410.61" r="6.5" fill="#007263" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="506.00" cy="458.82" r="6.5" fill="#007263" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="703.00" cy="447.85" r="6.5" fill="#007263" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="900.00" cy="449.43" r="6.5" fill="#007263" stroke="#ffffff" stroke-width="1.2"/>
+<text x="105.0" y="266.3" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,925</text>
+<text x="105.0" y="266.3" fill="#007263" font-size="22" font-weight="700" text-anchor="middle">0,925</text>
+<text x="105.0" y="480.0" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,671</text>
+<text x="105.0" y="480.0" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">0,671</text>
+<text x="194.8" y="315.3" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,846</text>
+<text x="194.8" y="315.3" fill="#007263" font-size="22" font-weight="700" text-anchor="middle">0,846</text>
+<text x="194.8" y="480.0" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,671</text>
+<text x="194.8" y="480.0" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">0,671</text>
+<text x="309.0" y="388.6" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,728</text>
+<text x="309.0" y="388.6" fill="#007263" font-size="22" font-weight="700" text-anchor="middle">0,728</text>
+<text x="309.0" y="481.7" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,668</text>
+<text x="309.0" y="481.7" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">0,668</text>
+<text x="506.0" y="425.5" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,650</text>
+<text x="506.0" y="425.5" fill="#007263" font-size="22" font-weight="700" text-anchor="middle">0,650</text>
+<text x="506.0" y="492.8" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,669</text>
+<text x="506.0" y="492.8" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">0,669</text>
+<text x="703.0" y="424.9" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,668</text>
+<text x="703.0" y="424.9" fill="#007263" font-size="22" font-weight="700" text-anchor="middle">0,668</text>
+<text x="703.0" y="481.8" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,670</text>
+<text x="703.0" y="481.8" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">0,670</text>
+<text x="900.0" y="426.4" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,665</text>
+<text x="900.0" y="426.4" fill="#007263" font-size="22" font-weight="700" text-anchor="middle">0,665</text>
+<text x="900.0" y="483.4" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">0,667</text>
+<text x="900.0" y="483.4" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">0,667</text>
+<line x1="34.00" y1="602.00" x2="926.00" y2="602.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="34.0" y="652.0" fill="#112d40" font-size="34" font-weight="700" text-anchor="start">Geçersiz bağların yeniden açılma oranı</text>
+<text x="34.0" y="690.0" fill="#485e6f" font-size="23" font-weight="400" text-anchor="start">Birleşik bellek · Düşük değer daha iyi</text>
+<line x1="110.00" y1="734.00" x2="176.00" y2="734.00" stroke="#b33f16" stroke-width="4.5"/>
+<circle cx="143.00" cy="734.00" r="6.5" fill="#b33f16" stroke="#ffffff" stroke-width="1.2"/>
+<text x="192.0" y="742.0" fill="#b33f16" font-size="24" font-weight="700" text-anchor="start">İlk ipucu</text>
+<line x1="486.00" y1="734.00" x2="552.00" y2="734.00" stroke="#304e88" stroke-width="4.5" stroke-dasharray="13 9"/>
+<rect x="510.00" y="725.00" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<text x="568.0" y="742.0" fill="#304e88" font-size="24" font-weight="700" text-anchor="start">Üçüncü ipucu</text>
+<line x1="112.00" y1="1010.00" x2="900.00" y2="1010.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="82.0" y="1017.0" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">%0</text>
+<line x1="112.00" y1="953.25" x2="900.00" y2="953.25" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="82.0" y="960.2" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">%25</text>
+<line x1="112.00" y1="896.50" x2="900.00" y2="896.50" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="82.0" y="903.5" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">%50</text>
+<line x1="112.00" y1="839.75" x2="900.00" y2="839.75" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="82.0" y="846.8" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">%75</text>
+<line x1="112.00" y1="783.00" x2="900.00" y2="783.00" stroke="#d5dee5" stroke-width="1.6"/>
+<text x="82.0" y="790.0" fill="#485e6f" font-size="22" font-weight="400" text-anchor="end">%100</text>
+<line x1="112.00" y1="1010.00" x2="112.00" y2="1017.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="112.0" y="1079.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">0</text>
+<line x1="190.80" y1="1010.00" x2="190.80" y2="1017.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="190.8" y="1079.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">10</text>
+<line x1="309.00" y1="1010.00" x2="309.00" y2="1017.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="309.0" y="1079.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">25</text>
+<line x1="506.00" y1="1010.00" x2="506.00" y2="1017.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="506.0" y="1079.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">50</text>
+<line x1="703.00" y1="1010.00" x2="703.00" y2="1017.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="703.0" y="1079.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">75</text>
+<line x1="900.00" y1="1010.00" x2="900.00" y2="1017.00" stroke="#485e6f" stroke-width="1.5"/>
+<text x="900.0" y="1079.0" fill="#112d40" font-size="23" font-weight="700" text-anchor="middle">100</text>
+<text x="506.0" y="1115.0" fill="#485e6f" font-size="23" font-weight="400" text-anchor="middle">Değişen bağ oranı (%)</text>
+<polyline points="190.80,1000.25 309.00,1003.08 506.00,1008.05 703.00,1009.70 900.00,1009.78" stroke="#304e88" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-dasharray="13 9"/>
+<rect x="181.80" y="991.25" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="300.00" y="994.08" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="497.00" y="999.05" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="694.00" y="1000.70" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<rect x="891.00" y="1000.78" width="18" height="18" fill="white" stroke="#304e88" stroke-width="3.5"/>
+<polyline points="190.80,823.79 309.00,870.96 506.00,976.39 703.00,1005.45 900.00,1005.70" stroke="#b33f16" fill="none" stroke-width="4.5" stroke-linejoin="round"/>
+<circle cx="190.80" cy="823.79" r="6.5" fill="#b33f16" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="309.00" cy="870.96" r="6.5" fill="#b33f16" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="506.00" cy="976.39" r="6.5" fill="#b33f16" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="703.00" cy="1005.45" r="6.5" fill="#b33f16" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="900.00" cy="1005.70" r="6.5" fill="#b33f16" stroke="#ffffff" stroke-width="1.2"/>
+<text x="190.8" y="800.8" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%82,0</text>
+<text x="190.8" y="800.8" fill="#b33f16" font-size="22" font-weight="700" text-anchor="middle">%82,0</text>
+<text x="190.8" y="1036.2" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%4,3</text>
+<text x="190.8" y="1036.2" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">%4,3</text>
+<text x="309.0" y="848.0" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%61,3</text>
+<text x="309.0" y="848.0" fill="#b33f16" font-size="22" font-weight="700" text-anchor="middle">%61,3</text>
+<text x="309.0" y="1039.1" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%3,0</text>
+<text x="309.0" y="1039.1" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">%3,0</text>
+<text x="506.0" y="953.4" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%14,8</text>
+<text x="506.0" y="953.4" fill="#b33f16" font-size="22" font-weight="700" text-anchor="middle">%14,8</text>
+<text x="506.0" y="1044.0" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%0,9</text>
+<text x="506.0" y="1044.0" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">%0,9</text>
+<text x="703.0" y="982.4" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%2,0</text>
+<text x="703.0" y="982.4" fill="#b33f16" font-size="22" font-weight="700" text-anchor="middle">%2,0</text>
+<text x="703.0" y="1045.7" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%0,1</text>
+<text x="703.0" y="1045.7" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">%0,1</text>
+<text x="900.0" y="982.7" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%1,9</text>
+<text x="900.0" y="982.7" fill="#b33f16" font-size="22" font-weight="700" text-anchor="middle">%1,9</text>
+<text x="900.0" y="1045.8" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" aria-hidden="true">%0,1</text>
+<text x="900.0" y="1045.8" fill="#304e88" font-size="22" font-weight="700" text-anchor="middle">%0,1</text>
+<text x="112.0" y="1006.0" fill="#485e6f" font-size="23" font-weight="700" text-anchor="middle">—</text>
+<text x="506.0" y="1156.0" fill="#485e6f" font-size="21" font-weight="400" text-anchor="middle">Değişim %0 iken geçersiz bağ yoktur. Bu oran hesaplanamaz.</text>
+</svg>

@@ -4,11 +4,9 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 
 **Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
 
-[**003’ü Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/003/AVUL_003.ipynb) · [003 planı ve karar ölçütleri](deneyler/003/README.md) · [Kod](deneyler/003/avul003.py)
+**Son bulgu · 003.** Ortamdaki bağların %10’u değiştiğinde grup belleği ilk eksik ipucunda 17,53 F1 puanı kazandırdı. %25 değişimde kazanç 5,99 puana indi. %50 değişimde 1,82 puan kaybettirdi. Birlikte görülen bağları gruplamak yararlıydı. Basit adres listesi, çok boyutlu vektörle benzer başarıyı 4,57 kat daha küçük arşivle sağladı.
 
-**Yeni deney · 003.** Ağ, birlikte gördüğü bağlantıları grup başına tek bir vektörde saklıyor. Eski dünyanın bir kısmı değiştiğinde eksik bir ipucundan hâlâ geçerli olan bağları tamamlayabilir mi? Kaç yanlış anı ürettiğini, değişen grup sayısını ve her grup için seçtiği boyutun maliyetini ölçüyoruz. Tam koşunun sonuçları bekleniyor.
-
-**Son bulgu · 002.** Ağ, çevrenin gerektirdiği bağlantı sayısı azalınca ortalama 384 etkin bağdan 129’a indi, sonra yeniden 384’e çıktı. Eski ortama dönünce birlikte çalışan bağları grup halinde hatırlamak ilk beş turda basit kuralı sekiz doğrulama başlangıcının tamamında geçti. İlk kez görülen düzlemde basit kural daha hızlı öğrendi.
+[**003 sonuçları**](deneyler/003/SONUC.md) · [Ölçümler](deneyler/003/sonuc.json) · [Sıra deneyi](deneyler/003/ek_olcumler.json) · [Tekrar kodu](deneyler/003/denetim.py) · [003 Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/003/AVUL_003.ipynb)
 
 [**002 sonuçlarını oku**](deneyler/002/SONUC.md) · [Kimliksiz ölçümler](deneyler/002/sonuc.json) · [Bağımsız denetim](deneyler/002/denetim.py)
 
@@ -26,10 +24,18 @@ Mustafa Akbaş · 26 Aralık 2026 · Araştırma prototipi · Python ve NumPy ·
 | [002 A · Bağlantı gelişimi](deneyler/002/SONUC.md) | Ağ hangi bağlantıları koruyor? | 11 kol, 16 başlangıç. Tek bağ belleğinde budamasız kola göre %49,88 daha az etkin bağ kullanımı. Hız kazancı belirsiz. |
 | [002 B · Grup belleği](deneyler/002/SONUC.md) | Tanıdık ortam ne kadar hızlı geri geliyor? | Dönüşün ilk beş turunda altı grup 0,837 F1, basit kural 0,652 F1. Tek tek adresleri geri açmak 0,595 F1 verdi. |
 | [002 C · Çok boyutlu bellek](deneyler/002/SONUC.md) | Tek vektörde 16 ilişkinin tümü doğru okunuyor mu? | Ek denetimde 512 boyutta 316/512, 1.024 boyutta 508/512 hatasız paket. Doğrudan adres listesi daha az yer tutuyor. |
-| [003 · Birleşik bellek](deneyler/003/README.md) | Eksik ipucuyla hangi grubu geri getirmeli, hangi eski bağdan vazgeçmeli? | Plan hazır. Altı değişim oranı, 20 karşılaştırma kolu, 8 tarama ve 8 doğrulama başlangıcı. |
+| [003 · Birleşik bellek](deneyler/003/SONUC.md) | Hangi bağlar birlikte hatırlanmalı? | %10 ve %25 değişim ortalamasında grupları karıştırmak 11,84 puan kaybettirdi. Küçülme sonrasında eski grubu koruma ölçütü geçmedi. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
 **Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
+
+## 003 · Değişim, düzeltme ve unutma
+
+![Bağların değişme oranına göre ilk F1 ve ilk üç ipucunda yanlış geri çağırma](belgeler/003_donus.svg)
+
+%10 değişimde geçersiz 512 eski bağdan 420’si ilk tahmine girdi. Üçüncü ipucunda bu sayı 22’ye indi. Ağ, yakın gözlemlerde destek bulmayan bağları araştırmacının belirlediği kuralla geri çekti.
+
+Uzun süre tek örüntü görülünce kaynak başına ortalama grup sayısı 4,05’ten 1,05’e düştü. İlk ortama dönüşte F1 de 0,925’ten 0,670’e indi. [Ek sıra sınamasında](deneyler/003/SONUC.md) aynı dört örüntüden hangisinin en son tekrarlandığı, ilk grubun korunup korunmayacağını belirledi. Bu nedenle sıradaki soru, geçici örnekler silindiğinde ayrı deneyimlerden öğrenilen ortak bir ilişkinin yeni bir duruma taşınıp taşınamayacağı.
 
 ## 002 · Değişen çevrede bellek
 
@@ -37,7 +43,7 @@ Her kaynak hücre önce tahmin yapar, sonra eksik ve gürültülü bir gözlem a
 
 ![Tek bağ belleği ve budamasız kontrolün karşılaştırması](belgeler/002_baglar.svg)
 
-İlk ortama dönüşte altı grup saklayan ağın F1 puanı bir tur gözlemden sonra 0,077’den 0,994’e çıktı. Aynı akışın ek denetiminde, o anki gözlemde bulunmayan 228 bağlantı geri açıldı. 226’sı doğruydu. İlk ortam bu deneyde aynen geri geldi. Bir kısmı değişmişse ne olacağı henüz bilinmiyor.
+İlk ortama dönüşte altı grup saklayan ağın F1 puanı bir tur gözlemden sonra 0,077’den 0,994’e çıktı. Aynı akışın ek denetiminde, o anki gözlemde bulunmayan 228 bağlantı geri açıldı. 226’sı doğruydu. İlk ortam bu deneyde aynen geri geldi. 003’te değişim oranını da sınadık.
 
 ![Altı grup, basit kural, tek bağ ve pasif arşiv için dönüşün ilk beş turu](belgeler/002_donus.svg)
 
@@ -61,9 +67,9 @@ Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19�
 
 ## Araştırmayı devralacak kişi veya model için
 
-1. [002 sonuçlarını](deneyler/002/SONUC.md) ve [003 planını](deneyler/003/README.md) birlikte oku. 002’de grup hatırlama ve vektörde ilişki saklama ayrı deneylerdi. 003’te tek karar sürecinde birleşiyorlar. Önceki ağırlıklara ihtiyaç yok.
-2. [003 kodunu](deneyler/003/avul003.py) ve [denetimleri](deneyler/003/test_003.py) incele. Doğrulama başlangıçlarını ayrı tut. İlk ipucunda tamamlanan doğru bağları, yanlış açılan eski bağları ve üçüncü ipucundaki düzeltmeyi birlikte raporla.
-3. Grup yapısını, vektörün katkısını ve küçülmenin unutma bedelini ayrı değerlendir. Aynı bayt sınırındaki kayıpsız adres listesi ve maske ile kıyasla. Paket boyuna ek olarak ortak sözlük maliyetini belirt.
+1. [003 bulgularını](deneyler/003/SONUC.md), [deney tasarımını](deneyler/003/README.md) ve [ek denetimi](deneyler/003/denetim.py) birlikte oku. 003’te grup ve vektör aynı kararda kullanıldı. Vektörün kendi katkısını ayırmak için kayıpsız kontroller gerekli.
+2. Ayrı deneyimlerden çıkardığı ortak ilişkiyi yeni bir birleşime taşıyabilen bir öğrenci tasarla. Daha önce görülen örnekler, yeni birleşimler ve yeni sıralar için sonuçları ayrı ölç.
+3. Basit yöntemlere karşı karşılaştırma yap. Kayıtların küçülmesi, hatırlanan bilgi, süre ve toplam bellek farklı ölçülerdir.
 4. Her deneyi ayrı dizinde tut. Olumsuz sonuçları da kaydet. Özel arşivlerden yalnız kimliksiz ölçümleri yayımla. Üstteki tabloya son doğrulanmış kararı ve sıradaki soruyu yaz.
 
 ## Ders 000 · Başlangıç deneyi

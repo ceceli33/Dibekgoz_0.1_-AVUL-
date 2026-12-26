@@ -1,0 +1,378 @@
+{
+  "revision": "AVUL_003_R1",
+  "panel": "dogrulama",
+  "retention": {
+    "birlesik": {
+      "all": {
+        "before": {
+          "n": 512,
+          "exact": 469,
+          "pin": 0,
+          "tp": 4773,
+          "fp": 421,
+          "fn": 347,
+          "used": 464,
+          "slots": 2075,
+          "f1_pooled": 0.925538,
+          "f1_seed_mean": 0.925364
+        },
+        "after": {
+          "n": 512,
+          "exact": 0,
+          "pin": 0,
+          "tp": 2795,
+          "fp": 426,
+          "fn": 2325,
+          "used": 3,
+          "slots": 540,
+          "f1_pooled": 0.670183,
+          "f1_seed_mean": 0.670086
+        }
+      },
+      "2": {
+        "before": {
+          "n": 160,
+          "exact": 149,
+          "pin": 0,
+          "tp": 1506,
+          "fp": 139,
+          "fn": 74,
+          "used": 150,
+          "slots": 332,
+          "f1_pooled": 0.933953,
+          "f1_seed_mean": 0.93373
+        },
+        "after": {
+          "n": 160,
+          "exact": 0,
+          "pin": 0,
+          "tp": 879,
+          "fp": 138,
+          "fn": 701,
+          "used": 0,
+          "slots": 167,
+          "f1_pooled": 0.676935,
+          "f1_seed_mean": 0.676807
+        }
+      },
+      "4": {
+        "before": {
+          "n": 160,
+          "exact": 145,
+          "pin": 0,
+          "tp": 1486,
+          "fp": 131,
+          "fn": 130,
+          "used": 142,
+          "slots": 675,
+          "f1_pooled": 0.91927,
+          "f1_seed_mean": 0.919081
+        },
+        "after": {
+          "n": 160,
+          "exact": 0,
+          "pin": 0,
+          "tp": 872,
+          "fp": 134,
+          "fn": 744,
+          "used": 1,
+          "slots": 178,
+          "f1_pooled": 0.665141,
+          "f1_seed_mean": 0.664539
+        }
+      },
+      "6": {
+        "before": {
+          "n": 192,
+          "exact": 175,
+          "pin": 0,
+          "tp": 1781,
+          "fp": 151,
+          "fn": 143,
+          "used": 172,
+          "slots": 1068,
+          "f1_pooled": 0.923755,
+          "f1_seed_mean": 0.92322
+        },
+        "after": {
+          "n": 192,
+          "exact": 0,
+          "pin": 0,
+          "tp": 1044,
+          "fp": 154,
+          "fn": 880,
+          "used": 2,
+          "slots": 195,
+          "f1_pooled": 0.668802,
+          "f1_seed_mean": 0.668392
+        }
+      }
+    },
+    "iz_koru": {
+      "all": {
+        "before": {
+          "n": 512,
+          "exact": 469,
+          "pin": 175,
+          "tp": 4773,
+          "fp": 421,
+          "fn": 347,
+          "used": 464,
+          "slots": 2075,
+          "f1_pooled": 0.925538,
+          "f1_seed_mean": 0.925364
+        },
+        "after": {
+          "n": 512,
+          "exact": 174,
+          "pin": 174,
+          "tp": 3524,
+          "fp": 423,
+          "fn": 1596,
+          "used": 170,
+          "slots": 735,
+          "f1_pooled": 0.777324,
+          "f1_seed_mean": 0.777191
+        }
+      },
+      "2": {
+        "before": {
+          "n": 160,
+          "exact": 149,
+          "pin": 0,
+          "tp": 1506,
+          "fp": 139,
+          "fn": 74,
+          "used": 150,
+          "slots": 332,
+          "f1_pooled": 0.933953,
+          "f1_seed_mean": 0.93373
+        },
+        "after": {
+          "n": 160,
+          "exact": 0,
+          "pin": 0,
+          "tp": 879,
+          "fp": 138,
+          "fn": 701,
+          "used": 0,
+          "slots": 172,
+          "f1_pooled": 0.676935,
+          "f1_seed_mean": 0.676807
+        }
+      },
+      "4": {
+        "before": {
+          "n": 160,
+          "exact": 145,
+          "pin": 0,
+          "tp": 1486,
+          "fp": 131,
+          "fn": 130,
+          "used": 142,
+          "slots": 675,
+          "f1_pooled": 0.91927,
+          "f1_seed_mean": 0.919081
+        },
+        "after": {
+          "n": 160,
+          "exact": 0,
+          "pin": 0,
+          "tp": 872,
+          "fp": 134,
+          "fn": 744,
+          "used": 1,
+          "slots": 183,
+          "f1_pooled": 0.665141,
+          "f1_seed_mean": 0.664539
+        }
+      },
+      "6": {
+        "before": {
+          "n": 192,
+          "exact": 175,
+          "pin": 175,
+          "tp": 1781,
+          "fp": 151,
+          "fn": 143,
+          "used": 172,
+          "slots": 1068,
+          "f1_pooled": 0.923755,
+          "f1_seed_mean": 0.92322
+        },
+        "after": {
+          "n": 192,
+          "exact": 174,
+          "pin": 174,
+          "tp": 1773,
+          "fp": 151,
+          "fn": 151,
+          "used": 169,
+          "slots": 380,
+          "f1_pooled": 0.921518,
+          "f1_seed_mean": 0.920861
+        }
+      }
+    },
+    "alti_yuva": {
+      "all": {
+        "before": {
+          "n": 512,
+          "exact": 469,
+          "pin": 0,
+          "tp": 4751,
+          "fp": 422,
+          "fn": 369,
+          "used": 461,
+          "slots": 2175,
+          "f1_pooled": 0.923152,
+          "f1_seed_mean": 0.922948
+        },
+        "after": {
+          "n": 512,
+          "exact": 467,
+          "pin": 0,
+          "tp": 4735,
+          "fp": 422,
+          "fn": 385,
+          "used": 457,
+          "slots": 2196,
+          "f1_pooled": 0.921475,
+          "f1_seed_mean": 0.921284
+        }
+      },
+      "2": {
+        "before": {
+          "n": 160,
+          "exact": 149,
+          "pin": 0,
+          "tp": 1497,
+          "fp": 140,
+          "fn": 83,
+          "used": 149,
+          "slots": 337,
+          "f1_pooled": 0.930681,
+          "f1_seed_mean": 0.930541
+        },
+        "after": {
+          "n": 160,
+          "exact": 149,
+          "pin": 0,
+          "tp": 1497,
+          "fp": 140,
+          "fn": 83,
+          "used": 149,
+          "slots": 345,
+          "f1_pooled": 0.930681,
+          "f1_seed_mean": 0.930541
+        }
+      },
+      "4": {
+        "before": {
+          "n": 160,
+          "exact": 145,
+          "pin": 0,
+          "tp": 1473,
+          "fp": 131,
+          "fn": 143,
+          "used": 140,
+          "slots": 686,
+          "f1_pooled": 0.914907,
+          "f1_seed_mean": 0.91458
+        },
+        "after": {
+          "n": 160,
+          "exact": 143,
+          "pin": 0,
+          "tp": 1457,
+          "fp": 131,
+          "fn": 159,
+          "used": 136,
+          "slots": 699,
+          "f1_pooled": 0.909488,
+          "f1_seed_mean": 0.909122
+        }
+      },
+      "6": {
+        "before": {
+          "n": 192,
+          "exact": 175,
+          "pin": 0,
+          "tp": 1781,
+          "fp": 151,
+          "fn": 143,
+          "used": 172,
+          "slots": 1152,
+          "f1_pooled": 0.923755,
+          "f1_seed_mean": 0.92322
+        },
+        "after": {
+          "n": 192,
+          "exact": 175,
+          "pin": 0,
+          "tp": 1781,
+          "fp": 151,
+          "fn": 143,
+          "used": 172,
+          "slots": 1152,
+          "f1_pooled": 0.923755,
+          "f1_seed_mean": 0.92322
+        }
+      }
+    }
+  },
+  "order": {
+    "ABCBCAD": {
+      "before": {
+        "n": 160,
+        "exact": 145,
+        "pin": 145,
+        "tp": 1478,
+        "fp": 131,
+        "fn": 138,
+        "used": 141,
+        "slots": 677,
+        "f1_pooled": 0.916589,
+        "f1_seed_mean": 0.916052
+      },
+      "after": {
+        "n": 160,
+        "exact": 145,
+        "pin": 145,
+        "tp": 1503,
+        "fp": 131,
+        "fn": 113,
+        "used": 144,
+        "slots": 320,
+        "f1_pooled": 0.924923,
+        "f1_seed_mean": 0.92457
+      }
+    },
+    "ABCACBD": {
+      "before": {
+        "n": 160,
+        "exact": 145,
+        "pin": 0,
+        "tp": 1486,
+        "fp": 131,
+        "fn": 130,
+        "used": 142,
+        "slots": 680,
+        "f1_pooled": 0.91927,
+        "f1_seed_mean": 0.919081
+      },
+      "after": {
+        "n": 160,
+        "exact": 0,
+        "pin": 0,
+        "tp": 872,
+        "fp": 131,
+        "fn": 744,
+        "used": 1,
+        "slots": 320,
+        "f1_pooled": 0.665903,
+        "f1_seed_mean": 0.665334
+      }
+    }
+  }
+}

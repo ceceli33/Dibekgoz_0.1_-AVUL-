@@ -2,7 +2,13 @@
 
 [**Colab’da çalıştır**](https://colab.research.google.com/github/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/003/AVUL_003.ipynb) · [Kaynak kod](avul003.py) · [Yazılım testleri](test_003.py) · [002 bulguları](../002/SONUC.md)
 
-**Deney planı · Tam koşunun sonuçları bekleniyor.** 002’de eski ortam aynen geri geldiğinde grup belleği başarılıydı. Vektörde ilişki saklama ayrı bir sınavdı. 003’te her yerel grup tek bir ikili vektör olarak kaydediliyor. Öğrenci, geri döndüğü ortamı kısmen görüyor. Geçerli eski bağları hatırlarken eskimiş bağları da yanlışlıkla geri getiriyor mu?
+**003 tamamlandı.** [Sonuç raporu](SONUC.md) · [Kimliksiz ölçümler](sonuc.json) · [Ek inceleme](ek_olcumler.json) · [Denetim kodu](denetim.py) · [Koşu öncesi plan](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/98bf77f7d97068526a9231fc2f241e7037b971f2/deneyler/003/README.md)
+
+%10 ve %25 değişimin ortalamasında grup arşivini okumak ilk ipucundaki F1’i 11,76 puan artırdı. Değişken boyutlu vektörler, aynı grupları saklayan adres maskesini geçemedi. Sakin dönemde grup sayısı %73,98 azaldı ve eski ortamı hatırlama 25,53 puan geriledi.
+
+## Deney planı
+
+002’de eski ortam aynen geri geldiğinde grup belleği başarılıydı. Vektörde ilişki saklama ayrı bir sınavdı. 003’te her yerel grup tek bir ikili vektör olarak kaydediliyor. Öğrenci, geri döndüğü ortamı kısmen görüyor. Geçerli eski bağları hatırlarken eskimiş bağları da yanlışlıkla geri getiriyor mu?
 
 Örneğin, bir kaynak eskiden A, B, C ve D noktalarını birlikte etkiliyordu. Şimdi D’nin yerini E aldı. Öğrenci yalnız A, B ve E’yi görürse C’yi hatırlaması yararlı, D’yi de geri getirmesi hatalı. Toplam F1 bu iki olayı birleştirir. Rapor ikisini ayrıca sayar.
 
