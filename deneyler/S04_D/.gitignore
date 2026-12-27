@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.npz
+*.npy
+*.zip
+yerel*/
+tekrar*.json
