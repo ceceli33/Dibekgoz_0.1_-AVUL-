@@ -31,7 +31,7 @@ Bir grupta kelimeler sabit, eşleşmeler farklı üç dünya var. Başarı için
 
 Dört bağlantılı 288 sorunun hepsinde “kavanoz” bilinmeyen birime dönüştü. Puanlama bu soruları otomatik olarak başarısız saydı. Bu bölüm kapasite ölçümü olarak kullanılamaz. Yeni sınavlarda kapsamı üretim sırasında doğrulamak gerekiyor.
 
-İlk bölge özetindeki üçlü parçaların sayımları 256 grubun tamamında dünyalar arasında aynı kaldı. Yönlü bağ belleği ise ayrıca incelenmeli. Bir mesajın cevabı değiştirmesi tek başına yarar göstermiyor.
+İlk bölge özetindeki üçlü parçaların sayımları 256 grubun tamamında dünyalar arasında aynı kaldı. İki okuma yolu daha sonra [donmuş ağda ayrı ayrı sınandı](tani/). Bir mesajın cevabı değiştirmesi tek başına yarar göstermiyor.
 
 ## Denetim
 

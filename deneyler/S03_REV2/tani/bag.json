@@ -1,0 +1,166 @@
+{
+  "anlam_ezber": {
+    "104729": {
+      "birlikte": {
+        "ilk": 397,
+        "n": 512,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 397,
+        "arsiv_en_az_3": 397,
+        "maks_fark": 5.662441253662109e-07
+      },
+      "sadece_deger": {
+        "ilk": 322,
+        "n": 512,
+        "ilk_degisimi": 161,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 322,
+        "arsiv_en_az_3": 397,
+        "maks_fark": 1.5847737789154053
+      }
+    },
+    "104743": {
+      "birlikte": {
+        "ilk": 398,
+        "n": 512,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 398,
+        "arsiv_en_az_3": 398,
+        "maks_fark": 5.736947059631348e-07
+      },
+      "sadece_deger": {
+        "ilk": 311,
+        "n": 512,
+        "ilk_degisimi": 172,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 311,
+        "arsiv_en_az_3": 398,
+        "maks_fark": 2.226618766784668
+      }
+    },
+    "104759": {
+      "birlikte": {
+        "ilk": 389,
+        "n": 512,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 389,
+        "arsiv_en_az_3": 389,
+        "maks_fark": 5.662441253662109e-07
+      },
+      "sadece_deger": {
+        "ilk": 317,
+        "n": 512,
+        "ilk_degisimi": 153,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 317,
+        "arsiv_en_az_3": 389,
+        "maks_fark": 1.7064273357391357
+      }
+    },
+    "104773": {
+      "birlikte": {
+        "ilk": 383,
+        "n": 512,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 383,
+        "arsiv_en_az_3": 383,
+        "maks_fark": 7.152557373046875e-07
+      },
+      "sadece_deger": {
+        "ilk": 318,
+        "n": 512,
+        "ilk_degisimi": 150,
+        "n_en_az_3": 512,
+        "ilk_en_az_3": 318,
+        "arsiv_en_az_3": 383,
+        "maks_fark": 1.709852695465088
+      }
+    }
+  },
+  "anlam_sinav": {
+    "104729": {
+      "birlikte": {
+        "ilk": 15,
+        "n": 1185,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 15,
+        "arsiv_en_az_3": 15,
+        "maks_fark": 6.258487701416016e-07
+      },
+      "sadece_deger": {
+        "ilk": 11,
+        "n": 1185,
+        "ilk_degisimi": 811,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 11,
+        "arsiv_en_az_3": 15,
+        "maks_fark": 2.211482048034668
+      }
+    },
+    "104743": {
+      "birlikte": {
+        "ilk": 18,
+        "n": 1185,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 18,
+        "arsiv_en_az_3": 18,
+        "maks_fark": 6.854534149169922e-07
+      },
+      "sadece_deger": {
+        "ilk": 11,
+        "n": 1185,
+        "ilk_degisimi": 869,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 11,
+        "arsiv_en_az_3": 18,
+        "maks_fark": 1.8761155605316162
+      }
+    },
+    "104759": {
+      "birlikte": {
+        "ilk": 8,
+        "n": 1185,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 8,
+        "arsiv_en_az_3": 8,
+        "maks_fark": 8.344650268554688e-07
+      },
+      "sadece_deger": {
+        "ilk": 9,
+        "n": 1185,
+        "ilk_degisimi": 782,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 9,
+        "arsiv_en_az_3": 8,
+        "maks_fark": 2.057706356048584
+      }
+    },
+    "104773": {
+      "birlikte": {
+        "ilk": 10,
+        "n": 1185,
+        "ilk_degisimi": 0,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 10,
+        "arsiv_en_az_3": 10,
+        "maks_fark": 6.556510925292969e-07
+      },
+      "sadece_deger": {
+        "ilk": 10,
+        "n": 1185,
+        "ilk_degisimi": 820,
+        "n_en_az_3": 946,
+        "ilk_en_az_3": 10,
+        "arsiv_en_az_3": 10,
+        "maks_fark": 1.8351013660430908
+      }
+    }
+  }
+}
