@@ -4,4 +4,4 @@ __pycache__/
 *.npy
 *.zip
 yerel*/
-tekrar*.json
+tekrar_*.json

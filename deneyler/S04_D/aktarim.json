@@ -1,0 +1,346 @@
+[
+ {
+  "tohum": 1009,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.84601,
+    0.11284,
+    0.9964
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.84591,
+    0.1138,
+    0.9964
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "tohum": 1103,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.86833,
+    0.11035,
+    0.99522
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.86939,
+    0.11141,
+    0.9952
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "tohum": 1201,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.84686,
+    0.11378,
+    0.99641
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.84634,
+    0.11391,
+    0.99636
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "tohum": 1307,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.8264,
+    0.10228,
+    0.99703
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.82745,
+    0.10377,
+    0.99699
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "tohum": 1409,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.87094,
+    0.14071,
+    0.99607
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.87121,
+    0.1393,
+    0.99598
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "tohum": 1511,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.81732,
+    0.12041,
+    0.99712
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.81877,
+    0.12177,
+    0.9971
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "tohum": 1601,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.87121,
+    0.11574,
+    0.99258
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.87087,
+    0.1153,
+    0.99261
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "tohum": 1709,
+  "bag1": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.84695,
+    0.10218,
+    0.99735
+   ],
+   "es_hedefe_gecis": [
+    1024,
+    1024
+   ],
+   "asil_hedef_korundu": [
+    0,
+    0
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  },
+  "bag2": {
+   "taban_ve_es": 1536,
+   "kapilar": [
+    0.8462,
+    0.10269,
+    0.99732
+   ],
+   "es_hedefe_gecis": [
+    0,
+    0
+   ],
+   "asil_hedef_korundu": [
+    1024,
+    1024
+   ],
+   "ilgisiz_korundu": [
+    512,
+    512
+   ]
+  }
+ }
+]

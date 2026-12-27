@@ -4,7 +4,22 @@ Mustafa Akbaş · 27 Aralık 2026 · Araştırma prototipi · CPU ve T4
 
 **Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
 
-## Güncel çalışma · S03 REV2
+## Güncel çalışma · S04-D · CPU
+
+**Bir ağ, aynı gözlemlerden iki bağlantıyı hangi sırayla kullanacağını öğrenebilir mi?** Sentetik dünyalarda bunu iki farklı yöntemle sınadık. Eğitimde iki hareketin yalnız son sonucunu değiştirdiğimizde ağın kullandığı sıra da tersine döndü. Ara durumu başka bir dünyadan aktardığımızda ilk bağlantının etkisini son cevaba kadar izledik.
+
+[**S04-D deney raporu**](deneyler/S04_D/) · [Sabit pilot planı](deneyler/S04_D/PLAN.md) · [Ara durum deneyi](deneyler/S04_D/aktarim.py) · [279 parametreli ağ](deneyler/S04_D/birliktelik.py) · [Eşli sınav sonuçları](deneyler/S04_D/cesitlilik.json)
+
+| Bulgu | Altı cevabın tümü doğru olan gruplar |
+|---|---:|
+| İlk ana aday, 3.858 parametre | %63,48 · planın 6/8 başlangıç şartını 5/8 ile kaçırdı |
+| 2.952 parametreli doğrusal merkez, yeni nesneler ve bilinen hareketler | %100 · ayrı tekrarda da 4.096/4.096 |
+| 279 parametre, tüm adlar yeni, 8 nesne, birleşen yollar | Bire bir eğitim %51,83 · birleşmeye izin veren eğitim %88,45 |
+| Aynı küçük ağ, gözlemlerin dörtte biri silindiğinde | Gereken bağlar görünürken %88,74 · en az biri eksikken %6,43 |
+
+**Karar.** CPU’da gecikmeli hatırlamayı ve eksik bilginin fark edilmesini sınayacağız. S04-D’de gözlem akışı sınav sırasında okunabiliyor. Türkçe anlam kazanımı, kalıcı belleğe aktarım ve üç boyutlu yerleşim avantajı hâlâ açık. T4 eğitimi başlatılmadı.
+
+## S03 REV2 · Türkçe sözlük ve ilişki takibi
 
 **Amaç** — Bir sözcüğün tanımındaki kelimelerle aynı vektör havuzunu kullanan küçük bir ağın, sözlük kaldırıldığında neyi hatırlayabildiğini ve ilişkileri izleyip izleyemediğini ölçüyoruz.
 
@@ -16,7 +31,7 @@ Mustafa Akbaş · 27 Aralık 2026 · Araştırma prototipi · CPU ve T4
 | Bilinen başlığa yeni tanım | %1,08 | Basit havuzlama %2,93 |
 | İki bağlantılı grup | 0/256 | Tam kapsamlı alt kümede de 0/76 |
 
-S03, 27 bölgeli bir ağla Türkçe sözlük üzerinde eğitildi. 3B yerleşimin üstünlüğü gösterilemedi. Dört bağlantılı görevde bilinmeyen sözcük nedeniyle hiçbir soru puan alamıyordu. Bu görevden kapasite sonucu çıkarmıyoruz. Sıradaki soru, denge merkezinin aynı dünyada soruya göre farklı bir bağı seçip seçemediği.
+S03, 27 bölgeli bir ağla Türkçe sözlük üzerinde eğitildi. 3B yerleşimin üstünlüğü gösterilemedi. Dört bağlantılı görevde bilinmeyen sözcük nedeniyle hiçbir soru puan alamıyordu. Bu görevden kapasite sonucu çıkarmıyoruz. Bu bulgu üzerine S04-D’de ilişki seçimini bağımsız bir sentetik görevde inceledik. İki sınavın puanları doğrudan karşılaştırılamaz.
 
 ## Önceki deneyler
 
@@ -64,6 +79,7 @@ S03, 27 bölgeli bir ağla Türkçe sözlük üzerinde eğitildi. 3B yerleşimin
 | [006 C · Uzun yol](deneyler/006/README.md) | Sık karşılaşılan ikililer 4–6 adımlı yolları bulmayı kolaylaştırıyor mu? | Eşit aday sayısıyla öğrenilen çiftler, rastgele çiftler ve tek hareketler karşılaştırılacak. |
 | [006 D · Seçerek öğrenme](deneyler/006/README.md) | Ağ kendi sorularıyla yanlışını düzeltebilir mi? | Önce ilk düzeltme ölçülecek. Geçici yanıltma, eski doğruyu bozma ve ikinci denemenin katkısı ayrıca izlenecek. |
 | [S03 REV2 · Sözlük ve iki bağ](deneyler/S03_REV2/) | Aynı vektörlerle öğrenilen tanımlar yeni ilişkilere aktarılıyor mu? | Hatırlama %76,51. Yeni tanım %1,08. İki bağlantılı grupların hiçbiri çözülmedi. |
+| [S04-D · İki bağlantının sırası](deneyler/S04_D/) | Aynı gözlemlerden farklı sıralar öğrenilebilir mi? | Evet, yapılandırılmış dünyalarda. Birleşen yollarla eğitilen 279 parametreli ağ 8 nesnede %88,45 tam grup elde etti. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
 **Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. 004’te ayrı bir yapay dünyada yeni konum eşlemeleri öğreniyor. 005’te sıra ve tekrarlar son gözlemden öğrenilmeye çalışılıyor. Bire bir dönüşüm ailesi, ardışık hesaplama düzeni ve adım üst sınırı önceden tanımlı. Transformer, Qwen, hazır ağırlık veya metin eğitimi kullanmaz. Henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
@@ -118,7 +134,7 @@ Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19�
 
 ## Araştırmayı devralacak kişi veya model için
 
-**Güncel aşama** — Önce [S03 REV2](deneyler/S03_REV2/) deneyindeki öğrenme görevini, kapsamı ve karşılaştırmaları okuyun. S serisi sözlük ve ilişki öğrenme hattıdır. Numaralı deneylerin puanları farklı görevlerden gelir.
+**Güncel aşama** — Önce [S04-D](deneyler/S04_D/) içindeki ana ölçütü, sonradan eklenen kontrolleri ve [S03 REV2](deneyler/S03_REV2/) sözlük sonucunu okuyun. S serisi sözlük ve ilişki öğrenme hattıdır. Numaralı deneylerin puanları farklı görevlerden gelir.
 
 **Önceki 006 planı** — 006-D’de ana karar `D_main.local.recovery` ölçümüdür. Önce ilk denetimden sonra düzeltilen ve doğruyken bozulan cevapları incele. Sonra `D_retry` ile `D_retry_random` kollarını karşılaştır. C’de temel haritalar verilir. A, B ve D’de geçmişten öğrenilir. 005 ile 006 farklı sınavlar kullandığından puanları doğrudan gelişim oranına çevirme.
 

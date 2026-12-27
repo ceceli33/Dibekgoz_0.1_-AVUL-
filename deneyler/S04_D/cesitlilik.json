@@ -1,0 +1,5067 @@
+{
+ "esli": true,
+ "kod": {
+  "cesitlilik.py": "6f07800a2c1e51c7b54e355992a0ed7c5470195365aaeca37e0668a8d8612622",
+  "eksik.py": "ca28946caaa3986f5225b0e0a2f246e086af36c86a123af2816391243e4602c1",
+  "birliktelik.py": "01d5ca711bf3c77e017ba0041644c27a0ec15a0be8bd2f83b99efc77c2b9dd8b",
+  "yabanci.py": "e3f45717c259ea2643d44dbddceb9201a93438602b83a2dbbd5e7d79de72fded"
+ },
+ "olcum": [
+  {
+   "kol": "birebir",
+   "tohum": 2003,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2455,
+      338
+     ],
+     "ters": [
+      497,
+      58
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2063,
+      280
+     ],
+     "ayri_ters": [
+      105,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      854,
+      117
+     ],
+     "eksik_yol": [
+      1601,
+      221
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1363,
+      115
+     ],
+     "ters": [
+      453,
+      23
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1140,
+      92
+     ],
+     "ayri_ters": [
+      230,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      754,
+      98
+     ],
+     "eksik_yol": [
+      609,
+      17
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2298,
+      305
+     ],
+     "ters": [
+      322,
+      33
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2069,
+      272
+     ],
+     "ayri_ters": [
+      93,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      710,
+      94
+     ],
+     "eksik_yol": [
+      1588,
+      211
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1119,
+      92
+     ],
+     "ters": [
+      297,
+      13
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1003,
+      79
+     ],
+     "ayri_ters": [
+      181,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      636,
+      82
+     ],
+     "eksik_yol": [
+      483,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2003,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3071,
+      511
+     ],
+     "ters": [
+      486,
+      81
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2585,
+      430
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      2039,
+      339
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1923,
+      188
+     ],
+     "ters": [
+      467,
+      28
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1629,
+      160
+     ],
+     "ayri_ters": [
+      173,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      891,
+      16
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3070,
+      511
+     ],
+     "ters": [
+      288,
+      48
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2782,
+      463
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      904,
+      150
+     ],
+     "eksik_yol": [
+      2166,
+      361
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1737,
+      162
+     ],
+     "ters": [
+      306,
+      16
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1583,
+      146
+     ],
+     "ayri_ters": [
+      152,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      831,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2003,
+   "8": {
+    "birebir": {
+     "normal": [
+      480,
+      80
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2592,
+      432
+     ]
+    },
+    "serbest": {
+     "normal": [
+      486,
+      81
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2586,
+      431
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      354,
+      59
+     ]
+    },
+    "eksik": {
+     "normal": [
+      501,
+      29
+     ],
+     "ters": [
+      1942,
+      189
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      201,
+      0
+     ],
+     "ayri_ters": [
+      1642,
+      160
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      369,
+      7
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      258,
+      43
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2814,
+      469
+     ]
+    },
+    "serbest": {
+     "normal": [
+      288,
+      48
+     ],
+     "ters": [
+      3070,
+      510
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2782,
+      462
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      210,
+      35
+     ]
+    },
+    "eksik": {
+     "normal": [
+      333,
+      15
+     ],
+     "ters": [
+      1753,
+      162
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      166,
+      0
+     ],
+     "ayri_ters": [
+      1586,
+      147
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      255,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2003,
+   "8": {
+    "birebir": {
+     "normal": [
+      382,
+      7
+     ],
+     "ters": [
+      417,
+      5
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      313,
+      4
+     ],
+     "ayri_ters": [
+      348,
+      2
+     ]
+    },
+    "serbest": {
+     "normal": [
+      644,
+      22
+     ],
+     "ters": [
+      622,
+      22
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      473,
+      0
+     ],
+     "ayri_ters": [
+      451,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      216,
+      6
+     ],
+     "eksik_yol": [
+      428,
+      16
+     ]
+    },
+    "eksik": {
+     "normal": [
+      574,
+      20
+     ],
+     "ters": [
+      540,
+      18
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      440,
+      2
+     ],
+     "ayri_ters": [
+      406,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      230,
+      12
+     ],
+     "eksik_yol": [
+      344,
+      8
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      295,
+      2
+     ],
+     "ters": [
+      232,
+      1
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      277,
+      2
+     ],
+     "ayri_ters": [
+      214,
+      1
+     ]
+    },
+    "serbest": {
+     "normal": [
+      430,
+      6
+     ],
+     "ters": [
+      440,
+      5
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      370,
+      1
+     ],
+     "ayri_ters": [
+      380,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      149,
+      1
+     ],
+     "eksik_yol": [
+      281,
+      5
+     ]
+    },
+    "eksik": {
+     "normal": [
+      316,
+      5
+     ],
+     "ters": [
+      335,
+      5
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      276,
+      0
+     ],
+     "ayri_ters": [
+      295,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      126,
+      3
+     ],
+     "eksik_yol": [
+      190,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "kol": "birebir",
+   "tohum": 2111,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2538,
+      302
+     ],
+     "ters": [
+      474,
+      53
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2133,
+      249
+     ],
+     "ayri_ters": [
+      69,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      881,
+      109
+     ],
+     "eksik_yol": [
+      1657,
+      193
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1414,
+      97
+     ],
+     "ters": [
+      436,
+      18
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1193,
+      79
+     ],
+     "ayri_ters": [
+      215,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      793,
+      88
+     ],
+     "eksik_yol": [
+      621,
+      9
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2426,
+      255
+     ],
+     "ters": [
+      311,
+      30
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2190,
+      225
+     ],
+     "ayri_ters": [
+      75,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      736,
+      78
+     ],
+     "eksik_yol": [
+      1690,
+      177
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1197,
+      74
+     ],
+     "ters": [
+      281,
+      10
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1075,
+      64
+     ],
+     "ayri_ters": [
+      159,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      678,
+      66
+     ],
+     "eksik_yol": [
+      519,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2111,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      486,
+      81
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2586,
+      431
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      2040,
+      340
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1972,
+      200
+     ],
+     "ters": [
+      448,
+      29
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1676,
+      171
+     ],
+     "ayri_ters": [
+      152,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      940,
+      28
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      288,
+      48
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2784,
+      464
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      2166,
+      361
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1778,
+      169
+     ],
+     "ters": [
+      310,
+      17
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1616,
+      152
+     ],
+     "ayri_ters": [
+      148,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      872,
+      18
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2111,
+   "8": {
+    "birebir": {
+     "normal": [
+      480,
+      80
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2592,
+      432
+     ]
+    },
+    "serbest": {
+     "normal": [
+      486,
+      81
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2586,
+      431
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      354,
+      59
+     ]
+    },
+    "eksik": {
+     "normal": [
+      453,
+      28
+     ],
+     "ters": [
+      1941,
+      188
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      162,
+      0
+     ],
+     "ayri_ters": [
+      1650,
+      160
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      321,
+      6
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      258,
+      43
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2814,
+      469
+     ]
+    },
+    "serbest": {
+     "normal": [
+      288,
+      48
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2784,
+      464
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      210,
+      35
+     ]
+    },
+    "eksik": {
+     "normal": [
+      282,
+      15
+     ],
+     "ters": [
+      1774,
+      160
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      126,
+      0
+     ],
+     "ayri_ters": [
+      1618,
+      145
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      204,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2111,
+   "8": {
+    "birebir": {
+     "normal": [
+      406,
+      5
+     ],
+     "ters": [
+      417,
+      5
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      325,
+      0
+     ],
+     "ayri_ters": [
+      336,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      758,
+      23
+     ],
+     "ters": [
+      743,
+      23
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      551,
+      0
+     ],
+     "ayri_ters": [
+      536,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      259,
+      8
+     ],
+     "eksik_yol": [
+      499,
+      15
+     ]
+    },
+    "eksik": {
+     "normal": [
+      650,
+      19
+     ],
+     "ters": [
+      669,
+      19
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      497,
+      0
+     ],
+     "ayri_ters": [
+      516,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      248,
+      8
+     ],
+     "eksik_yol": [
+      402,
+      11
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      269,
+      1
+     ],
+     "ters": [
+      288,
+      1
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      246,
+      0
+     ],
+     "ayri_ters": [
+      265,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      488,
+      11
+     ],
+     "ters": [
+      489,
+      11
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      387,
+      0
+     ],
+     "ayri_ters": [
+      388,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      163,
+      3
+     ],
+     "eksik_yol": [
+      325,
+      8
+     ]
+    },
+    "eksik": {
+     "normal": [
+      370,
+      4
+     ],
+     "ters": [
+      374,
+      4
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      338,
+      0
+     ],
+     "ayri_ters": [
+      342,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      140,
+      2
+     ],
+     "eksik_yol": [
+      230,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "kol": "birebir",
+   "tohum": 2203,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2537,
+      328
+     ],
+     "ters": [
+      490,
+      58
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2131,
+      270
+     ],
+     "ayri_ters": [
+      84,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      881,
+      118
+     ],
+     "eksik_yol": [
+      1656,
+      210
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1432,
+      116
+     ],
+     "ters": [
+      439,
+      24
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1203,
+      92
+     ],
+     "ayri_ters": [
+      210,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      797,
+      95
+     ],
+     "eksik_yol": [
+      635,
+      21
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2396,
+      257
+     ],
+     "ters": [
+      317,
+      32
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2160,
+      225
+     ],
+     "ayri_ters": [
+      81,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      730,
+      77
+     ],
+     "eksik_yol": [
+      1666,
+      180
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1192,
+      85
+     ],
+     "ters": [
+      276,
+      12
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1070,
+      73
+     ],
+     "ayri_ters": [
+      154,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      684,
+      75
+     ],
+     "eksik_yol": [
+      508,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2203,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      486,
+      81
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2586,
+      431
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      2040,
+      340
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1940,
+      192
+     ],
+     "ters": [
+      469,
+      28
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1640,
+      164
+     ],
+     "ayri_ters": [
+      169,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      908,
+      20
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      288,
+      48
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2784,
+      464
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      2166,
+      361
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1755,
+      161
+     ],
+     "ters": [
+      345,
+      17
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1594,
+      145
+     ],
+     "ayri_ters": [
+      184,
+      1
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      849,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2203,
+   "8": {
+    "birebir": {
+     "normal": [
+      480,
+      80
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2592,
+      432
+     ]
+    },
+    "serbest": {
+     "normal": [
+      486,
+      81
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2586,
+      431
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      354,
+      59
+     ]
+    },
+    "eksik": {
+     "normal": [
+      449,
+      28
+     ],
+     "ters": [
+      1946,
+      196
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      164,
+      0
+     ],
+     "ayri_ters": [
+      1661,
+      168
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      317,
+      6
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      258,
+      43
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2814,
+      469
+     ]
+    },
+    "serbest": {
+     "normal": [
+      288,
+      48
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2784,
+      464
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      210,
+      35
+     ]
+    },
+    "eksik": {
+     "normal": [
+      295,
+      16
+     ],
+     "ters": [
+      1773,
+      166
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      131,
+      0
+     ],
+     "ayri_ters": [
+      1609,
+      150
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      217,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2203,
+   "8": {
+    "birebir": {
+     "normal": [
+      395,
+      2
+     ],
+     "ters": [
+      400,
+      4
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      308,
+      0
+     ],
+     "ayri_ters": [
+      313,
+      2
+     ]
+    },
+    "serbest": {
+     "normal": [
+      840,
+      18
+     ],
+     "ters": [
+      729,
+      16
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      648,
+      2
+     ],
+     "ayri_ters": [
+      537,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      290,
+      9
+     ],
+     "eksik_yol": [
+      550,
+      9
+     ]
+    },
+    "eksik": {
+     "normal": [
+      640,
+      15
+     ],
+     "ters": [
+      584,
+      15
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      471,
+      0
+     ],
+     "ayri_ters": [
+      415,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      247,
+      7
+     ],
+     "eksik_yol": [
+      393,
+      8
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      254,
+      0
+     ],
+     "ters": [
+      272,
+      1
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      224,
+      0
+     ],
+     "ayri_ters": [
+      242,
+      1
+     ]
+    },
+    "serbest": {
+     "normal": [
+      570,
+      5
+     ],
+     "ters": [
+      520,
+      5
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      473,
+      0
+     ],
+     "ayri_ters": [
+      423,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      186,
+      1
+     ],
+     "eksik_yol": [
+      384,
+      4
+     ]
+    },
+    "eksik": {
+     "normal": [
+      387,
+      2
+     ],
+     "ters": [
+      372,
+      2
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      349,
+      0
+     ],
+     "ayri_ters": [
+      334,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      162,
+      1
+     ],
+     "eksik_yol": [
+      225,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "kol": "birebir",
+   "tohum": 2309,
+   "8": {
+    "birebir": {
+     "normal": [
+      378,
+      0
+     ],
+     "ters": [
+      395,
+      0
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      284,
+      0
+     ],
+     "ayri_ters": [
+      301,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      801,
+      4
+     ],
+     "ters": [
+      559,
+      4
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      655,
+      0
+     ],
+     "ayri_ters": [
+      413,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      281,
+      2
+     ],
+     "eksik_yol": [
+      520,
+      2
+     ]
+    },
+    "eksik": {
+     "normal": [
+      731,
+      7
+     ],
+     "ters": [
+      549,
+      7
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      551,
+      0
+     ],
+     "ayri_ters": [
+      369,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      276,
+      0
+     ],
+     "eksik_yol": [
+      455,
+      7
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      259,
+      0
+     ],
+     "ters": [
+      268,
+      0
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      237,
+      0
+     ],
+     "ayri_ters": [
+      246,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      552,
+      1
+     ],
+     "ters": [
+      389,
+      1
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      481,
+      0
+     ],
+     "ayri_ters": [
+      318,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      165,
+      0
+     ],
+     "eksik_yol": [
+      387,
+      1
+     ]
+    },
+    "eksik": {
+     "normal": [
+      447,
+      0
+     ],
+     "ters": [
+      314,
+      0
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      406,
+      0
+     ],
+     "ayri_ters": [
+      273,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      160,
+      0
+     ],
+     "eksik_yol": [
+      287,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2309,
+   "8": {
+    "birebir": {
+     "normal": [
+      1289,
+      3
+     ],
+     "ters": [
+      431,
+      3
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      1073,
+      0
+     ],
+     "ayri_ters": [
+      215,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      1656,
+      40
+     ],
+     "ters": [
+      552,
+      13
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1362,
+      27
+     ],
+     "ayri_ters": [
+      258,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      552,
+      17
+     ],
+     "eksik_yol": [
+      1104,
+      23
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1238,
+      35
+     ],
+     "ters": [
+      521,
+      15
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1001,
+      20
+     ],
+     "ayri_ters": [
+      284,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      570,
+      17
+     ],
+     "eksik_yol": [
+      668,
+      18
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      1192,
+      0
+     ],
+     "ters": [
+      262,
+      0
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      1090,
+      0
+     ],
+     "ayri_ters": [
+      160,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      1503,
+      21
+     ],
+     "ters": [
+      347,
+      10
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1342,
+      11
+     ],
+     "ayri_ters": [
+      186,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      435,
+      3
+     ],
+     "eksik_yol": [
+      1068,
+      18
+     ]
+    },
+    "eksik": {
+     "normal": [
+      961,
+      9
+     ],
+     "ters": [
+      312,
+      0
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      879,
+      9
+     ],
+     "ayri_ters": [
+      230,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      445,
+      8
+     ],
+     "eksik_yol": [
+      516,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2309,
+   "8": {
+    "birebir": {
+     "normal": [
+      480,
+      80
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2592,
+      432
+     ]
+    },
+    "serbest": {
+     "normal": [
+      486,
+      81
+     ],
+     "ters": [
+      3071,
+      511
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2585,
+      430
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      354,
+      59
+     ]
+    },
+    "eksik": {
+     "normal": [
+      447,
+      29
+     ],
+     "ters": [
+      1951,
+      196
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      150,
+      0
+     ],
+     "ayri_ters": [
+      1654,
+      167
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      315,
+      7
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      258,
+      43
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2814,
+      469
+     ]
+    },
+    "serbest": {
+     "normal": [
+      288,
+      48
+     ],
+     "ters": [
+      3071,
+      511
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2783,
+      463
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      210,
+      35
+     ]
+    },
+    "eksik": {
+     "normal": [
+      282,
+      15
+     ],
+     "ters": [
+      1777,
+      168
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      122,
+      0
+     ],
+     "ayri_ters": [
+      1617,
+      153
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      204,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2309,
+   "8": {
+    "birebir": {
+     "normal": [
+      420,
+      4
+     ],
+     "ters": [
+      423,
+      4
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      338,
+      1
+     ],
+     "ayri_ters": [
+      341,
+      1
+     ]
+    },
+    "serbest": {
+     "normal": [
+      713,
+      19
+     ],
+     "ters": [
+      705,
+      20
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      529,
+      0
+     ],
+     "ayri_ters": [
+      521,
+      1
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      244,
+      6
+     ],
+     "eksik_yol": [
+      469,
+      13
+     ]
+    },
+    "eksik": {
+     "normal": [
+      599,
+      16
+     ],
+     "ters": [
+      599,
+      16
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      462,
+      0
+     ],
+     "ayri_ters": [
+      462,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      232,
+      7
+     ],
+     "eksik_yol": [
+      367,
+      9
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      235,
+      1
+     ],
+     "ters": [
+      250,
+      0
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      217,
+      1
+     ],
+     "ayri_ters": [
+      232,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      490,
+      11
+     ],
+     "ters": [
+      481,
+      11
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      407,
+      0
+     ],
+     "ayri_ters": [
+      398,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      172,
+      4
+     ],
+     "eksik_yol": [
+      318,
+      7
+     ]
+    },
+    "eksik": {
+     "normal": [
+      346,
+      1
+     ],
+     "ters": [
+      347,
+      1
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      316,
+      0
+     ],
+     "ayri_ters": [
+      317,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      125,
+      1
+     ],
+     "eksik_yol": [
+      221,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "kol": "birebir",
+   "tohum": 2411,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2465,
+      297
+     ],
+     "ters": [
+      476,
+      53
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2070,
+      244
+     ],
+     "ayri_ters": [
+      81,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      854,
+      107
+     ],
+     "eksik_yol": [
+      1611,
+      190
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1456,
+      117
+     ],
+     "ters": [
+      432,
+      23
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1226,
+      94
+     ],
+     "ayri_ters": [
+      202,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      789,
+      91
+     ],
+     "eksik_yol": [
+      667,
+      26
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2311,
+      248
+     ],
+     "ters": [
+      307,
+      31
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2081,
+      217
+     ],
+     "ayri_ters": [
+      77,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      708,
+      77
+     ],
+     "eksik_yol": [
+      1603,
+      171
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1194,
+      80
+     ],
+     "ters": [
+      251,
+      12
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1077,
+      68
+     ],
+     "ayri_ters": [
+      134,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      672,
+      66
+     ],
+     "eksik_yol": [
+      522,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2411,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      486,
+      81
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2586,
+      431
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      2040,
+      340
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1938,
+      191
+     ],
+     "ters": [
+      447,
+      28
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1649,
+      163
+     ],
+     "ayri_ters": [
+      158,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      906,
+      19
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3070,
+      510
+     ],
+     "ters": [
+      288,
+      48
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2782,
+      462
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      904,
+      149
+     ],
+     "eksik_yol": [
+      2166,
+      361
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1761,
+      163
+     ],
+     "ters": [
+      274,
+      15
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1608,
+      148
+     ],
+     "ayri_ters": [
+      121,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      855,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2411,
+   "8": {
+    "birebir": {
+     "normal": [
+      480,
+      80
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2592,
+      432
+     ]
+    },
+    "serbest": {
+     "normal": [
+      486,
+      81
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2586,
+      431
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      354,
+      59
+     ]
+    },
+    "eksik": {
+     "normal": [
+      466,
+      31
+     ],
+     "ters": [
+      1936,
+      194
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      175,
+      0
+     ],
+     "ayri_ters": [
+      1645,
+      163
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      334,
+      9
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      258,
+      43
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2814,
+      469
+     ]
+    },
+    "serbest": {
+     "normal": [
+      288,
+      48
+     ],
+     "ters": [
+      3070,
+      510
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2782,
+      462
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      210,
+      35
+     ]
+    },
+    "eksik": {
+     "normal": [
+      300,
+      16
+     ],
+     "ters": [
+      1769,
+      162
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      142,
+      0
+     ],
+     "ayri_ters": [
+      1611,
+      146
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      222,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2411,
+   "8": {
+    "birebir": {
+     "normal": [
+      400,
+      3
+     ],
+     "ters": [
+      424,
+      3
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      330,
+      0
+     ],
+     "ayri_ters": [
+      354,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      641,
+      17
+     ],
+     "ters": [
+      640,
+      17
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      476,
+      0
+     ],
+     "ayri_ters": [
+      475,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      216,
+      5
+     ],
+     "eksik_yol": [
+      425,
+      12
+     ]
+    },
+    "eksik": {
+     "normal": [
+      584,
+      17
+     ],
+     "ters": [
+      557,
+      17
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      442,
+      0
+     ],
+     "ayri_ters": [
+      415,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      228,
+      8
+     ],
+     "eksik_yol": [
+      356,
+      9
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      269,
+      1
+     ],
+     "ters": [
+      239,
+      1
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      250,
+      0
+     ],
+     "ayri_ters": [
+      220,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      442,
+      5
+     ],
+     "ters": [
+      441,
+      5
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      384,
+      0
+     ],
+     "ayri_ters": [
+      383,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      146,
+      1
+     ],
+     "eksik_yol": [
+      296,
+      4
+     ]
+    },
+    "eksik": {
+     "normal": [
+      318,
+      5
+     ],
+     "ters": [
+      330,
+      5
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      277,
+      0
+     ],
+     "ayri_ters": [
+      289,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      127,
+      3
+     ],
+     "eksik_yol": [
+      191,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "kol": "birebir",
+   "tohum": 2503,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2467,
+      296
+     ],
+     "ters": [
+      497,
+      51
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2075,
+      245
+     ],
+     "ayri_ters": [
+      105,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      858,
+      109
+     ],
+     "eksik_yol": [
+      1609,
+      187
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1394,
+      109
+     ],
+     "ters": [
+      463,
+      23
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1170,
+      86
+     ],
+     "ayri_ters": [
+      239,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      772,
+      87
+     ],
+     "eksik_yol": [
+      622,
+      22
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2306,
+      234
+     ],
+     "ters": [
+      345,
+      30
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2077,
+      204
+     ],
+     "ayri_ters": [
+      116,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      696,
+      70
+     ],
+     "eksik_yol": [
+      1610,
+      164
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1161,
+      76
+     ],
+     "ters": [
+      318,
+      13
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1041,
+      63
+     ],
+     "ayri_ters": [
+      198,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      656,
+      64
+     ],
+     "eksik_yol": [
+      505,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2503,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      486,
+      81
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2586,
+      431
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      2040,
+      340
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1952,
+      197
+     ],
+     "ters": [
+      437,
+      28
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1668,
+      170
+     ],
+     "ayri_ters": [
+      153,
+      1
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      920,
+      25
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      288,
+      48
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2784,
+      464
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      2166,
+      361
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1794,
+      165
+     ],
+     "ters": [
+      282,
+      15
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1631,
+      150
+     ],
+     "ayri_ters": [
+      119,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      888,
+      14
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2503,
+   "8": {
+    "birebir": {
+     "normal": [
+      480,
+      80
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2592,
+      432
+     ]
+    },
+    "serbest": {
+     "normal": [
+      486,
+      81
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2586,
+      431
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      354,
+      59
+     ]
+    },
+    "eksik": {
+     "normal": [
+      458,
+      28
+     ],
+     "ters": [
+      1955,
+      196
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      165,
+      0
+     ],
+     "ayri_ters": [
+      1662,
+      168
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      326,
+      6
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      258,
+      43
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2814,
+      469
+     ]
+    },
+    "serbest": {
+     "normal": [
+      288,
+      48
+     ],
+     "ters": [
+      3070,
+      510
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2782,
+      462
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      210,
+      35
+     ]
+    },
+    "eksik": {
+     "normal": [
+      295,
+      16
+     ],
+     "ters": [
+      1775,
+      169
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      131,
+      0
+     ],
+     "ayri_ters": [
+      1611,
+      153
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      217,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2503,
+   "8": {
+    "birebir": {
+     "normal": [
+      422,
+      7
+     ],
+     "ters": [
+      397,
+      6
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      347,
+      1
+     ],
+     "ayri_ters": [
+      322,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      727,
+      23
+     ],
+     "ters": [
+      706,
+      22
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      535,
+      1
+     ],
+     "ayri_ters": [
+      514,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      246,
+      6
+     ],
+     "eksik_yol": [
+      481,
+      17
+     ]
+    },
+    "eksik": {
+     "normal": [
+      610,
+      14
+     ],
+     "ters": [
+      581,
+      14
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      479,
+      0
+     ],
+     "ayri_ters": [
+      450,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      239,
+      6
+     ],
+     "eksik_yol": [
+      371,
+      8
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      242,
+      0
+     ],
+     "ters": [
+      237,
+      0
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      221,
+      0
+     ],
+     "ayri_ters": [
+      216,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      477,
+      11
+     ],
+     "ters": [
+      507,
+      12
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      394,
+      0
+     ],
+     "ayri_ters": [
+      424,
+      1
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      162,
+      4
+     ],
+     "eksik_yol": [
+      315,
+      7
+     ]
+    },
+    "eksik": {
+     "normal": [
+      340,
+      3
+     ],
+     "ters": [
+      340,
+      3
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      313,
+      0
+     ],
+     "ayri_ters": [
+      313,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      117,
+      2
+     ],
+     "eksik_yol": [
+      223,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "kol": "birebir",
+   "tohum": 2609,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2400,
+      300
+     ],
+     "ters": [
+      510,
+      53
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2014,
+      247
+     ],
+     "ayri_ters": [
+      124,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      841,
+      107
+     ],
+     "eksik_yol": [
+      1559,
+      193
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1330,
+      106
+     ],
+     "ters": [
+      451,
+      22
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1114,
+      84
+     ],
+     "ayri_ters": [
+      235,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      739,
+      88
+     ],
+     "eksik_yol": [
+      591,
+      18
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2223,
+      251
+     ],
+     "ters": [
+      341,
+      30
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1996,
+      221
+     ],
+     "ayri_ters": [
+      114,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      684,
+      75
+     ],
+     "eksik_yol": [
+      1539,
+      176
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1098,
+      79
+     ],
+     "ters": [
+      301,
+      11
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      984,
+      68
+     ],
+     "ayri_ters": [
+      187,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      617,
+      70
+     ],
+     "eksik_yol": [
+      481,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2609,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      486,
+      81
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2586,
+      431
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      2040,
+      340
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1947,
+      198
+     ],
+     "ters": [
+      447,
+      29
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1659,
+      169
+     ],
+     "ayri_ters": [
+      159,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      915,
+      26
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      288,
+      48
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2784,
+      464
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      2166,
+      361
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1777,
+      168
+     ],
+     "ters": [
+      313,
+      17
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1615,
+      151
+     ],
+     "ayri_ters": [
+      151,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      871,
+      17
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2609,
+   "8": {
+    "birebir": {
+     "normal": [
+      419,
+      4
+     ],
+     "ters": [
+      1286,
+      4
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      210,
+      0
+     ],
+     "ayri_ters": [
+      1077,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      519,
+      9
+     ],
+     "ters": [
+      1647,
+      35
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      232,
+      0
+     ],
+     "ayri_ters": [
+      1360,
+      26
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      165,
+      4
+     ],
+     "eksik_yol": [
+      354,
+      5
+     ]
+    },
+    "eksik": {
+     "normal": [
+      503,
+      17
+     ],
+     "ters": [
+      1244,
+      36
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      264,
+      0
+     ],
+     "ayri_ters": [
+      1005,
+      19
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      162,
+      6
+     ],
+     "eksik_yol": [
+      341,
+      11
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      249,
+      0
+     ],
+     "ters": [
+      1209,
+      0
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      149,
+      0
+     ],
+     "ayri_ters": [
+      1109,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      332,
+      10
+     ],
+     "ters": [
+      1513,
+      21
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      170,
+      0
+     ],
+     "ayri_ters": [
+      1351,
+      11
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      107,
+      3
+     ],
+     "eksik_yol": [
+      225,
+      7
+     ]
+    },
+    "eksik": {
+     "normal": [
+      302,
+      1
+     ],
+     "ters": [
+      948,
+      8
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      223,
+      0
+     ],
+     "ayri_ters": [
+      869,
+      7
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      101,
+      1
+     ],
+     "eksik_yol": [
+      201,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2609,
+   "8": {
+    "birebir": {
+     "normal": [
+      434,
+      6
+     ],
+     "ters": [
+      423,
+      6
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      349,
+      0
+     ],
+     "ayri_ters": [
+      338,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      723,
+      22
+     ],
+     "ters": [
+      710,
+      22
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      527,
+      0
+     ],
+     "ayri_ters": [
+      514,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      255,
+      8
+     ],
+     "eksik_yol": [
+      468,
+      14
+     ]
+    },
+    "eksik": {
+     "normal": [
+      621,
+      18
+     ],
+     "ters": [
+      598,
+      19
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      484,
+      0
+     ],
+     "ayri_ters": [
+      461,
+      1
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      239,
+      8
+     ],
+     "eksik_yol": [
+      382,
+      10
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      239,
+      0
+     ],
+     "ters": [
+      240,
+      0
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      221,
+      0
+     ],
+     "ayri_ters": [
+      222,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      469,
+      11
+     ],
+     "ters": [
+      486,
+      11
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      387,
+      0
+     ],
+     "ayri_ters": [
+      404,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      162,
+      4
+     ],
+     "eksik_yol": [
+      307,
+      7
+     ]
+    },
+    "eksik": {
+     "normal": [
+      352,
+      2
+     ],
+     "ters": [
+      345,
+      2
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      324,
+      0
+     ],
+     "ayri_ters": [
+      317,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      129,
+      2
+     ],
+     "eksik_yol": [
+      223,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "kol": "birebir",
+   "tohum": 2707,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2288,
+      258
+     ],
+     "ters": [
+      481,
+      48
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1917,
+      210
+     ],
+     "ayri_ters": [
+      110,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      797,
+      94
+     ],
+     "eksik_yol": [
+      1491,
+      164
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1309,
+      93
+     ],
+     "ters": [
+      439,
+      22
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1091,
+      71
+     ],
+     "ayri_ters": [
+      221,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      703,
+      78
+     ],
+     "eksik_yol": [
+      606,
+      15
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      2055,
+      208
+     ],
+     "ters": [
+      316,
+      25
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1850,
+      183
+     ],
+     "ayri_ters": [
+      111,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      634,
+      58
+     ],
+     "eksik_yol": [
+      1421,
+      150
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1059,
+      67
+     ],
+     "ters": [
+      276,
+      11
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      948,
+      56
+     ],
+     "ayri_ters": [
+      165,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      583,
+      57
+     ],
+     "eksik_yol": [
+      476,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "kol": "serbest",
+   "tohum": 2707,
+   "8": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      480,
+      80
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      2592,
+      432
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      486,
+      81
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      2586,
+      431
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      2040,
+      340
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1969,
+      195
+     ],
+     "ters": [
+      456,
+      27
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      1679,
+      168
+     ],
+     "ayri_ters": [
+      166,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      1032,
+      172
+     ],
+     "eksik_yol": [
+      937,
+      23
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      258,
+      43
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      2814,
+      469
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      3072,
+      512
+     ],
+     "ters": [
+      288,
+      48
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      2784,
+      464
+     ],
+     "ayri_ters": [
+      0,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      2166,
+      361
+     ]
+    },
+    "eksik": {
+     "normal": [
+      1786,
+      166
+     ],
+     "ters": [
+      286,
+      15
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      1625,
+      151
+     ],
+     "ayri_ters": [
+      125,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      906,
+      151
+     ],
+     "eksik_yol": [
+      880,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "kol": "ters",
+   "tohum": 2707,
+   "8": {
+    "birebir": {
+     "normal": [
+      480,
+      80
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2592,
+      432
+     ]
+    },
+    "serbest": {
+     "normal": [
+      486,
+      81
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2586,
+      431
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      354,
+      59
+     ]
+    },
+    "eksik": {
+     "normal": [
+      440,
+      28
+     ],
+     "ters": [
+      1951,
+      185
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      144,
+      0
+     ],
+     "ayri_ters": [
+      1655,
+      157
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      132,
+      22
+     ],
+     "eksik_yol": [
+      308,
+      6
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      258,
+      43
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2814,
+      469
+     ]
+    },
+    "serbest": {
+     "normal": [
+      288,
+      48
+     ],
+     "ters": [
+      3072,
+      512
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      0,
+      0
+     ],
+     "ayri_ters": [
+      2784,
+      464
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      210,
+      35
+     ]
+    },
+    "eksik": {
+     "normal": [
+      307,
+      15
+     ],
+     "ters": [
+      1778,
+      162
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      143,
+      1
+     ],
+     "ayri_ters": [
+      1614,
+      148
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      78,
+      13
+     ],
+     "eksik_yol": [
+      229,
+      2
+     ]
+    }
+   }
+  },
+  {
+   "kol": "rastgele",
+   "tohum": 2707,
+   "8": {
+    "birebir": {
+     "normal": [
+      433,
+      4
+     ],
+     "ters": [
+      427,
+      4
+     ],
+     "ayri_n": 432,
+     "ayri_normal": [
+      349,
+      0
+     ],
+     "ayri_ters": [
+      343,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      720,
+      22
+     ],
+     "ters": [
+      699,
+      22
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      532,
+      0
+     ],
+     "ayri_ters": [
+      511,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      255,
+      8
+     ],
+     "eksik_yol": [
+      465,
+      14
+     ]
+    },
+    "eksik": {
+     "normal": [
+      595,
+      16
+     ],
+     "ters": [
+      601,
+      16
+     ],
+     "ayri_n": 431,
+     "ayri_normal": [
+      459,
+      0
+     ],
+     "ayri_ters": [
+      465,
+      0
+     ],
+     "kapsam_n": 172,
+     "kapsam": [
+      237,
+      7
+     ],
+     "eksik_yol": [
+      358,
+      9
+     ]
+    }
+   },
+   "12": {
+    "birebir": {
+     "normal": [
+      234,
+      0
+     ],
+     "ters": [
+      259,
+      0
+     ],
+     "ayri_n": 469,
+     "ayri_normal": [
+      215,
+      0
+     ],
+     "ayri_ters": [
+      240,
+      0
+     ]
+    },
+    "serbest": {
+     "normal": [
+      484,
+      11
+     ],
+     "ters": [
+      470,
+      12
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      400,
+      0
+     ],
+     "ayri_ters": [
+      386,
+      1
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      171,
+      4
+     ],
+     "eksik_yol": [
+      313,
+      7
+     ]
+    },
+    "eksik": {
+     "normal": [
+      325,
+      1
+     ],
+     "ters": [
+      345,
+      1
+     ],
+     "ayri_n": 464,
+     "ayri_normal": [
+      301,
+      0
+     ],
+     "ayri_ters": [
+      321,
+      0
+     ],
+     "kapsam_n": 151,
+     "kapsam": [
+      116,
+      1
+     ],
+     "eksik_yol": [
+      209,
+      0
+     ]
+    }
+   }
+  }
+ ]
+}

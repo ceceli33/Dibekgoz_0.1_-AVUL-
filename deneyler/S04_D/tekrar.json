@@ -1,0 +1,1358 @@
+{
+ "kaynak": "13091c2dfe8bdb5483aa86c00b0c4dd399aea685c7679931ab56d55388cadb1a",
+ "esli": true,
+ "olcum": [
+  {
+   "kol": "mixed",
+   "tohum": 1009,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 99,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 307,
+    "konum": [
+     10,
+     11,
+     78
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "mixed",
+   "tohum": 1103,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 118,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 285,
+    "konum": [
+     11,
+     11,
+     96
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "mixed",
+   "tohum": 1201,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 92,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 312,
+    "konum": [
+     10,
+     11,
+     71
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "mixed",
+   "tohum": 1307,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 109,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 279,
+    "konum": [
+     11,
+     11,
+     87
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "mixed",
+   "tohum": 1409,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 112,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 290,
+    "konum": [
+     11,
+     11,
+     90
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "mixed",
+   "tohum": 1511,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 113,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 291,
+    "konum": [
+     11,
+     9,
+     93
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "mixed",
+   "tohum": 1601,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 115,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 269,
+    "konum": [
+     19,
+     11,
+     85
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "mixed",
+   "tohum": 1709,
+   "ana": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 3072,
+    "tam": 512,
+    "ters_tam": 63,
+    "yon_degisti": 449,
+    "konum": [
+     1024,
+     1024,
+     1024
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ],
+   "merkez_sabit": {
+    "n": 512,
+    "ilk": 82,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 408,
+    "konum": [
+     0,
+     10,
+     72
+    ]
+   },
+   "yazma_esit": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "deger_kaydir_tam": 1
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1009,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1103,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1201,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1307,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1409,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1511,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1601,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "reverse",
+   "tohum": 1709,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "genis": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 512,
+    "yon_degisti": 512,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "filtresiz": {
+    "n": 512,
+    "ilk": 378,
+    "tam": 63,
+    "ters_tam": 512,
+    "yon_degisti": 449,
+    "konum": [
+     126,
+     126,
+     126
+    ]
+   },
+   "bag1": [
+    1024,
+    512
+   ],
+   "bag2": [
+    1024,
+    512
+   ]
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1009,
+   "ana": {
+    "n": 512,
+    "ilk": 315,
+    "tam": 1,
+    "ters_tam": 0,
+    "yon_degisti": 127,
+    "konum": [
+     105,
+     104,
+     106
+    ]
+   }
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1103,
+   "ana": {
+    "n": 512,
+    "ilk": 317,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 109,
+    "konum": [
+     102,
+     102,
+     113
+    ]
+   }
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1201,
+   "ana": {
+    "n": 512,
+    "ilk": 266,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 96,
+    "konum": [
+     87,
+     87,
+     92
+    ]
+   }
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1307,
+   "ana": {
+    "n": 512,
+    "ilk": 317,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 58,
+    "konum": [
+     109,
+     104,
+     104
+    ]
+   }
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1409,
+   "ana": {
+    "n": 512,
+    "ilk": 238,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 25,
+    "konum": [
+     76,
+     78,
+     84
+    ]
+   }
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1511,
+   "ana": {
+    "n": 512,
+    "ilk": 309,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 124,
+    "konum": [
+     101,
+     105,
+     103
+    ]
+   }
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1601,
+   "ana": {
+    "n": 512,
+    "ilk": 353,
+    "tam": 0,
+    "ters_tam": 1,
+    "yon_degisti": 97,
+    "konum": [
+     107,
+     120,
+     126
+    ]
+   }
+  },
+  {
+   "kol": "paired_long",
+   "tohum": 1709,
+   "ana": {
+    "n": 512,
+    "ilk": 261,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 130,
+    "konum": [
+     91,
+     92,
+     78
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1009,
+   "ana": {
+    "n": 512,
+    "ilk": 299,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 162,
+    "konum": [
+     108,
+     94,
+     97
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1103,
+   "ana": {
+    "n": 512,
+    "ilk": 329,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 62,
+    "konum": [
+     110,
+     108,
+     111
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1201,
+   "ana": {
+    "n": 512,
+    "ilk": 258,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 134,
+    "konum": [
+     86,
+     85,
+     87
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1307,
+   "ana": {
+    "n": 512,
+    "ilk": 214,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 53,
+    "konum": [
+     70,
+     71,
+     73
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1409,
+   "ana": {
+    "n": 512,
+    "ilk": 324,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 75,
+    "konum": [
+     112,
+     111,
+     101
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1511,
+   "ana": {
+    "n": 512,
+    "ilk": 241,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 109,
+    "konum": [
+     75,
+     82,
+     84
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1601,
+   "ana": {
+    "n": 512,
+    "ilk": 320,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 39,
+    "konum": [
+     107,
+     107,
+     106
+    ]
+   }
+  },
+  {
+   "kol": "random_present",
+   "tohum": 1709,
+   "ana": {
+    "n": 512,
+    "ilk": 315,
+    "tam": 0,
+    "ters_tam": 1,
+    "yon_degisti": 68,
+    "konum": [
+     104,
+     112,
+     99
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1009,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1103,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1201,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1307,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1409,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1511,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1601,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "kol": "initial",
+   "tohum": 1709,
+   "ana": {
+    "n": 512,
+    "ilk": 0,
+    "tam": 0,
+    "ters_tam": 0,
+    "yon_degisti": 0,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

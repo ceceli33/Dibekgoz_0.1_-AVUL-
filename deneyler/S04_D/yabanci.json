@@ -1,0 +1,362 @@
+[
+ {
+  "tohum": 1009,
+  "ilk": [
+   3072,
+   512
+  ],
+  "tum_adlar_yeni": [
+   3072,
+   512
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 101,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 318,
+   "konum": [
+    9,
+    10,
+    82
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   103,
+   0
+  ],
+  "rotate": [
+   148,
+   0
+  ],
+  "misbind": [
+   166,
+   1
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   2372,
+   275
+  ]
+ },
+ {
+  "tohum": 1103,
+  "ilk": [
+   3072,
+   512
+  ],
+  "tum_adlar_yeni": [
+   3072,
+   512
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 109,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 291,
+   "konum": [
+    8,
+    12,
+    89
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   92,
+   0
+  ],
+  "rotate": [
+   257,
+   0
+  ],
+  "misbind": [
+   124,
+   2
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   2591,
+   327
+  ]
+ },
+ {
+  "tohum": 1201,
+  "ilk": [
+   3072,
+   512
+  ],
+  "tum_adlar_yeni": [
+   3072,
+   512
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 89,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 322,
+   "konum": [
+    8,
+    11,
+    70
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   96,
+   0
+  ],
+  "rotate": [
+   262,
+   0
+  ],
+  "misbind": [
+   174,
+   2
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   2451,
+   327
+  ]
+ },
+ {
+  "tohum": 1307,
+  "ilk": [
+   3072,
+   512
+  ],
+  "tum_adlar_yeni": [
+   3072,
+   512
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 120,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 277,
+   "konum": [
+    11,
+    11,
+    98
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   126,
+   0
+  ],
+  "rotate": [
+   237,
+   0
+  ],
+  "misbind": [
+   166,
+   2
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   2239,
+   234
+  ]
+ },
+ {
+  "tohum": 1409,
+  "ilk": [
+   3072,
+   512
+  ],
+  "tum_adlar_yeni": [
+   3072,
+   512
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 119,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 292,
+   "konum": [
+    9,
+    11,
+    99
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   121,
+   0
+  ],
+  "rotate": [
+   255,
+   0
+  ],
+  "misbind": [
+   133,
+   2
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   2563,
+   334
+  ]
+ },
+ {
+  "tohum": 1511,
+  "ilk": [
+   3072,
+   512
+  ],
+  "tum_adlar_yeni": [
+   3072,
+   512
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 126,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 294,
+   "konum": [
+    10,
+    10,
+    106
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   74,
+   0
+  ],
+  "rotate": [
+   223,
+   0
+  ],
+  "misbind": [
+   181,
+   2
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   2523,
+   273
+  ]
+ },
+ {
+  "tohum": 1601,
+  "ilk": [
+   310,
+   0
+  ],
+  "tum_adlar_yeni": [
+   310,
+   0
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 132,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 267,
+   "konum": [
+    28,
+    11,
+    93
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   185,
+   0
+  ],
+  "rotate": [
+   306,
+   0
+  ],
+  "misbind": [
+   110,
+   0
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   702,
+   5
+  ]
+ },
+ {
+  "tohum": 1709,
+  "ilk": [
+   3072,
+   512
+  ],
+  "tum_adlar_yeni": [
+   3072,
+   512
+  ],
+  "degisen": 0,
+  "dogrusal": {
+   "n": 512,
+   "ilk": 88,
+   "tam": 0,
+   "ters_tam": 0,
+   "yon_degisti": 403,
+   "konum": [
+    3,
+    11,
+    74
+   ]
+  },
+  "esit_siklik": true,
+  "no_control": [
+   97,
+   0
+  ],
+  "rotate": [
+   252,
+   0
+  ],
+  "misbind": [
+   152,
+   2
+  ],
+  "egitimsiz": [
+   0,
+   0
+  ],
+  "birlesen": [
+   2594,
+   300
+  ]
+ }
+]
