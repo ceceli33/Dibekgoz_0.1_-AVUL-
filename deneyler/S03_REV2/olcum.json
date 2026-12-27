@@ -1,0 +1,414 @@
+{
+  "S03_ANA": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1567,
+      "ilk10": 1806,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 51,
+      "ilk10": 196,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 0,
+      "n": 1200
+    },
+    "duvar_s": 178.33822,
+    "sinav_ornek_ms": 0.80992,
+    "gpu_tepe_bellek_mb": 973.0
+  },
+  "S03_OZET": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3136440,
+    "anlam_ezber": {
+      "ilk": 1238,
+      "ilk10": 1623,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 29,
+      "ilk10": 160,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 1,
+      "n": 1200
+    },
+    "duvar_s": 115.96294,
+    "sinav_ornek_ms": 0.51258,
+    "gpu_tepe_bellek_mb": 335.4
+  },
+  "S02_YENIDEN": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 2933929,
+    "anlam_ezber": {
+      "ilk": 1707,
+      "ilk10": 1964,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 103,
+      "ilk10": 282,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 0,
+      "n": 1200
+    },
+    "duvar_s": 32.65694,
+    "sinav_ornek_ms": 0.51327
+  },
+  "HAVUZ": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3067680,
+    "anlam_ezber": {
+      "ilk": 1719,
+      "ilk10": 1982,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 139,
+      "ilk10": 364,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 2,
+      "ilk10": 10,
+      "n": 1200
+    },
+    "duvar_s": 38.03767,
+    "sinav_ornek_ms": 0.37586,
+    "gpu_tepe_bellek_mb": 168.9
+  },
+  "DUZ": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3120768,
+    "anlam_ezber": {
+      "ilk": 1646,
+      "ilk10": 1900,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 110,
+      "ilk10": 269,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 0,
+      "n": 1200
+    },
+    "duvar_s": 65.17784,
+    "sinav_ornek_ms": 0.5289,
+    "gpu_tepe_bellek_mb": 209.2
+  },
+  "S03_YILDIZ": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1603,
+      "ilk10": 1890,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 72,
+      "ilk10": 208,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 3,
+      "n": 1200
+    },
+    "duvar_s": 90.28577,
+    "sinav_ornek_ms": 0.53362,
+    "gpu_tepe_bellek_mb": 271.6
+  },
+  "S03_ILETISIMSIZ": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1668,
+      "ilk10": 1926,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 80,
+      "ilk10": 213,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 3,
+      "n": 1200
+    },
+    "duvar_s": 58.74235,
+    "sinav_ornek_ms": 0.40691,
+    "gpu_tepe_bellek_mb": 230.2
+  },
+  "S03_MERKEZSIZ": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1583,
+      "ilk10": 1834,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 48,
+      "ilk10": 202,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 2,
+      "n": 1200
+    },
+    "duvar_s": 144.89884,
+    "sinav_ornek_ms": 0.73548,
+    "gpu_tepe_bellek_mb": 951.2
+  },
+  "S03_IKI_B": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1564,
+      "ilk10": 1848,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 53,
+      "ilk10": 202,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 1,
+      "n": 1200
+    },
+    "duvar_s": 155.94326,
+    "sinav_ornek_ms": 0.58844,
+    "gpu_tepe_bellek_mb": 749.1
+  },
+  "S03_RASTGELE_CIZGE": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1561,
+      "ilk10": 1820,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 52,
+      "ilk10": 197,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 1,
+      "n": 1200
+    },
+    "duvar_s": 177.91067,
+    "sinav_ornek_ms": 0.61195,
+    "gpu_tepe_bellek_mb": 972.0
+  },
+  "S03_SABIT_KAPI": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1652,
+      "ilk10": 1903,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 73,
+      "ilk10": 236,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 2,
+      "n": 1200
+    },
+    "duvar_s": 172.52612,
+    "sinav_ornek_ms": 0.71066,
+    "gpu_tepe_bellek_mb": 956.2
+  },
+  "S03_KOMSU": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1571,
+      "ilk10": 1838,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 55,
+      "ilk10": 197,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 1,
+      "ilk10": 1,
+      "n": 1200
+    },
+    "duvar_s": 175.44447,
+    "sinav_ornek_ms": 0.77992,
+    "gpu_tepe_bellek_mb": 972.0
+  },
+  "S03_ANA_B": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1553,
+      "ilk10": 1814,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 70,
+      "ilk10": 221,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 0,
+      "n": 1200
+    },
+    "duvar_s": 177.35144,
+    "sinav_ornek_ms": 0.74319,
+    "gpu_tepe_bellek_mb": 972.0
+  },
+  "S03_ANA_C": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1588,
+      "ilk10": 1838,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 67,
+      "ilk10": 196,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 1,
+      "ilk10": 4,
+      "n": 1200
+    },
+    "duvar_s": 173.32727,
+    "sinav_ornek_ms": 0.67526,
+    "gpu_tepe_bellek_mb": 972.0
+  },
+  "S03_KOK": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 2945880,
+    "anlam_ezber": {
+      "ilk": 1598,
+      "ilk10": 1845,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 56,
+      "ilk10": 211,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 1,
+      "n": 1200
+    },
+    "duvar_s": 171.6789,
+    "sinav_ornek_ms": 0.71542,
+    "gpu_tepe_bellek_mb": 759.7
+  },
+  "S03_ESKOPYA": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 1563,
+      "ilk10": 1799,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 50,
+      "ilk10": 206,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 1,
+      "ilk10": 1,
+      "n": 1200
+    },
+    "duvar_s": 174.90975,
+    "sinav_ornek_ms": 0.75813,
+    "gpu_tepe_bellek_mb": 972.0
+  },
+  "S02_YENIDEN_B": {
+    "tekrar": 4,
+    "D2_tam_grup": 0,
+    "parametre": 2933929,
+    "anlam_ezber": {
+      "ilk": 1634,
+      "ilk10": 1965,
+      "n": 2048
+    },
+    "anlam_sinav": {
+      "ilk": 96,
+      "ilk10": 321,
+      "n": 4740
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 5,
+      "n": 1200
+    },
+    "duvar_s": 30.84645,
+    "sinav_ornek_ms": 0.47503
+  },
+  "S03_RASTGELE_ETIKET": {
+    "tekrar": 1,
+    "D2_tam_grup": 0,
+    "parametre": 3099576,
+    "anlam_ezber": {
+      "ilk": 0,
+      "ilk10": 6,
+      "n": 512
+    },
+    "anlam_sinav": {
+      "ilk": 0,
+      "ilk10": 5,
+      "n": 1185
+    },
+    "anlam_yeni": {
+      "ilk": 0,
+      "ilk10": 0,
+      "n": 300
+    },
+    "duvar_s": 186.57144,
+    "sinav_ornek_ms": 0.63267,
+    "gpu_tepe_bellek_mb": 972.0
+  }
+}

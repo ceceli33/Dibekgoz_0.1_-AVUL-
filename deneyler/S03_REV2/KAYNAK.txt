@@ -1,0 +1,15 @@
+AVUL S03 REV2 • Türkçe sözlük deneyi
+Kaynak metin ve sözcük biçimleri Türkçe Vikisözlük katkıcılarına aittir.
+https://tr.wiktionary.org/ • Madde ve geçmiş için sitede ilgili sözcüğü arayın.
+https://tr.wiktionary.org/wiki/Vikisözlük:Telif_hakkı
+Veri dağıtıcısı ve çıkarım yöntemi
+https://kaikki.org/trwiktionary/
+https://kaikki.org/trwiktionary/rawdata.html
+Tatu Ylonen (2022). Wiktextract, Wiktionary as Machine-Readable Structured Data. LREC.
+https://aclanthology.org/2022.lrec-1.140/
+Kaynak lisans bildirimi https://kaikki.org/trwiktionary/ altında CC BY-SA ve GFDL.
+Kaynak paketinde sözlük metni yoktur. Verileri edinip dönüştürdüğünüzde ilgili kaynağın atıf ve benzer paylaşım koşullarını koruyun.
+https://creativecommons.org/licenses/by-sa/4.0/
+Özgün AVUL proje lisansı bu üçüncü taraf verilere uygulanmamıştır.
+Dönüşümde Türkçe başlıklar seçildi, yazım normalleştirildi, açık çekimler ayrıldı, başlık ve tanım aynı sözcük havuzunda sayısallaştırıldı. İlişkiler, örnekler, çeviriler ve kaynak açıklamaları model dosyasına konmadı.
+Araştırma dayanakları https://aclanthology.org/D18-1181/ ve https://aclanthology.org/Q16-1002/
