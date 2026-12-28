@@ -7,3 +7,8 @@ __pycache__/
 /T??/results.json
 /T??/comparison.json
 /T??/dev.json
+# Generated experiment records stay local. The public aggregate is at the root.
+/T??/*.json
+/T??/*.txt
+*.npy
+*.zip

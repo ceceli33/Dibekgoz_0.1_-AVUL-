@@ -1,89 +1,209 @@
 {
   "date": "2026-12-28",
-  "scope": "synthetic two-source CPU experiment; eight independent lineages; aggregate measurements only",
+  "scope": "T01–T40, eight lineages. previous_task, T20 and structure describe the first 20 rounds only. Percent = chosen water reward. Differences in percentage points.",
   "rounds": [
     {
       "round": 1,
-      "accepted": true
+      "accepted": true,
+      "retained": 1
     },
     {
       "round": 2,
-      "accepted": true
+      "accepted": true,
+      "retained": 2
     },
     {
       "round": 3,
-      "accepted": true
+      "accepted": true,
+      "retained": 3
     },
     {
       "round": 4,
-      "accepted": false
+      "accepted": false,
+      "retained": 3
     },
     {
       "round": 5,
-      "accepted": false
+      "accepted": false,
+      "retained": 3
     },
     {
       "round": 6,
-      "accepted": true
+      "accepted": true,
+      "retained": 6
     },
     {
       "round": 7,
-      "accepted": true
+      "accepted": true,
+      "retained": 7
     },
     {
       "round": 8,
-      "accepted": true
+      "accepted": true,
+      "retained": 8
     },
     {
       "round": 9,
-      "accepted": false
+      "accepted": false,
+      "retained": 8
     },
     {
       "round": 10,
-      "accepted": false
+      "accepted": false,
+      "retained": 8
     },
     {
       "round": 11,
-      "accepted": true
+      "accepted": true,
+      "retained": 11
     },
     {
       "round": 12,
-      "accepted": true
+      "accepted": true,
+      "retained": 12
     },
     {
       "round": 13,
-      "accepted": false
+      "accepted": false,
+      "retained": 12
     },
     {
       "round": 14,
-      "accepted": true
+      "accepted": true,
+      "retained": 14
     },
     {
       "round": 15,
-      "accepted": true
+      "accepted": true,
+      "retained": 15
     },
     {
       "round": 16,
-      "accepted": true
+      "accepted": true,
+      "retained": 16
     },
     {
       "round": 17,
-      "accepted": false
+      "accepted": false,
+      "retained": 16
     },
     {
       "round": 18,
-      "accepted": false
+      "accepted": false,
+      "retained": 16
     },
     {
       "round": 19,
-      "accepted": true
+      "accepted": true,
+      "retained": 19
     },
     {
       "round": 20,
-      "accepted": false
+      "accepted": false,
+      "retained": 19
+    },
+    {
+      "round": 21,
+      "accepted": false,
+      "retained": 19
+    },
+    {
+      "round": 22,
+      "accepted": false,
+      "retained": 19
+    },
+    {
+      "round": 23,
+      "accepted": false,
+      "retained": 19
+    },
+    {
+      "round": 24,
+      "accepted": false,
+      "retained": 19
+    },
+    {
+      "round": 25,
+      "accepted": false,
+      "retained": 19
+    },
+    {
+      "round": 26,
+      "accepted": true,
+      "retained": 26
+    },
+    {
+      "round": 27,
+      "accepted": false,
+      "retained": 26
+    },
+    {
+      "round": 28,
+      "accepted": true,
+      "retained": 28
+    },
+    {
+      "round": 29,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 30,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 31,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 32,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 33,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 34,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 35,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 36,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 37,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 38,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 39,
+      "accepted": false,
+      "retained": 28
+    },
+    {
+      "round": 40,
+      "accepted": false,
+      "retained": 28
     }
   ],
-  "selected_round": 19,
+  "selected_round": 28,
   "roots": 8,
   "previous_task": {
     "columns": [
@@ -352,5 +472,1347 @@
     "core_memory_slots": 64,
     "retained_training_interactions_per_root": 56320,
     "pruned_proposed_after_merge": 54
+  },
+  "T21_T40": {
+    "T21": {
+      "percent": {
+        "bayes_local": 56.892904,
+        "bayes_pool": 55.034722,
+        "fixed": 54.842122,
+        "grow": 56.971571,
+        "local": 56.871202,
+        "parent": 56.339518,
+        "pool": 55.501302,
+        "simple": 56.095378
+      },
+      "best_control": "bayes_local",
+      "gates": {
+        "parent_plus2": false,
+        "parent_7of8": true,
+        "strongest_plus2": false,
+        "strongest_7of8": false,
+        "early_plus2": false,
+        "new_each": true,
+        "legacy_each": true,
+        "flip": true,
+        "lead_no_loss": false,
+        "old_exact": true
+      }
+    },
+    "T22": {
+      "percent": {
+        "ewma": 55.519613,
+        "fixed": 54.31722,
+        "grow": 55.688477,
+        "local": 55.692546,
+        "parent": 55.377197,
+        "pool": 54.555257,
+        "single": 55.529785
+      },
+      "best_control": "single",
+      "gates": {
+        "parent_plus2": false,
+        "parent_7of8": false,
+        "strongest_plus2": false,
+        "strongest_7of8": false,
+        "flip_plus2": false,
+        "new_each": true,
+        "legacy_each": true,
+        "long_plus1": true,
+        "long_7of8": true,
+        "lead_no_loss": true,
+        "old_exact": true
+      }
+    },
+    "T23": {
+      "percent": {
+        "ewma": 55.78342,
+        "fixed": 52.652995,
+        "grow": 55.552843,
+        "local": 54.79872,
+        "parent": 54.451497,
+        "pool": 51.44043,
+        "single": 55.574544,
+        "threshold": 55.39822
+      },
+      "best_control": "ewma",
+      "gates": {
+        "parent_plus2": false,
+        "parent_7of8": true,
+        "strongest_plus2": false,
+        "strongest_7of8": false,
+        "static_parent": false,
+        "static_strongest": true,
+        "burst_noise": false,
+        "old_familiar": true,
+        "lead_no_loss": true,
+        "old_exact": true
+      }
+    },
+    "T24": {
+      "percent": {
+        "greedy": 55.843099,
+        "grow": 55.586751,
+        "legacy": 55.574544,
+        "parent": 54.446072,
+        "random": 55.186632,
+        "ucb": 55.678982,
+        "uncertain": 55.193414
+      },
+      "best_control": "ucb",
+      "gates": {
+        "legacy_plus2": false,
+        "legacy_7of8": false,
+        "strongest_plus2": false,
+        "strongest_7of8": false,
+        "legacy_preserve": true,
+        "lead_no_loss": false,
+        "old_exact": true,
+        "equal_quota": true
+      }
+    },
+    "T25": {
+      "percent": {
+        "grow": 62.419128,
+        "parent": 55.195618,
+        "linear": 55.368042,
+        "fixedmatch": 62.690735,
+        "fixed4": 62.626648,
+        "poly": 62.644958,
+        "ablate": 55.535889
+      },
+      "best_control": "fixedmatch",
+      "gates": {
+        "parent": true,
+        "strong": false,
+        "ablation": true,
+        "lead": true,
+        "growth": true,
+        "null_growth": true,
+        "null_reward": true,
+        "old": true
+      }
+    },
+    "T26": {
+      "task": "primary",
+      "gates": {
+        "noise": true,
+        "linear": true,
+        "prune": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 62.924194,
+          "parent": 55.126953,
+          "linear": 55.31311,
+          "fixedpair": 55.236816,
+          "fixedtanh": 62.277222,
+          "poly": 62.774658,
+          "ablate": 55.096436
+        },
+        "best_control": "poly",
+        "gates": {
+          "parent": true,
+          "abl": true,
+          "strong": true,
+          "lead": true,
+          "null": true
+        },
+        "delta_parent_pp": 7.797241,
+        "delta_best_pp": 0.149536
+      },
+      "audit": {
+        "percent": {
+          "grow": 62.271118,
+          "parent": 55.444336,
+          "linear": 55.636597,
+          "fixedpair": 55.557251,
+          "fixedtanh": 61.706543,
+          "poly": 62.243652,
+          "ablate": 55.206299
+        },
+        "best_control": "poly",
+        "gates": {
+          "parent": true,
+          "abl": true,
+          "strong": true,
+          "lead": true,
+          "null": true
+        },
+        "delta_parent_pp": 6.826782,
+        "delta_best_pp": 0.027466
+      }
+    },
+    "T27": {
+      "task": "switch",
+      "gates": {
+        "noise": false,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 60.05249,
+          "parent": 57.983398,
+          "fullbank": 61.694336,
+          "randbank": 60.119629,
+          "dense": 61.303711,
+          "window": 60.302734
+        },
+        "best_control": "fullbank",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "lure": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 2.069092,
+        "delta_best_pp": -1.641846
+      },
+      "audit": {
+        "percent": {
+          "grow": 60.003662,
+          "parent": 57.922363,
+          "fullbank": 61.785889,
+          "randbank": 60.015869,
+          "dense": 61.206055,
+          "window": 59.912109
+        },
+        "best_control": "fullbank",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "lure": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 2.081299,
+        "delta_best_pp": -1.782227
+      }
+    },
+    "T28": {
+      "task": "switch",
+      "gates": {
+        "noise": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.669922,
+          "parent": 57.757568,
+          "fullbank": 61.462402,
+          "signedbank": 60.638428,
+          "dense": 61.199951
+        },
+        "best_control": "fullbank",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "lure": true,
+          "reverse": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.912354,
+        "delta_best_pp": 0.20752,
+        "mean_links": {
+          "grow": 2.390625,
+          "fullbank": 6.0
+        }
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.419678,
+          "parent": 57.849121,
+          "fullbank": 61.230469,
+          "signedbank": 60.650635,
+          "dense": 60.516357
+        },
+        "best_control": "fullbank",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "lure": true,
+          "reverse": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.570557,
+        "delta_best_pp": 0.189209,
+        "mean_links": {
+          "grow": 2.376953,
+          "fullbank": 6.0
+        }
+      }
+    },
+    "T29": {
+      "task": "mix",
+      "gates": {
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.645508,
+          "parent": 58.361816,
+          "signed": 60.900879,
+          "dense": 61.968994,
+          "linear": 56.207275
+        },
+        "best_control": "dense",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.283691,
+        "delta_best_pp": -0.323486,
+        "mean_links": {
+          "grow": 3.439453,
+          "dense": 13.0
+        },
+        "prior_delta_pp": -0.65918
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.010742,
+          "parent": 57.092285,
+          "signed": 59.759521,
+          "dense": 60.986328,
+          "linear": 55.786133
+        },
+        "best_control": "dense",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "prior": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.918457,
+        "delta_best_pp": 0.024414,
+        "mean_links": {
+          "grow": 3.472656,
+          "dense": 13.0
+        },
+        "prior_delta_pp": -0.610352
+      }
+    },
+    "T30": {
+      "task": "mix",
+      "gates": {
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.065674,
+          "parent": 57.043457,
+          "signed": 59.783936,
+          "dense": 61.169434,
+          "linear": 55.560303,
+          "softsigned": 60.449219
+        },
+        "best_control": "dense",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "prior": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 4.022217,
+        "delta_best_pp": -0.10376,
+        "mean_links": {
+          "grow": 3.416992,
+          "dense": 13.0
+        },
+        "prior_delta_pp": -0.793457
+      },
+      "audit": {
+        "percent": {
+          "grow": 60.943604,
+          "parent": 57.043457,
+          "signed": 60.107422,
+          "dense": 61.291504,
+          "linear": 55.523682,
+          "softsigned": 60.559082
+        },
+        "best_control": "dense",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "prior": false,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.900146,
+        "delta_best_pp": -0.3479,
+        "mean_links": {
+          "grow": 3.407227,
+          "dense": 13.0
+        },
+        "prior_delta_pp": -1.159668
+      }
+    },
+    "T31": {
+      "task": "mix",
+      "gates": {
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.877441,
+          "parent": 58.447266,
+          "signed": 61.193848,
+          "dense": 61.938477,
+          "linear": 56.585693,
+          "softsigned": 60.803223,
+          "ungated": 62.280273,
+          "ctxbase": 50.506592
+        },
+        "best_control": "ungated",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.430176,
+        "delta_best_pp": -0.402832,
+        "mean_links": {
+          "grow": 3.384766,
+          "ungated": 3.420898
+        },
+        "prior_delta_pp": -0.708008
+      },
+      "audit": {
+        "percent": {
+          "grow": 60.571289,
+          "parent": 57.458496,
+          "signed": 60.38208,
+          "dense": 61.05957,
+          "linear": 55.633545,
+          "softsigned": 60.675049,
+          "ungated": 60.980225,
+          "ctxbase": 50.030518
+        },
+        "best_control": "dense",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.112793,
+        "delta_best_pp": -0.488281,
+        "mean_links": {
+          "grow": 3.40332,
+          "dense": 13.0
+        },
+        "prior_delta_pp": -0.683594
+      }
+    },
+    "T32": {
+      "task": "mix",
+      "gates": {
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.474609,
+          "parent": 58.233643,
+          "signed": 60.864258,
+          "dense": 61.437988,
+          "linear": 55.548096,
+          "softsigned": 60.705566,
+          "ungated": 61.517334,
+          "ctxbase": 49.414062,
+          "softnoctx": 61.340332,
+          "nogrowctx": 58.428955,
+          "fixedsignedctx": 61.846924
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.240967,
+        "delta_best_pp": -0.372314,
+        "mean_links": {
+          "grow": 4.413086,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.98877
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.816406,
+          "parent": 58.178711,
+          "signed": 61.309814,
+          "dense": 62.304688,
+          "linear": 56.066895,
+          "softsigned": 61.59668,
+          "ungated": 61.657715,
+          "ctxbase": 50.054932,
+          "softnoctx": 61.566162,
+          "nogrowctx": 58.435059,
+          "fixedsignedctx": 62.243652
+        },
+        "best_control": "dense",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true
+        },
+        "delta_parent_pp": 3.637695,
+        "delta_best_pp": -0.488281,
+        "mean_links": {
+          "grow": 4.420898,
+          "dense": 13.0
+        },
+        "prior_delta_pp": -0.878906
+      }
+    },
+    "T33": {
+      "task": "mix",
+      "gates": {
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.981201,
+          "parent": 57.910156,
+          "t32soft": 61.761475,
+          "ungated": 61.779785,
+          "signed": 60.583496,
+          "softsigned": 61.132812,
+          "fixedsignedctx": 62.200928,
+          "dense": 61.999512,
+          "linear": 56.304932,
+          "ctxbase": 50.860596,
+          "nogrowctx": 58.569336,
+          "ctxdyn": 53.570557,
+          "densecue": 62.1521
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true
+        },
+        "delta_parent_pp": 4.071045,
+        "delta_best_pp": -0.219727,
+        "mean_links": {
+          "grow": 6.682617,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.646973
+      },
+      "audit": {
+        "percent": {
+          "grow": 62.530518,
+          "parent": 58.380127,
+          "t32soft": 62.359619,
+          "ungated": 62.524414,
+          "signed": 61.547852,
+          "softsigned": 61.59668,
+          "fixedsignedctx": 62.890625,
+          "dense": 62.060547,
+          "linear": 56.964111,
+          "ctxbase": 50.98877,
+          "nogrowctx": 58.782959,
+          "ctxdyn": 53.723145,
+          "densecue": 62.506104
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true
+        },
+        "delta_parent_pp": 4.150391,
+        "delta_best_pp": -0.360107,
+        "mean_links": {
+          "grow": 6.649414,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.512695
+      }
+    },
+    "T34": {
+      "task": "mix",
+      "gates": {
+        "weak_target": true,
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 60.687256,
+          "t33fixed": 60.83374,
+          "parent": 58.325195,
+          "t32soft": 61.175537,
+          "ungated": 61.517334,
+          "signed": 61.16333,
+          "softsigned": 60.675049,
+          "fixedsignedctx": 62.353516,
+          "dense": 61.791992,
+          "linear": 55.780029,
+          "ctxbase": 49.926758,
+          "nogrowctx": 58.422852,
+          "ctxdyn": 52.416992,
+          "densecue": 61.541748
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": false,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 2.362061,
+        "delta_best_pp": -1.66626,
+        "mean_links": {
+          "grow": 7.197266,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -1.281738
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.480713,
+          "t33fixed": 61.737061,
+          "parent": 57.635498,
+          "t32soft": 61.853027,
+          "ungated": 61.82251,
+          "signed": 60.571289,
+          "softsigned": 60.784912,
+          "fixedsignedctx": 62.29248,
+          "dense": 61.621094,
+          "linear": 56.158447,
+          "ctxbase": 50.408936,
+          "nogrowctx": 58.557129,
+          "ctxdyn": 53.131104,
+          "densecue": 62.054443
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.845215,
+        "delta_best_pp": -0.811768,
+        "mean_links": {
+          "grow": 7.135742,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.817871
+      }
+    },
+    "T35": {
+      "task": "mix",
+      "gates": {
+        "return_dormant": false,
+        "return_woke": false,
+        "return_reward": true,
+        "weak_target": true,
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 60.72998,
+          "t34retrain": 61.254883,
+          "anchoronly": 61.383057,
+          "parent": 57.641602,
+          "fixedsignedctx": 62.005615,
+          "dense": 61.51123,
+          "densecue": 61.627197,
+          "nogrowctx": 58.184814,
+          "ctxbase": 49.310303,
+          "ctxdyn": 52.185059
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.088379,
+        "delta_best_pp": -1.275635,
+        "mean_links": {
+          "grow": 6.334961,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.817871
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.199951,
+          "t34retrain": 61.657715,
+          "anchoronly": 61.560059,
+          "parent": 57.60498,
+          "fixedsignedctx": 61.853027,
+          "dense": 61.38916,
+          "densecue": 61.480713,
+          "nogrowctx": 58.215332,
+          "ctxbase": 50.146484,
+          "ctxdyn": 53.222656
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.594971,
+        "delta_best_pp": -0.653076,
+        "mean_links": {
+          "grow": 6.40918,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.20752
+      },
+      "return_percent": {
+        "grow": 64.404297,
+        "t34retrain": 64.493815
+      }
+    },
+    "T36": {
+      "task": "mix",
+      "gates": {
+        "return_dormant": false,
+        "return_woke": false,
+        "return_reward": true,
+        "weak_target": true,
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.236572,
+          "t35retrain": 60.83374,
+          "t34retrain": 61.38916,
+          "noprune": 61.212158,
+          "parent": 58.239746,
+          "fixedsignedctx": 62.127686,
+          "dense": 61.578369,
+          "densecue": 62.005615,
+          "nogrowbase": 58.630371,
+          "ctxbase": 51.190186
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": false,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 2.996826,
+        "delta_best_pp": -0.891113,
+        "mean_links": {
+          "grow": 6.532227,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.842285
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.737061,
+          "t35retrain": 61.84082,
+          "t34retrain": 62.225342,
+          "noprune": 61.737061,
+          "parent": 58.148193,
+          "fixedsignedctx": 62.402344,
+          "dense": 61.92627,
+          "densecue": 62.06665,
+          "nogrowbase": 58.221436,
+          "ctxbase": 50.292969
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": false,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.588867,
+        "delta_best_pp": -0.665283,
+        "mean_links": {
+          "grow": 6.585938,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -1.538086
+      },
+      "return_percent": {
+        "grow": 62.919108,
+        "noprune": 62.919108
+      }
+    },
+    "T37": {
+      "task": "mix",
+      "gates": {
+        "return_dormant": true,
+        "return_woke": true,
+        "return_reward": true,
+        "weak_target": true,
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 60.058594,
+          "t36retrain": 60.693359,
+          "t35retrain": 60.925293,
+          "noprune": 60.113525,
+          "parent": 57.598877,
+          "fixedsignedctx": 61.425781,
+          "dense": 60.772705,
+          "densecue": 61.132812,
+          "nogrowbase": 58.135986,
+          "ctxbase": 49.6521
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": false,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 2.459717,
+        "delta_best_pp": -1.367188,
+        "mean_links": {
+          "grow": 6.413086,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -1.086426
+      },
+      "audit": {
+        "percent": {
+          "grow": 59.564209,
+          "t36retrain": 60.046387,
+          "t35retrain": 59.94873,
+          "noprune": 59.655762,
+          "parent": 57.250977,
+          "fixedsignedctx": 61.480713,
+          "dense": 61.05957,
+          "densecue": 61.16333,
+          "nogrowbase": 57.678223,
+          "ctxbase": 49.401855
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": false,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 2.313232,
+        "delta_best_pp": -1.916504,
+        "mean_links": {
+          "grow": 6.517578,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -1.782227
+      },
+      "return_percent": {
+        "grow": 63.838704,
+        "noprune": 64.192708
+      }
+    },
+    "T38": {
+      "task": "mix",
+      "gates": {
+        "return_dormant": true,
+        "return_woke": true,
+        "return_reward": true,
+        "weak_target": true,
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.016846,
+          "t37retrain": 60.656738,
+          "noprune": 60.961914,
+          "parent": 57.775879,
+          "fixedsignedctx": 62.06665,
+          "dense": 61.456299,
+          "densecue": 61.889648,
+          "nogrowbase": 58.154297,
+          "ctxbase": 50.109863
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": false,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": false,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.240967,
+        "delta_best_pp": -1.049805,
+        "mean_links": {
+          "grow": 6.463623,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -1.647949
+      },
+      "audit": {
+        "percent": {
+          "grow": 59.918213,
+          "t37retrain": 60.070801,
+          "noprune": 60.040283,
+          "parent": 57.080078,
+          "fixedsignedctx": 61.358643,
+          "dense": 61.175537,
+          "densecue": 61.193848,
+          "nogrowbase": 57.427979,
+          "ctxbase": 48.687744
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": false,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": false,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 2.838135,
+        "delta_best_pp": -1.44043,
+        "mean_links": {
+          "grow": 6.434753,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -1.379395
+      },
+      "return_percent": {
+        "grow": 62.259928,
+        "noprune": 62.487793
+      }
+    },
+    "T39": {
+      "task": "mix",
+      "gates": {
+        "return_dormant": true,
+        "return_woke": true,
+        "return_reward": true,
+        "weak_target": true,
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 60.546875,
+          "t37retrain": 60.003662,
+          "t38retrain": 60.083008,
+          "noprune": 60.803223,
+          "parent": 57.232666,
+          "fixedsignedctx": 61.248779,
+          "dense": 61.090088,
+          "densecue": 61.346436,
+          "nogrowbase": 57.391357,
+          "ctxbase": 49.346924
+        },
+        "best_control": "densecue",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.314209,
+        "delta_best_pp": -0.799561,
+        "mean_links": {
+          "grow": 7.462891,
+          "densecue": 12.0
+        },
+        "prior_delta_pp": -0.756836
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.425781,
+          "t37retrain": 60.888672,
+          "t38retrain": 60.809326,
+          "noprune": 61.700439,
+          "parent": 57.592773,
+          "fixedsignedctx": 61.633301,
+          "dense": 61.602783,
+          "densecue": 61.853027,
+          "nogrowbase": 58.410645,
+          "ctxbase": 49.908447
+        },
+        "best_control": "densecue",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.833008,
+        "delta_best_pp": -0.427246,
+        "mean_links": {
+          "grow": 7.485352,
+          "densecue": 12.0
+        },
+        "prior_delta_pp": -0.610352
+      },
+      "return_percent": {
+        "grow": 63.627116,
+        "noprune": 63.883464
+      }
+    },
+    "T40": {
+      "task": "mix",
+      "gates": {
+        "return_dormant": true,
+        "return_woke": true,
+        "return_reward": true,
+        "weak_target": true,
+        "additive_target": true,
+        "noise": true,
+        "temp_null": true,
+        "growth": true,
+        "old": true
+      },
+      "main": {
+        "percent": {
+          "grow": 61.444092,
+          "t37retrain": 60.766602,
+          "t38retrain": 60.510254,
+          "noprune": 61.450195,
+          "parent": 57.824707,
+          "fixedsignedctx": 61.828613,
+          "dense": 61.358643,
+          "densecue": 61.584473,
+          "nogrowbase": 58.691406,
+          "ctxbase": 50.146484
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": true,
+          "stable": true,
+          "prior": false,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.619385,
+        "delta_best_pp": -0.384521,
+        "mean_links": {
+          "grow": 7.477539,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -1.464844,
+        "T28_direct_percent": {
+          "accepted_adaptive": {
+            "additive": 62.542725,
+            "weakadditive": 54.174805,
+            "mix": 57.824707,
+            "prior": 61.51123
+          },
+          "fixed_structure": {
+            "additive": 51.922607,
+            "weakadditive": 52.661133,
+            "mix": 57.830811,
+            "prior": 60.15625
+          },
+          "fixed_outer_selector": {
+            "additive": 52.319336,
+            "weakadditive": 52.740479,
+            "mix": 58.294678,
+            "prior": 57.702637
+          }
+        }
+      },
+      "audit": {
+        "percent": {
+          "grow": 61.901855,
+          "t37retrain": 61.260986,
+          "t38retrain": 61.602783,
+          "noprune": 61.999512,
+          "parent": 58.410645,
+          "fixedsignedctx": 62.799072,
+          "dense": 61.975098,
+          "densecue": 62.005615,
+          "nogrowbase": 58.807373,
+          "ctxbase": 50.55542
+        },
+        "best_control": "fixedsignedctx",
+        "gates": {
+          "parent": true,
+          "strong": false,
+          "stable": true,
+          "prior": true,
+          "context": true,
+          "linear": true,
+          "lead": true,
+          "null": true,
+          "novel": true,
+          "recall": true,
+          "additive_nogrowth": true,
+          "additive_dense": true,
+          "weak_nogrowth": true
+        },
+        "delta_parent_pp": 3.491211,
+        "delta_best_pp": -0.897217,
+        "mean_links": {
+          "grow": 7.444336,
+          "fixedsignedctx": 19.0
+        },
+        "prior_delta_pp": -0.57373,
+        "T28_direct_percent": {
+          "accepted_adaptive": {
+            "additive": 63.104248,
+            "weakadditive": 53.979492,
+            "mix": 58.410645,
+            "prior": 60.217285
+          },
+          "fixed_structure": {
+            "additive": 52.642822,
+            "weakadditive": 52.044678,
+            "mix": 58.428955,
+            "prior": 59.057617
+          },
+          "fixed_outer_selector": {
+            "additive": 52.557373,
+            "weakadditive": 51.867676,
+            "mix": 58.746338,
+            "prior": 57.507324
+          }
+        }
+      },
+      "return_percent": {
+        "grow": 63.834635,
+        "noprune": 64.082845
+      },
+      "formal_qualified": false
+    }
   }
 }

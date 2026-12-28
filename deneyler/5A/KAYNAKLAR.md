@@ -1,5 +1,18 @@
 # Kaynaklar ve yöntemsel dayanak
 
+## T21–T40 · Seçilmiş yöntem kaynakları
+
+Bu dizin, tur notlarında anılan çalışmaların deney sorularıyla bağlantısını gösterir. Aşağıdaki sonuçlar için ölçüm kaynağı [AVUL tur defteri](TURLAR.md) ve [toplu kayıt](olcumler.json) dosyalarıdır.
+
+| Tur | Konu | Çalışmalar |
+|---|---|---|
+| T21–T24 | Güven, değişim ve keşif zamanı | [Adams ve MacKay · Bayesian Online Changepoint Detection](https://arxiv.org/abs/0710.3742) · [Russo ve Van Roy · Learning to Optimize via Information-Directed Sampling](https://arxiv.org/abs/1403.5556) |
+| T25–T28 | Yeni birim önerisi ve seyrek bağlantı | [Fahlman ve Lebiere · Cascade-Correlation](https://papers.nips.cc/paper/1989/hash/69adc1e107f7f7d035d7baf04342e1ca-Abstract.html) · [Evci ve diğerleri · Rigging the Lottery](https://proceedings.mlr.press/v119/evci20a.html) · [Yildirim ve diğerleri · Continual Learning with Dynamic Sparse Training](https://proceedings.mlr.press/v234/yildirim24a.html) |
+| T29–T34 | Öneriyi yeni sonuçlarla sınama ve yöntemler arasında seçim | [Wasserman ve diğerleri · Universal Inference](https://pmc.ncbi.nlm.nih.gov/articles/PMC7382245/) · [Herbster ve Warmuth · Tracking the Best Expert](https://doi.org/10.1023/A:1007424614876) |
+| T35–T40 | İzlemeyi sürdürme, bağlantıyı devreden çıkarma ve eski bilgiyi koruma | [Howard ve diğerleri · Confidence Sequences](https://arxiv.org/abs/1810.08240) · [Guo ve diğerleri · Dynamic Network Surgery](https://arxiv.org/abs/1608.04493) · [Wu ve diğerleri · Conservative Bandits](https://proceedings.mlr.press/v48/wu16.html) |
+
+## T00–T20 · İlk serinin kaynak notları
+
 # T20 · Son sınavın kanıt sınırları
 
 **Tahmin.** T19'da yalnız ortak oy tek ters koşulda %51,12, yerel T16 okuması %56,77. Yeni okumada tek ters koşulda ortak oyun katkısını sınırlamak yarar sağlamalı. İki ters koşulda ise yerel kanıtın birikmesi daha yavaş olabilir. Yeni hücrelerin T16'ya göre kazancının sabit 16 hücreye göre kazançtan büyük olmasını bekliyorum. Her karşılaştırmanın sekiz eşli farkını koruyun.

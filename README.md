@@ -4,30 +4,39 @@ Mustafa Akbaş · 28 Aralık 2026 · Araştırma prototipi · CPU ve T4
 
 **Araştırma sorusu.** Bir ajan, dili öğrenmeden önce bir olayı hatırlamayı, değişen bilgiyi güncellemeyi ve yalnız gereken sinir yollarını çalıştırmayı öğrenebilir mi? Üç boyutlu yerel bağlantılar bu işi hangi koşullarda kolaylaştırır?
 
-## Güncel çalışma · AVUL 5A · Dil Öncesi Yapısal Öğrenme
+## AVUL 5A · 40 tur tamamlandı
 
-**Araştırma sorusu.** Ajan, dili öğrenmeden önce kendi seçimlerinin sonuçlarından hangi kaynağa güveneceğini ve hangi yeni sinir hücrelerini kalıcılaştıracağını öğrenebilir mi?
+**Son kabul edilen sürüm T28.** T40, T39 yöntemini yeni örneklerle yeniden sınadı. 40 turun 14’ü kabul edildi, 26’sında önceki sürüm korundu. T00 başlangıç kurulumu bu sayılara dahil değil.
 
-[**5A araştırma bölümü**](deneyler/5A/README.md) · [T00–T20 sonuçları](deneyler/5A/SONUC.md) · [CPU tekrar kılavuzu](deneyler/5A/TEKRAR.md) · [Toplu ölçümler](deneyler/5A/olcumler.json) · [Bağımsız denetim](deneyler/5A/T20/audit.py)
+[**Her turda ne oldu?**](deneyler/5A/TURLAR.md) · [5A nasıl çalışıyor?](deneyler/5A/README.md) · [Final ve ret gerekçeleri](deneyler/5A/SONUC.md) · [CPU’da tekrarla](deneyler/5A/TEKRAR.md) · [Ölçümler](deneyler/5A/olcumler.json)
 
-![AVUL 5A T19, donmuş çekirdek ve yerel öğrenme ağı](deneyler/5A/mimari.svg)
+[![40 turun kararları. Onay işaretli 14 tur kabul edildi. Son kabul T28.](deneyler/5A/turlar.svg)](deneyler/5A/TURLAR.md)
 
-20 tur tamamlandı. 12 aday kabul edildi, 8 aday geri alındı. T20 önceden belirlenmiş sınırları geçmediği için T19 son kabul edilen sürüm oldu.
+Ajan iki kaynaktan birini seçiyor. Yalnızca seçtiği kaynaktan su gelip gelmediğini görüyor. Bir kaynak yer değiştirirse onu görüntüsünden tanımaya çalışıyor. İki ipucu birlikte işe yarıyorsa aralarında yeni bir bağlantı kurabiliyor.
 
-| Aynı koşulda karşılaştırma | Önceki | Son kabul |
-|---|---:|---:|
-| Eski üç görev (T00 / T19) | %71,81 | %76,99 |
-| Yeni hareketli kaynakların üç yön koşulu (T16 / T19) | %52,82 | %56,38 |
-| Bağımsız hareket sınavı, tüm koşullar (T16 / T19) | %55,53 | %57,13 |
-| Bağımsız sınav, her 2 adım konum değişimi (T16 / T19) | %53,40 | %57,00 |
+| Dönüm noktası | Ne öğrendik? |
+|---|---|
+| [T01–T12](deneyler/5A/TURLAR.md#t01) · Güven | İki kaynağın işaretleri çeliştiğinde her biri için ayrı geçmiş tutmak T07’de 3,77 puan kazandırdı. |
+| [T13–T20](deneyler/5A/TURLAR.md#t13) · Tanıma | T19, sık yer değiştiren kaynağı daha iyi izledi. Kaynak sabitken önceki sürüm daha başarılıydı. |
+| [T21–T28](deneyler/5A/TURLAR.md#t21) · Yeni bağ | T26 yararlı ipucu çiftini buldu. T28 yeni bir çift daha öğrendi. Altı çift kullanan sabit yöntemle benzer başarıyı ortalama 2,39 çiftle elde etti. |
+| [T29–T34](deneyler/5A/TURLAR.md#t29) · Değişim | Yeni ipucunu öğrenmede gelişme oldu. Eski beceriyi koruma veya güçlü rakibe yeterince yaklaşma koşulu en az bir sınamada kaçtı. |
+| [T35–T40](deneyler/5A/TURLAR.md#t35) · Hatırlama | T37, sekiz denemenin sekizinde bir bağı tüm karar yollarından çıkarıp aynı ağırlıkla geri getirdi. Bu sırada eski görevde kayıp izin verilen sınırı aştı. |
 
-![Bağımsız hareket sınaması ve ikinci doku ailesindeki yapısal değişiklik](deneyler/5A/bulgular.svg)
+### T28 gerçekten yeni bir şey öğreniyor mu?
 
-Sekiz kopyada ikinci aile için 128 yeni geçici hücre oluşturuldu; 12 birleşme ve 54 eleme sonunda 62 yeni hücre kaldı. İlk ailenin 58 hücresi korundu. Her kopya ayrı öğrencidir. Öncü T19'da 15 görsel hücre ve 331 mantıksal dış parametre bulunur. Bu sayaç merkez bitleri, öğrenilmiş katsayılar, sayaçlardan türetilen puanlar ve bazı taşınmış eski katsayıları içerir. Donmuş Dibekgoz çekirdeğinde ayrıca 97.618 parametre vardır.
+T40’ta aynı T28’in iki kopyasını karşılaştırdık. İkisi de eski bağlantılarından hangisine güveneceğini seçebiliyordu. Yalnız birine yeni bağ kurma izni verdik. Aşağıdaki oranlar su kazanılan seçimlerin yüzdesidir.
 
-**Sınır.** Eski görevlerde yalın TITAN %78,58 aldı. Bağımsız hareket sınavında yerel lojistik %57,82 ile T19'u geçti. Hareket kazancı koşula bağlıdır; sabit yapıya, 3B yerleşime veya genel zekâya ilişkin genel üstünlük kanıtlanmadı. 5A'da metin ve dil modeli kullanılmadı. T4 çalıştırılmadı.
+| Ana sınama | Yeni bağ kapalı | Yeni bağ açık | Kazanç |
+|---|---:|---:|---:|
+| Güçlü yeni ilişki | %51,92 | **%62,54** | +10,62 puan |
+| Zayıf yeni ilişki | %52,66 | %54,17 | +1,51 puan |
+| Karma görev | %57,83 | %57,82 | −0,01 puan |
 
-**Sıradaki hedef.** Kaynağa bağlı çelişkili izleri ayırma, ödülün kalıcı değişimini geçici yanıltmadan ayırma ve gereksiz büyümeyi daha başlangıçta engelleme. Dil öncesi algı-eylem-hafıza döngüsünü zenginleştirme.
+**Nerede takıldık?** T28’den sonraki adaylar karma görevde T28’i geçtiler. Bazıları eski görevde kaybetti, bazıları basit bir rakiple yarışabilecek kadar tutarlı sonuç veremedi. T40’ta geri çağırmayı deneyen adayın ilk 128 seçimdeki kaybı 4,98 puandı. Daha az bağlantı kullanmak da CPU süresini kısaltmadı.
+
+**Devam edecek kişi için** [T28’i](deneyler/5A/TURLAR.md#t28) başlangıç alın. [T37’nin hafıza bulgusunu](deneyler/5A/TURLAR.md#t37) ve [T40’ın ayrı kontrollerini](deneyler/5A/SONUC.md#hafıza) birlikte okuyun. Açık soru, eski bilgi yeniden işe yaradığında onu daha erken kullanıp yanlış hatırlamayı ve ek hesap yükünü nasıl sınırlayacağımız.
+
+5A iki seçenekli bir bilgisayar deneyidir. Hazır dil modeli kullanılmadı. Konuşma, gerçek dünyada hayatta kalma, üç boyutlu mimari üstünlüğü ve enerji kazancı gösterilmedi.
 
 ## Önceki çalışma · S04-D · CPU
 
@@ -42,7 +51,7 @@ Sekiz kopyada ikinci aile için 128 yeni geçici hücre oluşturuldu; 12 birleş
 | 279 parametre, tüm adlar yeni, 8 nesne, birleşen yollar | Bire bir eğitim %51,83 · birleşmeye izin veren eğitim %88,45 |
 | Aynı küçük ağ, gözlemlerin dörtte biri silindiğinde | Gereken bağlar görünürken %88,74 · en az biri eksikken %6,43 |
 
-**Karar.** CPU’da gecikmeli hatırlamayı ve eksik bilginin fark edilmesini sınayacağız. S04-D’de gözlem akışı sınav sırasında okunabiliyor. Türkçe anlam kazanımı, kalıcı belleğe aktarım ve üç boyutlu yerleşim avantajı hâlâ açık. T4 eğitimi başlatılmadı.
+**S04-D sonunda açık kalan soru** CPU’da gecikmeli hatırlama ve eksik bilginin fark edilmesiydi. S04-D’de gözlem akışı sınav sırasında okunabiliyor. Türkçe anlam kazanımı, kalıcı belleğe aktarım ve üç boyutlu yerleşim avantajı hâlâ açık. T4 eğitimi başlatılmadı.
 
 ## S03 REV2 · Türkçe sözlük ve ilişki takibi
 
@@ -105,10 +114,10 @@ S03, 27 bölgeli bir ağla Türkçe sözlük üzerinde eğitildi. 3B yerleşimin
 | [006 D · Seçerek öğrenme](deneyler/006/README.md) | Ağ kendi sorularıyla yanlışını düzeltebilir mi? | Önce ilk düzeltme ölçülecek. Geçici yanıltma, eski doğruyu bozma ve ikinci denemenin katkısı ayrıca izlenecek. |
 | [S03 REV2 · Sözlük ve iki bağ](deneyler/S03_REV2/) | Aynı vektörlerle öğrenilen tanımlar yeni ilişkilere aktarılıyor mu? | Hatırlama %76,51. Yeni tanım %1,08. İki bağlantılı grupların hiçbiri çözülmedi. |
 | [S04-D · İki bağlantının sırası](deneyler/S04_D/) | Aynı gözlemlerden farklı sıralar öğrenilebilir mi? | Evet, yapılandırılmış dünyalarda. Birleşen yollarla eğitilen 279 parametreli ağ 8 nesnede %88,45 tam grup elde etti. |
-| [5A · Dil öncesi yapısal öğrenme](deneyler/5A/) | Kaynak güveni ve ihtiyaca göre hücre gelişimi öğrenilebilir mi? | 20 tur, 12 kabul; hareketli kaynaklarda koşullu yarar. Sabit ve daha basit rakiplerin genel üstünlüğü kırılamadı. |
+| [5A · Dil öncesi yapısal öğrenme](deneyler/5A/) | Kaynak güveni ve ihtiyaca göre hücre gelişimi öğrenilebilir mi? | 40 tur, 14 kabul, 26 ret. T28 yeni çift kurabiliyor. Tam geri çağırma T37’de gösterildi. T40 sonunda T28 korundu. |
 | Uzun vadeli hedef | Anı ve davranış nasıl dile bağlanır? | Kalıcı öğrenme, geri alınabilir büyüme ve budama, ortak görevler, nesne ve eylemlere bağlı Türkçe sözcükler, karşılıklı konuşma. |
 
-**Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. 004’te ayrı bir yapay dünyada yeni konum eşlemeleri öğreniyor. 005’te sıra ve tekrarlar son gözlemden öğrenilmeye çalışılıyor. Bire bir dönüşüm ailesi, ardışık hesaplama düzeni ve adım üst sınırı önceden tanımlı. 000–006 hattı Transformer, Qwen, hazır ağırlık ve metin eğitimi kullanmaz. S03 sözlük çalışması ayrı bir aşamadır. 5A ise kamuya açık donmuş Dibekgoz çekirdeğini kullanır; hazır dil modeli veya metin eğitimi içermez. AVUL henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. Her koşu öğrencileri yeniden kurar.
+**Kapsam.** 000 ve 001’de ajan dört yönden birini seçti. 002’de ayrı bir ağ, tek bir kaynaktan hangi noktalara sinyal yayılacağını öğrendi. 003’te öğrenci, ipucunu gördükten sonra eksik ilişkileri tamamlıyor. 004’te ayrı bir yapay dünyada yeni konum eşlemeleri öğreniyor. 005’te sıra ve tekrarlar son gözlemden öğrenilmeye çalışılıyor. Bire bir dönüşüm ailesi, ardışık hesaplama düzeni ve adım üst sınırı önceden tanımlı. 000–006 hattı Transformer, Qwen, hazır ağırlık ve metin eğitimi kullanmaz. S03 sözlük çalışması ayrı bir aşamadır. 5A ise kamuya açık donmuş Dibekgoz çekirdeğini kullanır; hazır dil modeli veya metin eğitimi içermez. AVUL henüz konuşmaz. İhtiyaçlar ve bağlantı kuralları araştırmacı tarafından tanımlanır. 5A’da her tam tekrar başlangıçtan kurulur. Tekrar içinde her tur son kabul edilmiş durumdan ilerler.
 
 ## 005 · Gizli işlem sırası ve yanlış kabul
 
@@ -160,7 +169,7 @@ Sekiz kaynak ve iki adımda 3B ağırlıklı dünyada hedef noktaların %99,19�
 
 ## Araştırmayı devralacak kişi veya model için
 
-**Güncel aşama** — Önce [5A araştırma bölümü](deneyler/5A/README.md), [son sonuçlar](deneyler/5A/SONUC.md) ve [tekrar kılavuzu](deneyler/5A/TEKRAR.md) okunmalı. T19 son kabul edilen deneysel ağdır; 5A bağımsız dil öncesi araştırma hattıdır. Önceki S hattı için [S04-D](deneyler/S04_D/) içindeki ana ölçütü, sonradan eklenen kontrolleri ve [S03 REV2](deneyler/S03_REV2/) sözlük sonucunu okuyun. S serisi sözlük ve ilişki öğrenme hattıdır. Numaralı deneylerin puanları farklı görevlerden gelir.
+**Güncel aşama · 5A** — [Tur defteri](deneyler/5A/TURLAR.md) her kararın gerekçesini, [final raporu](deneyler/5A/SONUC.md) T28 ile T40’ta sınanan adayın ayrı ölçümlerini verir. [CPU kılavuzu](deneyler/5A/TEKRAR.md) aynı deneyleri yeni bir klasörde üretir. 5A’da son kabul edilen sürüm T28’dir. Önceki S hattı için [S04-D](deneyler/S04_D/) içindeki ana ölçütü, sonradan eklenen kontrolleri ve [S03 REV2](deneyler/S03_REV2/) sözlük sonucunu okuyun. S serisi sözlük ve ilişki öğrenme hattıdır. Numaralı deneylerin puanları farklı görevlerden gelir.
 
 **Önceki 006 planı** — 006-D’de ana karar `D_main.local.recovery` ölçümüdür. Önce ilk denetimden sonra düzeltilen ve doğruyken bozulan cevapları incele. Sonra `D_retry` ile `D_retry_random` kollarını karşılaştır. C’de temel haritalar verilir. A, B ve D’de geçmişten öğrenilir. 005 ile 006 farklı sınavlar kullandığından puanları doğrudan gelişim oranına çevirme.
 
