@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-28",
+  "scope": "synthetic two-source CPU experiment; eight independent lineages; aggregate measurements only",
+  "rounds": [
+    {
+      "round": 1,
+      "accepted": true
+    },
+    {
+      "round": 2,
+      "accepted": true
+    },
+    {
+      "round": 3,
+      "accepted": true
+    },
+    {
+      "round": 4,
+      "accepted": false
+    },
+    {
+      "round": 5,
+      "accepted": false
+    },
+    {
+      "round": 6,
+      "accepted": true
+    },
+    {
+      "round": 7,
+      "accepted": true
+    },
+    {
+      "round": 8,
+      "accepted": true
+    },
+    {
+      "round": 9,
+      "accepted": false
+    },
+    {
+      "round": 10,
+      "accepted": false
+    },
+    {
+      "round": 11,
+      "accepted": true
+    },
+    {
+      "round": 12,
+      "accepted": true
+    },
+    {
+      "round": 13,
+      "accepted": false
+    },
+    {
+      "round": 14,
+      "accepted": true
+    },
+    {
+      "round": 15,
+      "accepted": true
+    },
+    {
+      "round": 16,
+      "accepted": true
+    },
+    {
+      "round": 17,
+      "accepted": false
+    },
+    {
+      "round": 18,
+      "accepted": false
+    },
+    {
+      "round": 19,
+      "accepted": true
+    },
+    {
+      "round": 20,
+      "accepted": false
+    }
+  ],
+  "selected_round": 19,
+  "roots": 8,
+  "previous_task": {
+    "columns": [
+      "T00",
+      "direct_TITAN",
+      "T19"
+    ],
+    "conditions": [
+      "stable",
+      "transient",
+      "persistent",
+      "coin"
+    ],
+    "reward_percent": [
+      [
+        75.244141,
+        79.6875,
+        78.979492
+      ],
+      [
+        72.753906,
+        78.515625,
+        77.856445
+      ],
+      [
+        67.431641,
+        77.539062,
+        74.145508
+      ],
+      [
+        50.0,
+        50.341797,
+        50.415039
+      ]
+    ],
+    "first_three_mean_percent": [
+      71.809896,
+      78.580729,
+      76.993815
+    ],
+    "T19_over_T00_wins": 5
+  },
+  "T20": {
+    "conditions": [
+      "new_both_correct",
+      "new_both_reversed",
+      "new_one_reversed",
+      "old_clean",
+      "old_moving",
+      "noise"
+    ],
+    "arms": {
+      "budget": {
+        "reward_percent": [
+          55.999756,
+          56.085205,
+          56.298828,
+          58.551025,
+          56.82373,
+          56.768799
+        ],
+        "brier": [
+          0.23396175,
+          0.23462567,
+          0.23293836,
+          0.22015333,
+          0.22861927,
+          0.23012036
+        ],
+        "new_three_mean_percent": 56.12793
+      },
+      "fixed": {
+        "reward_percent": [
+          56.57959,
+          56.719971,
+          56.951904,
+          58.563232,
+          56.872559,
+          56.567383
+        ],
+        "brier": [
+          0.22852108,
+          0.22727489,
+          0.22682403,
+          0.2201053,
+          0.22845847,
+          0.23042147
+        ],
+        "new_three_mean_percent": 56.750488
+      },
+      "grow": {
+        "reward_percent": [
+          56.390381,
+          56.665039,
+          56.719971,
+          58.587646,
+          56.854248,
+          56.591797
+        ],
+        "brier": [
+          0.22884675,
+          0.2274243,
+          0.22734292,
+          0.22016154,
+          0.2284553,
+          0.23046303
+        ],
+        "new_three_mean_percent": 56.591797
+      },
+      "local": {
+        "reward_percent": [
+          57.971191,
+          54.943848,
+          56.817627,
+          58.605957,
+          56.854248,
+          56.561279
+        ],
+        "brier": [
+          0.22168098,
+          0.23601507,
+          0.22815343,
+          0.22008666,
+          0.22834974,
+          0.23053544
+        ],
+        "new_three_mean_percent": 56.577555
+      },
+      "parent": {
+        "reward_percent": [
+          56.311035,
+          56.402588,
+          56.433105,
+          58.544922,
+          56.82373,
+          56.744385
+        ],
+        "brier": [
+          0.23266888,
+          0.23201402,
+          0.23149929,
+          0.2202386,
+          0.228653,
+          0.23029671
+        ],
+        "new_three_mean_percent": 56.382243
+      },
+      "pool": {
+        "reward_percent": [
+          57.159424,
+          57.177734,
+          50.927734,
+          58.544922,
+          56.82373,
+          56.677246
+        ],
+        "brier": [
+          0.22398206,
+          0.22337483,
+          0.27834384,
+          0.2202386,
+          0.2286448,
+          0.23038339
+        ],
+        "new_three_mean_percent": 55.088298
+      },
+      "t16": {
+        "reward_percent": [
+          52.11792,
+          52.362061,
+          53.973389,
+          58.581543,
+          56.793213,
+          56.750488
+        ],
+        "brier": [
+          0.24615707,
+          0.24462439,
+          0.23986349,
+          0.2199038,
+          0.22845926,
+          0.23023554
+        ],
+        "new_three_mean_percent": 52.81779
+      }
+    },
+    "retained_vs_predecessor_delta_pp": 3.564453,
+    "retained_vs_predecessor_wins": 8,
+    "candidate_accepted": false,
+    "independent_movement": {
+      "decisions_per_arm": 196608,
+      "roots": 8,
+      "percent_precision": 3,
+      "columns": [
+        "period_steps_0_stationary",
+        "T19",
+        "T16",
+        "fixed",
+        "local_logistic",
+        "T19_minus_T16_pp",
+        "T19_wins_vs_T16"
+      ],
+      "rows": [
+        [
+          0,
+          57.284,
+          58.295,
+          57.037,
+          58.193,
+          -1.011,
+          2
+        ],
+        [
+          11,
+          57.186,
+          55.825,
+          56.938,
+          57.865,
+          1.361,
+          8
+        ],
+        [
+          5,
+          57.041,
+          54.586,
+          56.633,
+          57.69,
+          2.456,
+          8
+        ],
+        [
+          2,
+          57.001,
+          53.396,
+          56.659,
+          57.524,
+          3.605,
+          8
+        ]
+      ],
+      "aggregate": [
+        57.128,
+        55.525,
+        56.817,
+        57.818,
+        1.603,
+        8
+      ]
+    }
+  },
+  "structure": {
+    "root_count": 8,
+    "prior_visual_cells": 58,
+    "provisional_second_family": 128,
+    "merges": 12,
+    "retained_new": 62,
+    "null_retained": 1,
+    "retained_total_visual_cells": 120,
+    "final_visual_cells_range": [
+      13,
+      16
+    ],
+    "lead_visual_cells": 15,
+    "lead_logical_outer_count": 331,
+    "frozen_core_params": 97618,
+    "core_memory_slots": 64,
+    "retained_training_interactions_per_root": 56320,
+    "pruned_proposed_after_merge": 54
+  }
+}
