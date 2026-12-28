@@ -220,7 +220,21 @@ python3 avul.py --out kendi_kosum.json
 
 Son komut sekiz başlangıcı çalıştırır ve yeni dosyaya yazar. Mevcut bir dosyanın üzerine yazmaz. [Colab defteri](deneyler/000/AVUL_000.ipynb) çizim için Matplotlib de kullanır. Hesap anahtarı ve Drive bağlantısı gerekmez.
 
-## İki araştırma kolu
+## Ortak çalışma kitabı · Bölüm 1 tamamlandı
 
-[Dibekgöz](https://github.com/ceceli33/Dibekgoz) bize ihtiyacın hangi davranışı değiştirdiğini, [Qwen-H3-Memory](https://github.com/ceceli33/Qwen-H3-Memory-) ise bir bağlantının gerçekten gerekli olup olmadığını nasıl sınayacağımızı öğretti. AVUL bu deneylerden soruları devralıyor. Kendi dünyasını, ağını ve deney kayıtlarını ayrı tutuyor.
+[Dibekgöz](https://github.com/ceceli33/Dibekgoz), [Qwen-H3-Memory](https://github.com/ceceli33/Qwen-H3-Memory-) ve **AVUL** aynı çalışmanın üç parçası. Dibekgöz’de ihtiyaç ve davranışı, QHM’de bellek ve bağlantı seçimini, AVUL’da ise seçimin sonucundan öğrenmeyi araştırıyoruz. Deney kayıtları ve kabul edilen öğrenciler ayrı tutuluyor.
 
+### QHM 101–110 · T40 ortamında ek CPU sınaması
+
+Öğrenci iki kaynaktan birini seçer ve yalnızca seçtiği kaynaktan su gelip gelmediğini görür. T28’in geçici kopyalarına bağladığımız beş girişli nöron, son 80 seçimi 16’şar adımlık beş grupta değerlendirir. Bir ipucu yeterli ve tutarlı destek bulursa yardımcı iki kaynağın puanlarını yeniden hesaplar.
+
+| Karma görev | T28 | T28 + QHM | Oylamasız yardımcı |
+|---|---:|---:|---:|
+| Yeni dünyalar A | %57,32 | %61,07 | %61,11 |
+| Yeni dünyalar B | %58,48 | %62,18 | %62,15 |
+
+Her iki kümede aynı sekiz öğrencinin tamamı T28’e göre ilerledi. Yardımcının C durum alanı 128 bayt, karma görevdeki ek CPU süresi yaklaşık %1,6 oldu. QHM 100’ün uyku ve yedek bellek mekanizmaları bu pilotta kullanılmadı.
+
+**T40’ın kabul kararı değişmedi.** Oylamasız yardımcı da benzer kazanç sağladı. İki kaynağın da %80 olasılıkla su verdiği ortamda yardımcının puanlara müdahalesi %10 sınırını aştı. T28 son kabul edilen sürüm olarak kaldı. [Özgün T40 karşılaştırması](deneyler/5A/SONUC.md) ile buradaki ek sınama farklı dünya örnekleri kullanır.
+
+[Çalışma kitabı · Bölüm 1](https://github.com/ceceli33/Qwen-H3-Memory-/blob/ee27e6b202656534ce92cb0937e4c4335ab0528e/BOLUM_1.md) · [01–110 sabit arşivi](https://github.com/ceceli33/Qwen-H3-Memory-/tree/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma) · [AVUL pilotunun ölçümleri](https://github.com/ceceli33/Qwen-H3-Memory-/blob/53fcd47f9bee5c6f096d0bea3c8cfd983c3e594b/arastirma/dusuk-maliyet-101-110/QHM_110_SONUC.md)
