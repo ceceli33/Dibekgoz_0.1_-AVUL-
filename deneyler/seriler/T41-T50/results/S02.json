@@ -1,0 +1,136 @@
+{
+ "stage": 2,
+ "previous": "3e40adf58efea9b30510addaf1dfb4e9847f8bb47d0bdafe596d0ccf92e088e3",
+ "t28_unchanged": true,
+ "elapsed_s": 8.89,
+ "data": [
+  [
+   {
+    "root": 8701,
+    "water": 0.58251953125,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8701,
+    "steps": 1024,
+    "active": 0.53125,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ],
+  [
+   {
+    "root": 8702,
+    "water": 0.583984375,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8702,
+    "steps": 1024,
+    "active": 0.5,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ],
+  [
+   {
+    "root": 8703,
+    "water": 0.57177734375,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8703,
+    "steps": 1024,
+    "active": 0.515625,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ],
+  [
+   {
+    "root": 8704,
+    "water": 0.58544921875,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8704,
+    "steps": 1024,
+    "active": 0.46875,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ],
+  [
+   {
+    "root": 8705,
+    "water": 0.57177734375,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8705,
+    "steps": 1024,
+    "active": 0.46875,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ],
+  [
+   {
+    "root": 8706,
+    "water": 0.5908203125,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8706,
+    "steps": 1024,
+    "active": 0.40625,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ],
+  [
+   {
+    "root": 8707,
+    "water": 0.58447265625,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8707,
+    "steps": 1024,
+    "active": 0.453125,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ],
+  [
+   {
+    "root": 8708,
+    "water": 0.55517578125,
+    "recorded": true,
+    "exact": true
+   },
+   {
+    "root": 8708,
+    "steps": 1024,
+    "active": 0.453125,
+    "unseen": true,
+    "mirror": true,
+    "restart": true
+   }
+  ]
+ ]
+}

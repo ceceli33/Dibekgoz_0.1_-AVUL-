@@ -1,0 +1,8 @@
+same-choice Brier returnworld 664 {'no_vote': 0.22022, 'constant': 0.18904, 'trust': 0.194405}
+returnworld strict 59.88477 trust gap 1.92188 8 0
+returnworld constant 62.17578 trust gap -0.36914 2 6
+returnworld trust 61.80664 trust gap 0.0 0 0
+same-choice Brier never 3312 {'no_vote': 0.226383, 'constant': 0.242032, 'trust': 0.231068}
+never strict 57.37402 trust gap -0.01538 3 5
+never constant 57.3002 trust gap 0.05845 7 1
+never trust 57.35864 trust gap 0.0 0 0

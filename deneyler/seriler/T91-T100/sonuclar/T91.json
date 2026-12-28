@@ -1,0 +1,13 @@
+{
+"stage":91,
+"students":[
+{"i":0,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}},
+{"i":1,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}},
+{"i":2,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}},
+{"i":3,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}},
+{"i":4,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}},
+{"i":5,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}},
+{"i":6,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}},
+{"i":7,"clock":0,"reads":0,"active":0,"z":{"n":512,"same":true}}
+]
+}

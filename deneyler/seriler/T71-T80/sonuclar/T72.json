@@ -1,0 +1,82 @@
+{
+ "code": {
+  "adapter80.py": "e039931ec063a94fd01cf732d7f992bfb02fca165be16fa91187f3def9ee86e2",
+  "chain80.py": "fc7de5ac1a253ad1a58a0a12d83160bff352338cf5d2754a707f70582ac76d7e",
+  "loop80.py": "5ccc23848311bc448b7f95eb6de25b2b716b3b890a824facf7855b2bf83c8ef5",
+  "m71/loop_audit.py": "8ba833bc5dd1040c1e4b213659641c520629cfe77b77c26f0ec19cbe4c51bf25",
+  "plan80.py": "5ce5ebd8cf7d3e11c3bf848598b61c9bb4f5f79c3b94232cf3f2f3253e0bd806"
+ },
+ "data": {
+  "base": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "cases": 192,
+  "cases_with_crossings": 178,
+  "clamped_targets": 1657,
+  "component_crossings": 392,
+  "corner_inputs": 64,
+  "equilibrium": [
+   0.4999999999999998,
+   0.5000000000000004,
+   0.5000000000000006,
+   0.4999999999999997,
+   0.4999999999999998,
+   0.4999999999999998
+  ],
+  "example_input_n_index_initialerror_time_value": [
+   [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   64,
+   2,
+   0.05558628016009415,
+   6,
+   0.2959170321397316
+  ],
+  "impulse_lengths": [
+   1,
+   12,
+   64
+  ],
+  "max_abs_overshoot": 0.20408296786026897,
+  "max_departure": 0.4999999999390121,
+  "max_difference_after_bound": 7.932468706894902e-08,
+  "max_random_ratio": 0.9353885484956953,
+  "max_recovery_steps_to_absolute_001": 44,
+  "n_random": 4096,
+  "n_targets": 24576,
+  "q": 0.9758,
+  "rate": [
+   0.3,
+   0.18,
+   0.22,
+   0.25,
+   0.11,
+   0.085
+  ],
+  "row_l1": [
+   0.21,
+   0.63,
+   0.89,
+   0.87,
+   0.29000000000000004,
+   0.3
+  ],
+  "scope": "isolated linked step under fixed shared forcing, no policy or neural feedback",
+  "source_sha256": "5ccc23848311bc448b7f95eb6de25b2b716b3b890a824facf7855b2bf83c8ef5",
+  "step_count_for_absolute_001": 188
+ },
+ "previous": "b195d7c1e84e5a1f48370d5de4c10483dc467ff14e65f4babb2b041c5308aa01",
+ "stage": 72,
+ "t28_ok": true
+}

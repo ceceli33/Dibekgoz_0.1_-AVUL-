@@ -1,0 +1,13 @@
+{
+"stage":94,
+"students":[
+{"i":0,"clock":6144,"reads":3379,"active":1523,"z":{"train_each":180,"hard_each":180,"correct":[177,180,180],"joint":177,"sound":160}},
+{"i":1,"clock":6144,"reads":3880,"active":1095,"z":{"train_each":180,"hard_each":180,"correct":[175,180,180],"joint":175,"sound":142}},
+{"i":2,"clock":6144,"reads":4389,"active":1924,"z":{"train_each":180,"hard_each":180,"correct":[179,180,180],"joint":179,"sound":151}},
+{"i":3,"clock":6144,"reads":3452,"active":1633,"z":{"train_each":180,"hard_each":180,"correct":[180,180,180],"joint":180,"sound":157}},
+{"i":4,"clock":6144,"reads":3479,"active":1175,"z":{"train_each":180,"hard_each":180,"correct":[176,180,180],"joint":176,"sound":146}},
+{"i":5,"clock":6144,"reads":3509,"active":1417,"z":{"train_each":180,"hard_each":180,"correct":[178,180,180],"joint":178,"sound":145}},
+{"i":6,"clock":6144,"reads":3700,"active":1678,"z":{"train_each":180,"hard_each":180,"correct":[178,180,179],"joint":178,"sound":144}},
+{"i":7,"clock":6144,"reads":3609,"active":1480,"z":{"train_each":180,"hard_each":180,"correct":[178,180,179],"joint":177,"sound":141}}
+]
+}

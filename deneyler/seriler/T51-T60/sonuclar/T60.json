@@ -1,0 +1,46 @@
+{
+ "code": "dc61dce362bee8f292a2e85c38caaeadf6b881dbb605d7730f6b33a71edb3409",
+ "data": {
+  "accepted": "T28",
+  "all_pass": false,
+  "gates": {
+   "A_cpu": true,
+   "A_early": true,
+   "A_false": false,
+   "A_first_fusion": false,
+   "A_first_keep": false,
+   "A_mix": false,
+   "A_reverse": true,
+   "B_cpu": false,
+   "B_early": true,
+   "B_false": true,
+   "B_first_fusion": false,
+   "B_first_keep": false,
+   "B_mix": true,
+   "B_reverse": true,
+   "prior": true,
+   "stable": true
+  },
+  "measured": {
+   "A_cpu": 1.0608330568378213,
+   "A_early": 6,
+   "A_false": 2,
+   "A_first_fusion": -2.44140625,
+   "A_first_keep": -3.41796875,
+   "A_mix": 6,
+   "A_reverse": 6.640624999999998,
+   "B_cpu": 1.2214329493640121,
+   "B_early": 7,
+   "B_false": 1,
+   "B_first_fusion": -1.46484375,
+   "B_first_keep": -4.4921875,
+   "B_mix": 8,
+   "B_reverse": 6.302897135416664,
+   "prior": 0.03662109375,
+   "stable": 0.78125
+  }
+ },
+ "previous": "f911a89ab38625a4e0c387635ba361759979d81138a52a2f083428a1593ee6d2",
+ "stage": 60,
+ "t28_ok": true
+}

@@ -1,0 +1,997 @@
+{
+ "T79": "2ff095bca6bd59930c758319ab281ffd513c561956362709870f90c942fd2b50",
+ "source_sha256": "f548a3d373482b761a32ac71034623ad5262f3fc5f1fa3f43fbb2924daec6b2d",
+ "check": [
+  "12-2-1",
+  "7168",
+  "old_bank==s28_bank"
+ ],
+ "sensory_and_old_bank": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   2
+  ]
+ ],
+ "n_rows": 16,
+ "n_actions": 163840,
+ "summary": {
+  "full": {
+   "water": 0.62310791015625,
+   "brier": 0.1900266552177338,
+   "paired_pp": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "diff_actions": 0,
+   "full_wins": 0,
+   "full_ties": 8,
+   "updates": 22304,
+   "used": 22278,
+   "side_hits": 23440
+  },
+  "without_plastic_output": {
+   "water": 0.622833251953125,
+   "brier": 0.18997606837784575,
+   "paired_pp": [
+    -0.048828125,
+    0.048828125,
+    0.0,
+    0.244140625,
+    0.0732421875,
+    0.1953125,
+    -0.3662109375,
+    0.0732421875
+   ],
+   "diff_actions": 2509,
+   "full_wins": 5,
+   "full_ties": 1,
+   "updates": 21648,
+   "used": 21622,
+   "side_hits": 23584
+  },
+  "without_sensory_node": {
+   "water": 0.623138427734375,
+   "brier": 0.19022971283869186,
+   "paired_pp": [
+    0.048828125,
+    0.1708984375,
+    -0.4638671875,
+    -0.3173828125,
+    0.78125,
+    -0.09765625,
+    -0.244140625,
+    0.09765625
+   ],
+   "diff_actions": 2760,
+   "full_wins": 4,
+   "full_ties": 0,
+   "updates": 22336,
+   "used": 22312,
+   "side_hits": 23360
+  },
+  "without_child_output": {
+   "water": 0.622467041015625,
+   "brier": 0.1897858372318247,
+   "paired_pp": [
+    0.439453125,
+    0.0732421875,
+    -0.2197265625,
+    -0.29296875,
+    0.341796875,
+    0.146484375,
+    -0.2197265625,
+    0.244140625
+   ],
+   "diff_actions": 1474,
+   "full_wins": 5,
+   "full_ties": 0,
+   "updates": 22112,
+   "used": 0,
+   "side_hits": 23952
+  },
+  "without_QHM_side_output": {
+   "water": 0.602020263671875,
+   "brier": 0.2052789076579199,
+   "paired_pp": [
+    2.392578125,
+    1.3671875,
+    1.4892578125,
+    1.8798828125,
+    2.197265625,
+    2.490234375,
+    2.5634765625,
+    2.490234375
+   ],
+   "diff_actions": 3934,
+   "full_wins": 8,
+   "full_ties": 0,
+   "updates": 20560,
+   "used": 20537,
+   "side_hits": 0
+  }
+ },
+ "rows": [
+  {
+   "group": "A",
+   "i": 0,
+   "seed": 168910101,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.6240234375,
+     "brier": 0.1923342897623257,
+     "flips": 149,
+     "diff_actions": 0,
+     "side_hits": 1504,
+     "updates": 1440,
+     "used": 1438
+    },
+    "without_plastic_output": {
+     "water": 0.62109375,
+     "brier": 0.18922091987685688,
+     "flips": 135,
+     "diff_actions": 117,
+     "side_hits": 1488,
+     "updates": 1440,
+     "used": 1438
+    },
+    "without_sensory_node": {
+     "water": 0.62158203125,
+     "brier": 0.18955035349774796,
+     "flips": 135,
+     "diff_actions": 135,
+     "side_hits": 1536,
+     "updates": 1472,
+     "used": 1470
+    },
+    "without_child_output": {
+     "water": 0.6171875,
+     "brier": 0.1901227398418806,
+     "flips": 138,
+     "diff_actions": 103,
+     "side_hits": 1536,
+     "updates": 1344,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.59130859375,
+     "brier": 0.21048437714672047,
+     "flips": 131,
+     "diff_actions": 273,
+     "side_hits": 0,
+     "updates": 1296,
+     "used": 1295
+    }
+   }
+  },
+  {
+   "group": "A",
+   "i": 1,
+   "seed": 168910102,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.65087890625,
+     "brier": 0.188442813600483,
+     "flips": 144,
+     "diff_actions": 0,
+     "side_hits": 1472,
+     "updates": 1584,
+     "used": 1582
+    },
+    "without_plastic_output": {
+     "water": 0.64990234375,
+     "brier": 0.18540511786033018,
+     "flips": 149,
+     "diff_actions": 153,
+     "side_hits": 1568,
+     "updates": 1584,
+     "used": 1582
+    },
+    "without_sensory_node": {
+     "water": 0.64892578125,
+     "brier": 0.18876096956076074,
+     "flips": 131,
+     "diff_actions": 108,
+     "side_hits": 1424,
+     "updates": 1584,
+     "used": 1582
+    },
+    "without_child_output": {
+     "water": 0.65283203125,
+     "brier": 0.1850772938163197,
+     "flips": 145,
+     "diff_actions": 61,
+     "side_hits": 1440,
+     "updates": 1584,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.64111328125,
+     "brier": 0.20090671157418433,
+     "flips": 138,
+     "diff_actions": 172,
+     "side_hits": 0,
+     "updates": 1568,
+     "used": 1566
+    }
+   }
+  },
+  {
+   "group": "A",
+   "i": 2,
+   "seed": 168910103,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.609375,
+     "brier": 0.19149344581627736,
+     "flips": 166,
+     "diff_actions": 0,
+     "side_hits": 1680,
+     "updates": 1520,
+     "used": 1518
+    },
+    "without_plastic_output": {
+     "water": 0.60888671875,
+     "brier": 0.1920345692724566,
+     "flips": 155,
+     "diff_actions": 152,
+     "side_hits": 1680,
+     "updates": 1408,
+     "used": 1407
+    },
+    "without_sensory_node": {
+     "water": 0.6123046875,
+     "brier": 0.1930354619672732,
+     "flips": 158,
+     "diff_actions": 235,
+     "side_hits": 1536,
+     "updates": 1344,
+     "used": 1343
+    },
+    "without_child_output": {
+     "water": 0.6123046875,
+     "brier": 0.19225597421845508,
+     "flips": 168,
+     "diff_actions": 88,
+     "side_hits": 1648,
+     "updates": 1520,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.5966796875,
+     "brier": 0.20498247134868633,
+     "flips": 137,
+     "diff_actions": 271,
+     "side_hits": 0,
+     "updates": 1520,
+     "used": 1519
+    }
+   }
+  },
+  {
+   "group": "A",
+   "i": 3,
+   "seed": 168910104,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.61474609375,
+     "brier": 0.19256571810938983,
+     "flips": 125,
+     "diff_actions": 0,
+     "side_hits": 1536,
+     "updates": 1504,
+     "used": 1502
+    },
+    "without_plastic_output": {
+     "water": 0.609375,
+     "brier": 0.19325789823041567,
+     "flips": 138,
+     "diff_actions": 85,
+     "side_hits": 1552,
+     "updates": 1504,
+     "used": 1502
+    },
+    "without_sensory_node": {
+     "water": 0.61669921875,
+     "brier": 0.19230049240939337,
+     "flips": 120,
+     "diff_actions": 202,
+     "side_hits": 1632,
+     "updates": 1408,
+     "used": 1407
+    },
+    "without_child_output": {
+     "water": 0.619140625,
+     "brier": 0.18956691956795865,
+     "flips": 120,
+     "diff_actions": 101,
+     "side_hits": 1584,
+     "updates": 1408,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.591796875,
+     "brier": 0.20563185088607328,
+     "flips": 122,
+     "diff_actions": 221,
+     "side_hits": 0,
+     "updates": 1504,
+     "used": 1502
+    }
+   }
+  },
+  {
+   "group": "A",
+   "i": 4,
+   "seed": 168910105,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.6171875,
+     "brier": 0.19258724111740452,
+     "flips": 124,
+     "diff_actions": 0,
+     "side_hits": 1392,
+     "updates": 1456,
+     "used": 1454
+    },
+    "without_plastic_output": {
+     "water": 0.6171875,
+     "brier": 0.19203303676508401,
+     "flips": 122,
+     "diff_actions": 88,
+     "side_hits": 1472,
+     "updates": 1360,
+     "used": 1358
+    },
+    "without_sensory_node": {
+     "water": 0.6123046875,
+     "brier": 0.19368104238469191,
+     "flips": 145,
+     "diff_actions": 192,
+     "side_hits": 1360,
+     "updates": 1488,
+     "used": 1486
+    },
+    "without_child_output": {
+     "water": 0.61376953125,
+     "brier": 0.194277031382299,
+     "flips": 125,
+     "diff_actions": 105,
+     "side_hits": 1392,
+     "updates": 1456,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.5927734375,
+     "brier": 0.20905373607857602,
+     "flips": 122,
+     "diff_actions": 214,
+     "side_hits": 0,
+     "updates": 1488,
+     "used": 1486
+    }
+   }
+  },
+  {
+   "group": "A",
+   "i": 5,
+   "seed": 168910106,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.615234375,
+     "brier": 0.1910707068784962,
+     "flips": 142,
+     "diff_actions": 0,
+     "side_hits": 1488,
+     "updates": 1280,
+     "used": 1278
+    },
+    "without_plastic_output": {
+     "water": 0.61328125,
+     "brier": 0.19178402424485708,
+     "flips": 122,
+     "diff_actions": 132,
+     "side_hits": 1440,
+     "updates": 1408,
+     "used": 1406
+    },
+    "without_sensory_node": {
+     "water": 0.6142578125,
+     "brier": 0.19207848548971124,
+     "flips": 119,
+     "diff_actions": 176,
+     "side_hits": 1408,
+     "updates": 1312,
+     "used": 1310
+    },
+    "without_child_output": {
+     "water": 0.6171875,
+     "brier": 0.19124506558986037,
+     "flips": 141,
+     "diff_actions": 38,
+     "side_hits": 1504,
+     "updates": 1280,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.59228515625,
+     "brier": 0.20128266349039128,
+     "flips": 100,
+     "diff_actions": 236,
+     "side_hits": 0,
+     "updates": 1312,
+     "used": 1310
+    }
+   }
+  },
+  {
+   "group": "A",
+   "i": 6,
+   "seed": 168910107,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.62841796875,
+     "brier": 0.19014949828484887,
+     "flips": 119,
+     "diff_actions": 0,
+     "side_hits": 1504,
+     "updates": 1440,
+     "used": 1438
+    },
+    "without_plastic_output": {
+     "water": 0.63037109375,
+     "brier": 0.1888443110374272,
+     "flips": 117,
+     "diff_actions": 236,
+     "side_hits": 1584,
+     "updates": 608,
+     "used": 607
+    },
+    "without_sensory_node": {
+     "water": 0.6279296875,
+     "brier": 0.19046369709991323,
+     "flips": 128,
+     "diff_actions": 264,
+     "side_hits": 1600,
+     "updates": 608,
+     "used": 607
+    },
+    "without_child_output": {
+     "water": 0.63134765625,
+     "brier": 0.1913170104439322,
+     "flips": 119,
+     "diff_actions": 116,
+     "side_hits": 1600,
+     "updates": 1440,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.60009765625,
+     "brier": 0.20579055061151616,
+     "flips": 133,
+     "diff_actions": 347,
+     "side_hits": 0,
+     "updates": 608,
+     "used": 607
+    }
+   }
+  },
+  {
+   "group": "A",
+   "i": 7,
+   "seed": 168910108,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.62353515625,
+     "brier": 0.18364185058616458,
+     "flips": 163,
+     "diff_actions": 0,
+     "side_hits": 1568,
+     "updates": 1520,
+     "used": 1518
+    },
+    "without_plastic_output": {
+     "water": 0.6279296875,
+     "brier": 0.1841756501240508,
+     "flips": 158,
+     "diff_actions": 178,
+     "side_hits": 1280,
+     "updates": 1408,
+     "used": 1407
+    },
+    "without_sensory_node": {
+     "water": 0.62060546875,
+     "brier": 0.18412103608437147,
+     "flips": 152,
+     "diff_actions": 122,
+     "side_hits": 1536,
+     "updates": 1520,
+     "used": 1518
+    },
+    "without_child_output": {
+     "water": 0.62109375,
+     "brier": 0.1836215398149275,
+     "flips": 161,
+     "diff_actions": 55,
+     "side_hits": 1520,
+     "updates": 1520,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.59375,
+     "brier": 0.20176598115157426,
+     "flips": 139,
+     "diff_actions": 330,
+     "side_hits": 0,
+     "updates": 1328,
+     "used": 1327
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 0,
+   "seed": 168920101,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.623046875,
+     "brier": 0.18697303121732342,
+     "flips": 118,
+     "diff_actions": 0,
+     "side_hits": 1568,
+     "updates": 1504,
+     "used": 1502
+    },
+    "without_plastic_output": {
+     "water": 0.626953125,
+     "brier": 0.18504040275485278,
+     "flips": 130,
+     "diff_actions": 117,
+     "side_hits": 1648,
+     "updates": 1504,
+     "used": 1502
+    },
+    "without_sensory_node": {
+     "water": 0.62451171875,
+     "brier": 0.1850018019025565,
+     "flips": 130,
+     "diff_actions": 119,
+     "side_hits": 1632,
+     "updates": 1504,
+     "used": 1502
+    },
+    "without_child_output": {
+     "water": 0.62109375,
+     "brier": 0.1871703925494234,
+     "flips": 123,
+     "diff_actions": 52,
+     "side_hits": 1568,
+     "updates": 1504,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.60791015625,
+     "brier": 0.1986179444736623,
+     "flips": 107,
+     "diff_actions": 168,
+     "side_hits": 0,
+     "updates": 1504,
+     "used": 1502
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 1,
+   "seed": 168920102,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.640625,
+     "brier": 0.181648182703232,
+     "flips": 161,
+     "diff_actions": 0,
+     "side_hits": 1488,
+     "updates": 1456,
+     "used": 1455
+    },
+    "without_plastic_output": {
+     "water": 0.640625,
+     "brier": 0.18678278425943878,
+     "flips": 157,
+     "diff_actions": 197,
+     "side_hits": 1648,
+     "updates": 768,
+     "used": 767
+    },
+    "without_sensory_node": {
+     "water": 0.63916015625,
+     "brier": 0.18262369794662836,
+     "flips": 175,
+     "diff_actions": 133,
+     "side_hits": 1488,
+     "updates": 1536,
+     "used": 1535
+    },
+    "without_child_output": {
+     "water": 0.63720703125,
+     "brier": 0.18404943991533002,
+     "flips": 162,
+     "diff_actions": 97,
+     "side_hits": 1488,
+     "updates": 1456,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.623046875,
+     "brier": 0.19837094688491302,
+     "flips": 117,
+     "diff_actions": 248,
+     "side_hits": 0,
+     "updates": 1488,
+     "used": 1486
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 2,
+   "seed": 168920103,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.63037109375,
+     "brier": 0.1860849050756549,
+     "flips": 153,
+     "diff_actions": 0,
+     "side_hits": 1424,
+     "updates": 576,
+     "used": 575
+    },
+    "without_plastic_output": {
+     "water": 0.630859375,
+     "brier": 0.18783482276005348,
+     "flips": 147,
+     "diff_actions": 246,
+     "side_hits": 1376,
+     "updates": 1360,
+     "used": 1359
+    },
+    "without_sensory_node": {
+     "water": 0.63671875,
+     "brier": 0.1888676768435804,
+     "flips": 157,
+     "diff_actions": 290,
+     "side_hits": 1280,
+     "updates": 1504,
+     "used": 1503
+    },
+    "without_child_output": {
+     "water": 0.6318359375,
+     "brier": 0.1863482776068216,
+     "flips": 150,
+     "diff_actions": 31,
+     "side_hits": 1424,
+     "updates": 576,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.61328125,
+     "brier": 0.204520933284008,
+     "flips": 124,
+     "diff_actions": 193,
+     "side_hits": 0,
+     "updates": 656,
+     "used": 655
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 3,
+   "seed": 168920104,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.60595703125,
+     "brier": 0.19193976143923763,
+     "flips": 156,
+     "diff_actions": 0,
+     "side_hits": 1424,
+     "updates": 1440,
+     "used": 1439
+    },
+    "without_plastic_output": {
+     "water": 0.6064453125,
+     "brier": 0.19199766867909956,
+     "flips": 156,
+     "diff_actions": 116,
+     "side_hits": 1472,
+     "updates": 1456,
+     "used": 1455
+    },
+    "without_sensory_node": {
+     "water": 0.6103515625,
+     "brier": 0.19405248578346354,
+     "flips": 161,
+     "diff_actions": 192,
+     "side_hits": 1328,
+     "updates": 1216,
+     "used": 1215
+    },
+    "without_child_output": {
+     "water": 0.607421875,
+     "brier": 0.19267717011839722,
+     "flips": 155,
+     "diff_actions": 170,
+     "side_hits": 1456,
+     "updates": 1440,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.59130859375,
+     "brier": 0.20680748409632616,
+     "flips": 145,
+     "diff_actions": 202,
+     "side_hits": 0,
+     "updates": 1440,
+     "used": 1439
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 4,
+   "seed": 168920105,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.607421875,
+     "brier": 0.20156206251035327,
+     "flips": 124,
+     "diff_actions": 0,
+     "side_hits": 1248,
+     "updates": 1344,
+     "used": 1343
+    },
+    "without_plastic_output": {
+     "water": 0.60595703125,
+     "brier": 0.19949872390038384,
+     "flips": 121,
+     "diff_actions": 112,
+     "side_hits": 1232,
+     "updates": 1344,
+     "used": 1343
+    },
+    "without_sensory_node": {
+     "water": 0.5966796875,
+     "brier": 0.20078850227450368,
+     "flips": 123,
+     "diff_actions": 170,
+     "side_hits": 1392,
+     "updates": 1488,
+     "used": 1487
+    },
+    "without_child_output": {
+     "water": 0.60400390625,
+     "brier": 0.19908017712229406,
+     "flips": 130,
+     "diff_actions": 124,
+     "side_hits": 1376,
+     "updates": 1344,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.587890625,
+     "brier": 0.21355280381354996,
+     "flips": 113,
+     "diff_actions": 260,
+     "side_hits": 0,
+     "updates": 1328,
+     "used": 1327
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 5,
+   "seed": 168920106,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.62451171875,
+     "brier": 0.19111884484742753,
+     "flips": 128,
+     "diff_actions": 0,
+     "side_hits": 1472,
+     "updates": 1408,
+     "used": 1407
+    },
+    "without_plastic_output": {
+     "water": 0.62255859375,
+     "brier": 0.18873807442796683,
+     "flips": 162,
+     "diff_actions": 209,
+     "side_hits": 1424,
+     "updates": 1520,
+     "used": 1517
+    },
+    "without_sensory_node": {
+     "water": 0.62744140625,
+     "brier": 0.1858790844896674,
+     "flips": 148,
+     "diff_actions": 192,
+     "side_hits": 1504,
+     "updates": 1552,
+     "used": 1550
+    },
+    "without_child_output": {
+     "water": 0.61962890625,
+     "brier": 0.19252377761005574,
+     "flips": 130,
+     "diff_actions": 83,
+     "side_hits": 1440,
+     "updates": 1408,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.59765625,
+     "brier": 0.212816543000856,
+     "flips": 135,
+     "diff_actions": 276,
+     "side_hits": 0,
+     "updates": 1440,
+     "used": 1439
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 6,
+   "seed": 168920107,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.6416015625,
+     "brier": 0.1885419783026797,
+     "flips": 153,
+     "diff_actions": 0,
+     "side_hits": 1296,
+     "updates": 1488,
+     "used": 1486
+    },
+    "without_plastic_output": {
+     "water": 0.64697265625,
+     "brier": 0.18991307399535512,
+     "flips": 147,
+     "diff_actions": 94,
+     "side_hits": 1232,
+     "updates": 1472,
+     "used": 1470
+    },
+    "without_sensory_node": {
+     "water": 0.64697265625,
+     "brier": 0.19083135955495267,
+     "flips": 146,
+     "diff_actions": 138,
+     "side_hits": 1280,
+     "updates": 1456,
+     "used": 1454
+    },
+    "without_child_output": {
+     "water": 0.64306640625,
+     "brier": 0.18882510411052572,
+     "flips": 155,
+     "diff_actions": 37,
+     "side_hits": 1312,
+     "updates": 1488,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.61865234375,
+     "brier": 0.20213811019288988,
+     "flips": 150,
+     "diff_actions": 193,
+     "side_hits": 0,
+     "updates": 1440,
+     "used": 1438
+    }
+   }
+  },
+  {
+   "group": "B",
+   "i": 7,
+   "seed": 168920108,
+   "n": 2048,
+   "v": {
+    "full": {
+     "water": 0.61279296875,
+     "brier": 0.19027215323244234,
+     "flips": 119,
+     "diff_actions": 0,
+     "side_hits": 1376,
+     "updates": 1344,
+     "used": 1343
+    },
+    "without_plastic_output": {
+     "water": 0.60693359375,
+     "brier": 0.19305601585690324,
+     "flips": 109,
+     "diff_actions": 277,
+     "side_hits": 1488,
+     "updates": 1504,
+     "used": 1502
+    },
+    "without_sensory_node": {
+     "water": 0.61376953125,
+     "brier": 0.19163925812985427,
+     "flips": 110,
+     "diff_actions": 92,
+     "side_hits": 1424,
+     "updates": 1344,
+     "used": 1343
+    },
+    "without_child_output": {
+     "water": 0.6103515625,
+     "brier": 0.1884154820007144,
+     "flips": 118,
+     "diff_actions": 213,
+     "side_hits": 1664,
+     "updates": 1344,
+     "used": 0
+    },
+    "without_QHM_side_output": {
+     "water": 0.5927734375,
+     "brier": 0.20773941449279104,
+     "flips": 117,
+     "diff_actions": 330,
+     "side_hits": 0,
+     "updates": 640,
+     "used": 639
+    }
+   }
+  }
+ ]
+}

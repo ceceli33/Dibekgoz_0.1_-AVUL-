@@ -1,0 +1,63 @@
+{
+"stage":81,
+"data":{
+  "checks": [
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    },
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    },
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    },
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    },
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    },
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    },
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    },
+    {
+      "T80": true,
+      "learn": true,
+      "mirror": true,
+      "reload": true,
+      "selected_only": true
+    }
+  ]
+}
+}

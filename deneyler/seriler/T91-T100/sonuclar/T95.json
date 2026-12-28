@@ -1,0 +1,13 @@
+{
+"stage":95,
+"students":[
+{"i":0,"clock":6144,"reads":3379,"active":1523,"z":{"delay":1,"found":1,"instant":113,"n":216,"right":157,"shuffled":64,"test":180}},
+{"i":1,"clock":6144,"reads":3880,"active":1095,"z":{"delay":2,"found":2,"instant":115,"n":216,"right":145,"shuffled":20,"test":180}},
+{"i":2,"clock":6144,"reads":4389,"active":1924,"z":{"delay":3,"found":3,"instant":13,"n":216,"right":150,"shuffled":109,"test":180}},
+{"i":3,"clock":6144,"reads":3452,"active":1633,"z":{"delay":1,"found":1,"instant":58,"n":216,"right":153,"shuffled":58,"test":180}},
+{"i":4,"clock":6144,"reads":3479,"active":1175,"z":{"delay":2,"found":2,"instant":52,"n":216,"right":152,"shuffled":50,"test":180}},
+{"i":5,"clock":6144,"reads":3509,"active":1417,"z":{"delay":3,"found":3,"instant":102,"n":216,"right":147,"shuffled":102,"test":180}},
+{"i":6,"clock":6144,"reads":3700,"active":1678,"z":{"delay":1,"found":1,"instant":58,"n":216,"right":150,"shuffled":61,"test":180}},
+{"i":7,"clock":6144,"reads":3609,"active":1480,"z":{"delay":2,"found":2,"instant":61,"n":216,"right":148,"shuffled":65,"test":180}}
+]
+}

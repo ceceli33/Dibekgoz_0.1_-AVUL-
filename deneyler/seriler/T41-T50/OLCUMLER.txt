@@ -1,0 +1,121 @@
+Zincir sonu aa5a373dd0c0bf1ba5d81cd9bfe55ce4aef0643be58fd2e7014ea64f9b6aaaf7
+S03 dev mix
+  base water=56.927 active=0.0
+  vote water=61.078 active=50.098
+  sum water=61.139 active=52.344
+S04 dev biased
+  base water=80.908 active=0.0
+  vote water=80.835 active=21.68
+  guard water=80.908 active=0.0
+S04 dev lowbias
+  base water=19.861 active=0.0
+  vote water=19.812 active=9.57
+  guard water=19.861 active=0.0
+S04 dev null
+  base water=49.292 active=0.0
+  vote water=49.536 active=4.688
+  guard water=49.524 active=4.492
+S04 dev weakadditive
+  base water=54.004 active=0.0
+  vote water=56.665 active=63.281
+  guard water=56.323 active=61.816
+S06 dev returnworld
+  t37 water=61.51 first32=55.469 first64=55.469 first128=57.812 late=63.318 born=8 asleep=8 full=0 matched=7 updates=0 premature=0 after=8 latency=None direct_delay=192
+  fusion water=61.563 first32=53.125 first64=58.398 first128=62.598 late=63.477 born=8 asleep=6 full=6 matched=6 updates=25552 premature=2 after=6 latency=32.0 direct_delay=32.0
+S07 dev returnworld
+  fusion water=62.263 first32=50.781 first64=57.812 first128=60.742 late=64.384 born=8 asleep=6 full=6 matched=6 updates=24976 premature=2 after=6 latency=32.0 direct_delay=32.0
+  erase water=61.955 first32=47.656 first64=54.297 first128=55.078 late=63.562 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+  keep water=62.209 first32=57.812 first64=62.305 first128=62.5 late=64.331 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+  fast water=62.21 first32=52.734 first64=59.18 first128=60.938 late=64.25 born=8 asleep=6 full=6 matched=6 updates=0 premature=2 after=6 latency=32.0 direct_delay=32.0
+  flat water=62.166 first32=49.609 first64=57.227 first128=59.961 late=64.124 born=8 asleep=6 full=6 matched=6 updates=24976 premature=2 after=6 latency=32.0 direct_delay=32.0
+S08 dev reverse
+  fusion water=59.047 first32=59.766 first64=57.031 first128=57.129 late=57.222 born=8 asleep=6 full=0 matched=0 updates=960 premature=2 after=0 latency=None direct_delay=None
+  erase water=61.491 first32=60.547 first64=56.836 first128=56.738 late=63.741 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+S08 dev never
+  erase water=59.03 first32=50.781 first64=55.078 first128=56.445 late=56.783 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+  fusion water=59.013 first32=50.391 first64=55.078 first128=56.348 late=56.783 born=8 asleep=7 full=2 matched=2 updates=4128 premature=1 after=5 latency=2256.0 direct_delay=2256.0
+S08 dev transfer
+  flat water=59.119 first32=62.109 first64=59.18 first128=58.105 late=57.426 born=8 asleep=6 full=0 matched=1 updates=4816 premature=4 after=5 latency=None direct_delay=2608
+  fusion water=59.067 first32=61.328 first64=57.617 first128=57.52 late=57.231 born=8 asleep=7 full=1 matched=2 updates=3664 premature=4 after=5 latency=2944 direct_delay=2776.0
+  fast water=58.907 first32=61.328 first64=57.812 first128=56.934 late=56.722 born=8 asleep=6 full=0 matched=1 updates=0 premature=4 after=5 latency=None direct_delay=2608
+S09 dev mix
+  fusion water=60.345 updates=0
+  base water=58.405
+  fixed water=62.756
+ vs base 1.9409 8
+ vs fixed -2.4109 0
+S09 dev prior
+  base water=61.914
+  fixed water=61.438
+  fusion water=61.523 updates=0
+S09 dev stable
+  fixed water=61.316
+  fusion water=61.987 updates=0
+  base water=61.389
+S09 dev biased
+  fusion water=80.627 updates=0
+  base water=80.786
+  fixed water=79.98
+S09 dev null
+  base water=49.133
+  fixed water=48.792
+  fusion water=49.585 updates=0
+S09 dev lowbias
+  fixed water=20.166
+  fusion water=20.496 updates=0
+  base water=20.178
+S09 dev weakadditive
+  fusion water=56.592 updates=0
+  base water=53.876
+  fixed water=57.88
+S10 A mix
+  base water=57.623
+  fusion water=59.601 updates=0
+  fixed water=61.591
+  t37 water=59.601 updates=0
+ vs base 1.9775 8
+ vs fixed -1.9897 0
+S10 A prior
+  fusion water=60.376 updates=0
+  fixed water=61.389
+  base water=61.072
+S10 A stable
+  base water=62.402
+  fusion water=62.744 updates=0
+S10 A returnworld
+  keep water=61.794 first32=65.234 first64=63.281 first128=62.793 late=63.432 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+  fast water=61.755 first32=57.422 first64=59.57 first128=61.035 late=63.367 born=8 asleep=7 full=7 matched=7 updates=0 premature=1 after=7 latency=32 direct_delay=32
+  flat water=61.612 first32=57.422 first64=59.18 first128=60.938 late=63.029 born=8 asleep=7 full=7 matched=7 updates=24816 premature=1 after=7 latency=32 direct_delay=32
+  fusion water=61.815 first32=57.812 first64=59.375 first128=61.23 late=63.554 born=8 asleep=7 full=7 matched=7 updates=24816 premature=1 after=7 latency=32 direct_delay=32
+  t37 water=61.687 first32=57.422 first64=56.836 first128=58.105 late=63.147 born=8 asleep=8 full=0 matched=7 updates=0 premature=0 after=8 latency=None direct_delay=144
+  erase water=61.725 first32=57.422 first64=56.836 first128=56.152 late=63.253 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+S10 A weakadditive
+  fusion water=56.537 updates=0
+  fixed water=58.295
+  base water=54.584
+S10 B mix
+  base water=58.313
+  fusion water=60.382 updates=0
+  fixed water=61.975
+  t37 water=60.382 updates=0
+ vs base 2.0691 8
+ vs fixed -1.593 1
+S10 B prior
+  fusion water=60.095 updates=0
+  fixed water=60.925
+  base water=60.864
+S10 B stable
+  base water=61.658
+  fusion water=61.401 updates=0
+S10 B returnworld
+  keep water=62.064 first32=65.625 first64=62.5 first128=63.477 late=64.058 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+  fast water=62.042 first32=58.594 first64=58.203 first128=61.23 late=63.94 born=8 asleep=6 full=6 matched=6 updates=0 premature=1 after=6 latency=32.0 direct_delay=32.0
+  flat water=62.009 first32=58.203 first64=57.617 first128=60.254 late=63.851 born=8 asleep=6 full=6 matched=6 updates=21856 premature=1 after=6 latency=32.0 direct_delay=32.0
+  fusion water=62.102 first32=58.984 first64=58.398 first128=61.426 late=64.111 born=8 asleep=6 full=6 matched=6 updates=21856 premature=1 after=6 latency=32.0 direct_delay=32.0
+  t37 water=61.942 first32=57.812 first64=56.055 first128=58.105 late=63.68 born=8 asleep=7 full=0 matched=6 updates=0 premature=0 after=7 latency=None direct_delay=264.0
+  erase water=61.974 first32=57.812 first64=55.469 first128=57.812 late=63.77 born=8 asleep=0 full=0 matched=0 updates=0 premature=0 after=0 latency=None direct_delay=None
+S10 B weakadditive
+  fusion water=57.306 updates=0
+  fixed water=58.337
+  base water=54.712
+Ana karşılaştırmalardaki karar sayısı 2408448

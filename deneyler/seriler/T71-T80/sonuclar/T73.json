@@ -1,0 +1,26 @@
+{
+ "code": {
+  "adapter80.py": "e039931ec063a94fd01cf732d7f992bfb02fca165be16fa91187f3def9ee86e2",
+  "chain80.py": "fc7de5ac1a253ad1a58a0a12d83160bff352338cf5d2754a707f70582ac76d7e",
+  "loop80.py": "5ccc23848311bc448b7f95eb6de25b2b716b3b890a824facf7855b2bf83c8ef5",
+  "m71/loop_audit.py": "8ba833bc5dd1040c1e4b213659641c520629cfe77b77c26f0ec19cbe4c51bf25",
+  "plan80.py": "5ce5ebd8cf7d3e11c3bf848598b61c9bb4f5f79c3b94232cf3f2f3253e0bd806"
+ },
+ "data": {
+  "T70_replica": true,
+  "guarded": 8192,
+  "mirror": true,
+  "restores": [
+   117,
+   611,
+   3511,
+   4913,
+   5127,
+   5191,
+   6807
+  ]
+ },
+ "previous": "d21e486354f7d68f2b841e76e151f1d57ce8c37800ded13576ad0c305e3a07c8",
+ "stage": 73,
+ "t28_ok": true
+}

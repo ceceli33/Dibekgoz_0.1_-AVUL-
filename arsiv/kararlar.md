@@ -1,0 +1,87 @@
+# Kararlar ve bulgular
+
+[Ana sayfa](../README.md) · [Numara dizini](README.md) · [Konular](konular.md) · [Kararlar](kararlar.md)
+
+“Kabul” bir sürüm kararını gösterir. Olumlu bir bulgu tek başına sürüm kabulü sağlamaz. “Ret” ilk 40 turun özgün sınıflandırmasıdır. Sonraki kayıtlardaki “olumsuz” etiketi bir araştırma hedefinin kaçtığını belirtir.
+
+- [Kabul edilen sürümler](#kabul)
+- [5A’da önceki sürümün korunduğu turlar](#ret)
+- [Hedefini karşılayamayan deneyler](#olumsuz)
+- [Sınırlı sonuçlar](#sinirli)
+- [Ölçülen bulgular](#bulgu)
+- [Seçilen adaylar](#aday)
+- [Denetimler](#denetim)
+- [Hazırlık aşamaları](#hazirlik)
+
+<a name="kabul"></a>
+
+## Kabul edilen sürümler
+
+- **AVUL 0.2 ve kabul sınaması** · [T90](0001-0100/0081-0090.md#t90)
+- **İhtiyaca göre yeni bağlantılar** · [T26](0001-0100/0021-0030.md#t26) · [T28](0001-0100/0021-0030.md#t28)
+- **Nesne tanıma ve hareket** · [T11](0001-0100/0011-0020.md#t11) · [T12](0001-0100/0011-0020.md#t12) · [T14](0001-0100/0011-0020.md#t14) · [T15](0001-0100/0011-0020.md#t15) · [T16](0001-0100/0011-0020.md#t16) · [T19](0001-0100/0011-0020.md#t19)
+- **Güven, yön ve ilk işaretler** · [T01](0001-0100/0001-0010.md#t01) · [T02](0001-0100/0001-0010.md#t02) · [T03](0001-0100/0001-0010.md#t03) · [T06](0001-0100/0001-0010.md#t06) · [T07](0001-0100/0001-0010.md#t07) · [T08](0001-0100/0001-0010.md#t08)
+
+<a name="ret"></a>
+
+## 5A’da önceki sürümün korunduğu turlar
+
+- **Eski beceri, uyku ve T40 tekrarı** · [T31](0001-0100/0031-0040.md#t31) · [T32](0001-0100/0031-0040.md#t32) · [T33](0001-0100/0031-0040.md#t33) · [T34](0001-0100/0031-0040.md#t34) · [T35](0001-0100/0031-0040.md#t35) · [T36](0001-0100/0031-0040.md#t36) · [T37](0001-0100/0031-0040.md#t37) · [T38](0001-0100/0031-0040.md#t38) · [T39](0001-0100/0031-0040.md#t39) · [T40](0001-0100/0031-0040.md#t40)
+- **İhtiyaca göre yeni bağlantılar** · [T21](0001-0100/0021-0030.md#t21) · [T22](0001-0100/0021-0030.md#t22) · [T23](0001-0100/0021-0030.md#t23) · [T24](0001-0100/0021-0030.md#t24) · [T25](0001-0100/0021-0030.md#t25) · [T27](0001-0100/0021-0030.md#t27) · [T29](0001-0100/0021-0030.md#t29) · [T30](0001-0100/0021-0030.md#t30)
+- **Nesne tanıma ve hareket** · [T13](0001-0100/0011-0020.md#t13) · [T17](0001-0100/0011-0020.md#t17) · [T18](0001-0100/0011-0020.md#t18) · [T20](0001-0100/0011-0020.md#t20)
+- **Güven, yön ve ilk işaretler** · [T04](0001-0100/0001-0010.md#t04) · [T05](0001-0100/0001-0010.md#t05) · [T09](0001-0100/0001-0010.md#t09) · [T10](0001-0100/0001-0010.md#t10)
+
+<a name="olumsuz"></a>
+
+## Hedefini karşılayamayan deneyler
+
+- **Hafıza seçimi, ses ve görüntü** · [T100](0001-0100/0091-0100.md#t100)
+- **Sıkılma, merak ve keşif** · [T80](0001-0100/0071-0080.md#t80)
+- **Yanıltıcı işaret ve geçici güven** · [T70](0001-0100/0061-0070.md#t70)
+- **İki zıt bilgiyi saklama** · [T60](0001-0100/0051-0060.md#t60)
+- **T37 ile QHM yedek çağrısı** · [T48](0001-0100/0041-0050.md#t48) · [T50](0001-0100/0041-0050.md#t50)
+
+<a name="sinirli"></a>
+
+## Sınırlı sonuçlar
+
+- **Hafıza seçimi, ses ve görüntü** · [T95](0001-0100/0091-0100.md#t95) · [T97](0001-0100/0091-0100.md#t97) · [T98](0001-0100/0091-0100.md#t98) · [T99](0001-0100/0091-0100.md#t99)
+- **Sıkılma, merak ve keşif** · [T74](0001-0100/0071-0080.md#t74) · [T79](0001-0100/0071-0080.md#t79)
+- **Yanıltıcı işaret ve geçici güven** · [T63](0001-0100/0061-0070.md#t63) · [T66](0001-0100/0061-0070.md#t66) · [T68](0001-0100/0061-0070.md#t68) · [T69](0001-0100/0061-0070.md#t69)
+- **İki zıt bilgiyi saklama** · [T52](0001-0100/0051-0060.md#t52) · [T54](0001-0100/0051-0060.md#t54) · [T57](0001-0100/0051-0060.md#t57) · [T59](0001-0100/0051-0060.md#t59)
+- **T37 ile QHM yedek çağrısı** · [T43](0001-0100/0041-0050.md#t43) · [T44](0001-0100/0041-0050.md#t44) · [T49](0001-0100/0041-0050.md#t49)
+
+<a name="bulgu"></a>
+
+## Ölçülen bulgular
+
+- **Hafıza seçimi, ses ve görüntü** · [T92](0001-0100/0091-0100.md#t92) · [T93](0001-0100/0091-0100.md#t93) · [T94](0001-0100/0091-0100.md#t94) · [T96](0001-0100/0091-0100.md#t96)
+- **AVUL 0.2 ve kabul sınaması** · [T82](0001-0100/0081-0090.md#t82) · [T83](0001-0100/0081-0090.md#t83) · [T84](0001-0100/0081-0090.md#t84) · [T85](0001-0100/0081-0090.md#t85) · [T86](0001-0100/0081-0090.md#t86) · [T87](0001-0100/0081-0090.md#t87) · [T89](0001-0100/0081-0090.md#t89)
+- **Sıkılma, merak ve keşif** · [T72](0001-0100/0071-0080.md#t72) · [T75](0001-0100/0071-0080.md#t75) · [T76](0001-0100/0071-0080.md#t76) · [T77](0001-0100/0071-0080.md#t77) · [T78](0001-0100/0071-0080.md#t78)
+- **Yanıltıcı işaret ve geçici güven** · [T64](0001-0100/0061-0070.md#t64) · [T65](0001-0100/0061-0070.md#t65) · [T67](0001-0100/0061-0070.md#t67)
+- **İki zıt bilgiyi saklama** · [T55](0001-0100/0051-0060.md#t55) · [T56](0001-0100/0051-0060.md#t56) · [T58](0001-0100/0051-0060.md#t58)
+- **T37 ile QHM yedek çağrısı** · [T46](0001-0100/0041-0050.md#t46) · [T47](0001-0100/0041-0050.md#t47)
+
+<a name="aday"></a>
+
+## Seçilen adaylar
+
+- **AVUL 0.2 ve kabul sınaması** · [T88](0001-0100/0081-0090.md#t88)
+
+<a name="denetim"></a>
+
+## Denetimler
+
+- **Hafıza seçimi, ses ve görüntü** · [T91](0001-0100/0091-0100.md#t91)
+- **AVUL 0.2 ve kabul sınaması** · [T81](0001-0100/0081-0090.md#t81)
+- **Sıkılma, merak ve keşif** · [T71](0001-0100/0071-0080.md#t71) · [T73](0001-0100/0071-0080.md#t73)
+- **Yanıltıcı işaret ve geçici güven** · [T62](0001-0100/0061-0070.md#t62)
+- **İki zıt bilgiyi saklama** · [T51](0001-0100/0051-0060.md#t51) · [T53](0001-0100/0051-0060.md#t53)
+- **T37 ile QHM yedek çağrısı** · [T42](0001-0100/0041-0050.md#t42) · [T45](0001-0100/0041-0050.md#t45)
+
+<a name="hazirlik"></a>
+
+## Hazırlık aşamaları
+
+- **Yanıltıcı işaret ve geçici güven** · [T61](0001-0100/0061-0070.md#t61)
+- **T37 ile QHM yedek çağrısı** · [T41](0001-0100/0041-0050.md#t41)

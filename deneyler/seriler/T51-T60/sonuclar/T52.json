@@ -1,0 +1,72 @@
+{
+ "code": "dc61dce362bee8f292a2e85c38caaeadf6b881dbb605d7730f6b33a71edb3409",
+ "data": {
+  "teacher_dense": {
+   "abs_change": 0.4573245,
+   "available_bits": 516912,
+   "brier": 0.0144793,
+   "changed_readouts": 236193,
+   "cut_brier": 0.2468666,
+   "equal": true,
+   "event_calls": 32307,
+   "fresh_group_bits": 524288,
+   "full_calls": 32307,
+   "packets": 2048,
+   "prefix_ok": true,
+   "saved_pct": 0.0,
+   "steps": 32768,
+   "weight_updates": 32307
+  },
+  "teacher_routed": {
+   "abs_change": 0.1706245,
+   "available_bits": 20016,
+   "brier": 0.1373285,
+   "changed_readouts": 8285,
+   "cut_brier": 0.2482271,
+   "equal": true,
+   "event_calls": 1365,
+   "fresh_group_bits": 32768,
+   "full_calls": 19746,
+   "packets": 2048,
+   "prefix_ok": true,
+   "saved_pct": 93.0872,
+   "steps": 32768,
+   "weight_updates": 1251
+  },
+  "water_dense": {
+   "abs_change": 0.0134993,
+   "available_bits": 90496,
+   "brier": 0.2427489,
+   "changed_readouts": 18457,
+   "cut_brier": 0.2437829,
+   "equal": true,
+   "event_calls": 5656,
+   "fresh_group_bits": 524288,
+   "full_calls": 5656,
+   "packets": 2048,
+   "prefix_ok": true,
+   "saved_pct": 0.0,
+   "steps": 32768,
+   "weight_updates": 5655
+  },
+  "water_routed": {
+   "abs_change": 0.0,
+   "available_bits": 0,
+   "brier": 0.2490129,
+   "changed_readouts": 0,
+   "cut_brier": 0.2490129,
+   "equal": true,
+   "event_calls": 1,
+   "fresh_group_bits": 32768,
+   "full_calls": 2,
+   "packets": 2048,
+   "prefix_ok": true,
+   "saved_pct": 50.0,
+   "steps": 32768,
+   "weight_updates": 0
+  }
+ },
+ "previous": "265781c7d7411b027a01062bf55449c3fad64883b7ced8228fcaf7fc1678623c",
+ "stage": 52,
+ "t28_ok": true
+}

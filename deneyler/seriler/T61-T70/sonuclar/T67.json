@@ -1,0 +1,1688 @@
+{
+ "code": "e9891d13e290b4f7a230924912cbcf45fa572615336fb5dc16b2e7950d12ee76",
+ "data": [
+  {
+   "group": "D",
+   "i": 0,
+   "n": 1024,
+   "seed": 132700301,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.19743165572615162,
+     "cpu": 0.28632207700000123,
+     "diff_actions": 163,
+     "water": 0.59375
+    },
+    "fixed": {
+     "brier": 0.2104348557841027,
+     "cpu": 0.3357172949999949,
+     "diff_actions": 214,
+     "water": 0.58984375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1965355674308094,
+     "child_reloads": 0,
+     "cpu": 0.2635032310000014,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.5908203125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1965355674308094,
+     "child_reloads": 0,
+     "cpu": 0.2606828039999982,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.5908203125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 0,
+   "n": 1024,
+   "seed": 132700401,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.1717345447671796,
+     "cpu": 0.2843594739999986,
+     "diff_actions": 163,
+     "water": 0.6171875
+    },
+    "fixed": {
+     "brier": 0.19957575069351996,
+     "cpu": 0.24229800000000523,
+     "diff_actions": 245,
+     "water": 0.615234375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18765966580332316,
+     "child_reloads": 0,
+     "cpu": 0.2929081050000022,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.623046875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18765966580332316,
+     "child_reloads": 0,
+     "cpu": 0.26958242500000296,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.623046875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 0,
+   "n": 1024,
+   "seed": 132700501,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.240941446140164,
+     "cpu": 0.2940717429999964,
+     "diff_actions": 255,
+     "water": 0.798828125
+    },
+    "fixed": {
+     "brier": 0.18252504040921208,
+     "cpu": 0.24595018100000487,
+     "diff_actions": 408,
+     "water": 0.798828125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18496275554752686,
+     "child_reloads": 0,
+     "cpu": 0.2695751549999983,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.7890625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18496275554752686,
+     "child_reloads": 0,
+     "cpu": 0.29715041400000075,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.7890625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 0,
+   "n": 2048,
+   "seed": 132700201,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.21893258337202687,
+     "cpu": 0.6061051630000023,
+     "diff_actions": 554,
+     "water": 0.59423828125
+    },
+    "fixed": {
+     "brier": 0.1946821002236182,
+     "cpu": 0.494115702000002,
+     "diff_actions": 423,
+     "water": 0.61767578125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18544946524421352,
+     "child_reloads": 0,
+     "cpu": 0.555395702999995,
+     "diff_actions": 0,
+     "ticks_sleep": 64,
+     "updates": 1408,
+     "water": 0.626953125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18544946524421352,
+     "child_reloads": 0,
+     "cpu": 0.5776145359999916,
+     "starts": 0,
+     "ticks_sleep": 64,
+     "updates": 1408,
+     "veto": 0,
+     "water": 0.626953125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 0,
+   "n": 2048,
+   "seed": 132700601,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.27014711187432716,
+     "cpu": 0.5664497299999951,
+     "diff_actions": 628,
+     "water": 0.55322265625
+    },
+    "fixed": {
+     "brier": 0.22521821242485623,
+     "cpu": 0.49726051999999754,
+     "diff_actions": 573,
+     "water": 0.6025390625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.2289083373798399,
+     "child_reloads": 0,
+     "cpu": 0.514548720999997,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.5908203125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.2289083373798399,
+     "child_reloads": 0,
+     "cpu": 0.5036640069999976,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.5908203125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 1,
+   "n": 1024,
+   "seed": 132700302,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.18748175382033966,
+     "cpu": 0.2693951580000018,
+     "diff_actions": 188,
+     "water": 0.59375
+    },
+    "fixed": {
+     "brier": 0.1972831460844242,
+     "cpu": 0.24636016999999555,
+     "diff_actions": 219,
+     "water": 0.580078125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1892267532754086,
+     "child_reloads": 0,
+     "cpu": 0.29658667799999705,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 272,
+     "water": 0.5859375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1892267532754086,
+     "child_reloads": 0,
+     "cpu": 0.27145618800000193,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 272,
+     "veto": 0,
+     "water": 0.5859375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 1,
+   "n": 1024,
+   "seed": 132700402,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.16640288188326358,
+     "cpu": 0.28623280499999737,
+     "diff_actions": 188,
+     "water": 0.6650390625
+    },
+    "fixed": {
+     "brier": 0.18935899750909224,
+     "cpu": 0.25673258899999496,
+     "diff_actions": 228,
+     "water": 0.65234375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.17526507304742678,
+     "child_reloads": 0,
+     "cpu": 0.2701672040000034,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.658203125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.17526507304742678,
+     "child_reloads": 0,
+     "cpu": 0.30753688200000795,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.658203125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 1,
+   "n": 1024,
+   "seed": 132700502,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.2288850190537564,
+     "cpu": 0.3283399699999876,
+     "diff_actions": 227,
+     "water": 0.81640625
+    },
+    "fixed": {
+     "brier": 0.17303671540962337,
+     "cpu": 0.25350755099999844,
+     "diff_actions": 398,
+     "water": 0.8154296875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.17081259239324356,
+     "child_reloads": 0,
+     "cpu": 0.2686575419999997,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.818359375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.17081259239324356,
+     "child_reloads": 0,
+     "cpu": 0.2705091220000071,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.818359375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 1,
+   "n": 2048,
+   "seed": 132700202,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.24148839958134122,
+     "cpu": 0.5584029589999915,
+     "diff_actions": 631,
+     "water": 0.5390625
+    },
+    "fixed": {
+     "brier": 0.20421245722199216,
+     "cpu": 0.4812276990000086,
+     "diff_actions": 507,
+     "water": 0.58154296875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19610375165965355,
+     "child_reloads": 0,
+     "cpu": 0.5636700430000019,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1488,
+     "water": 0.59228515625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19610375165965355,
+     "child_reloads": 0,
+     "cpu": 0.5507884990000065,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1488,
+     "veto": 0,
+     "water": 0.59228515625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 1,
+   "n": 2048,
+   "seed": 132700602,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.27218384771555204,
+     "cpu": 0.5538386280000083,
+     "diff_actions": 541,
+     "water": 0.546875
+    },
+    "fixed": {
+     "brier": 0.23065980221162072,
+     "cpu": 0.5066559090000027,
+     "diff_actions": 589,
+     "water": 0.57763671875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.22573522575025953,
+     "child_reloads": 0,
+     "cpu": 0.6061846820000056,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1616,
+     "water": 0.57861328125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.22573522575025953,
+     "child_reloads": 0,
+     "cpu": 0.541051362999994,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1616,
+     "veto": 0,
+     "water": 0.57861328125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 2,
+   "n": 1024,
+   "seed": 132700303,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.19106053921694574,
+     "cpu": 0.3404443489999949,
+     "diff_actions": 193,
+     "water": 0.6279296875
+    },
+    "fixed": {
+     "brier": 0.20611098112372406,
+     "cpu": 0.2542228439999974,
+     "diff_actions": 190,
+     "water": 0.6083984375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19467629183837742,
+     "child_reloads": 0,
+     "cpu": 0.27211828099999025,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 208,
+     "water": 0.6181640625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19467629183837742,
+     "child_reloads": 0,
+     "cpu": 0.2586243380000042,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 208,
+     "veto": 0,
+     "water": 0.6181640625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 2,
+   "n": 1024,
+   "seed": 132700403,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.17566658977943597,
+     "cpu": 0.33945959700000117,
+     "diff_actions": 174,
+     "water": 0.640625
+    },
+    "fixed": {
+     "brier": 0.19354352376726408,
+     "cpu": 0.2474637490000049,
+     "diff_actions": 219,
+     "water": 0.642578125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18523565428976518,
+     "child_reloads": 0,
+     "cpu": 0.27015131099999223,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.63671875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18523565428976518,
+     "child_reloads": 0,
+     "cpu": 0.25531906099999446,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.63671875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 2,
+   "n": 1024,
+   "seed": 132700503,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.21583377350979213,
+     "cpu": 0.30944335399999545,
+     "diff_actions": 251,
+     "water": 0.79296875
+    },
+    "fixed": {
+     "brier": 0.19398487733527592,
+     "cpu": 0.2479993739999955,
+     "diff_actions": 426,
+     "water": 0.7802734375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18491303495140096,
+     "child_reloads": 0,
+     "cpu": 0.2661047929999967,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.791015625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18491303495140096,
+     "child_reloads": 0,
+     "cpu": 0.27009726100000364,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.791015625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 2,
+   "n": 2048,
+   "seed": 132700203,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.22182713995129022,
+     "cpu": 0.5030230349999982,
+     "diff_actions": 527,
+     "water": 0.58203125
+    },
+    "fixed": {
+     "brier": 0.20095077808200335,
+     "cpu": 0.4563305500000041,
+     "diff_actions": 473,
+     "water": 0.61181640625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19964627906887394,
+     "child_reloads": 0,
+     "cpu": 0.5750394909999983,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1520,
+     "water": 0.6171875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19964627906887394,
+     "child_reloads": 0,
+     "cpu": 0.5383553930000033,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1520,
+     "veto": 0,
+     "water": 0.6171875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 2,
+   "n": 2048,
+   "seed": 132700603,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.269012468739104,
+     "cpu": 0.5191908789999928,
+     "diff_actions": 616,
+     "water": 0.54052734375
+    },
+    "fixed": {
+     "brier": 0.2245136987207051,
+     "cpu": 0.5012663779999968,
+     "diff_actions": 544,
+     "water": 0.58642578125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.22759136763978552,
+     "child_reloads": 0,
+     "cpu": 0.5278633249999984,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.5810546875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.22759136763978552,
+     "child_reloads": 0,
+     "cpu": 0.5171433180000093,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.5810546875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 3,
+   "n": 1024,
+   "seed": 132700304,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.18632789607143396,
+     "cpu": 0.3444418339999942,
+     "diff_actions": 191,
+     "water": 0.6279296875
+    },
+    "fixed": {
+     "brier": 0.20113293821981368,
+     "cpu": 0.23763553800000636,
+     "diff_actions": 201,
+     "water": 0.6435546875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1833912375049631,
+     "child_reloads": 0,
+     "cpu": 0.26081958599999666,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 288,
+     "water": 0.6396484375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1833912375049631,
+     "child_reloads": 0,
+     "cpu": 0.2569594059999929,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 288,
+     "veto": 0,
+     "water": 0.6396484375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 3,
+   "n": 1024,
+   "seed": 132700404,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.17866437435830568,
+     "cpu": 0.2958583859999919,
+     "diff_actions": 167,
+     "water": 0.623046875
+    },
+    "fixed": {
+     "brier": 0.197948435828612,
+     "cpu": 0.27869903999999224,
+     "diff_actions": 206,
+     "water": 0.607421875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18200082529843598,
+     "child_reloads": 0,
+     "cpu": 0.27125150499999506,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.619140625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18200082529843598,
+     "child_reloads": 0,
+     "cpu": 0.2688804839999932,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.619140625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 3,
+   "n": 1024,
+   "seed": 132700504,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.23957920085776105,
+     "cpu": 0.29235772899999546,
+     "diff_actions": 277,
+     "water": 0.8037109375
+    },
+    "fixed": {
+     "brier": 0.17563049475534454,
+     "cpu": 0.20736827300000016,
+     "diff_actions": 459,
+     "water": 0.8134765625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1730446747176655,
+     "child_reloads": 0,
+     "cpu": 0.28029550999999486,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.818359375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1730446747176655,
+     "child_reloads": 0,
+     "cpu": 0.27333419699999695,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.818359375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 3,
+   "n": 2048,
+   "seed": 132700204,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.23686631561108556,
+     "cpu": 0.5146580300000068,
+     "diff_actions": 575,
+     "water": 0.54931640625
+    },
+    "fixed": {
+     "brier": 0.20600209656572788,
+     "cpu": 0.47644794699999693,
+     "diff_actions": 440,
+     "water": 0.59619140625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.20013331957858557,
+     "child_reloads": 0,
+     "cpu": 0.542131286,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1408,
+     "water": 0.60498046875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.20013331957858557,
+     "child_reloads": 0,
+     "cpu": 0.5430148479999986,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1408,
+     "veto": 0,
+     "water": 0.60498046875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 3,
+   "n": 2048,
+   "seed": 132700604,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.2500029056534885,
+     "cpu": 0.5839382230000041,
+     "diff_actions": 621,
+     "water": 0.5634765625
+    },
+    "fixed": {
+     "brier": 0.2312028410014293,
+     "cpu": 0.5083015230000001,
+     "diff_actions": 593,
+     "water": 0.59228515625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.22149511773000963,
+     "child_reloads": 0,
+     "cpu": 0.5572623800000116,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1712,
+     "water": 0.60302734375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.22149511773000963,
+     "child_reloads": 0,
+     "cpu": 0.5833340810000038,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1712,
+     "veto": 0,
+     "water": 0.60302734375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 4,
+   "n": 1024,
+   "seed": 132700305,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.19090028013553867,
+     "cpu": 0.2424560940000049,
+     "diff_actions": 192,
+     "water": 0.6025390625
+    },
+    "fixed": {
+     "brier": 0.20121099490754696,
+     "cpu": 0.21591234200000997,
+     "diff_actions": 189,
+     "water": 0.6162109375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19581495859064924,
+     "child_reloads": 0,
+     "cpu": 0.26585918399999287,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.6083984375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19581495859064924,
+     "child_reloads": 0,
+     "cpu": 0.2630912590000065,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.6083984375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 4,
+   "n": 1024,
+   "seed": 132700405,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.17929939797396066,
+     "cpu": 0.287605984999999,
+     "diff_actions": 162,
+     "water": 0.6171875
+    },
+    "fixed": {
+     "brier": 0.20329254094986102,
+     "cpu": 0.21615048099999967,
+     "diff_actions": 189,
+     "water": 0.625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1836409725780013,
+     "child_reloads": 0,
+     "cpu": 0.2547455390000124,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.6240234375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1836409725780013,
+     "child_reloads": 0,
+     "cpu": 0.2380528059999989,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.6240234375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 4,
+   "n": 1024,
+   "seed": 132700505,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.23626000659107113,
+     "cpu": 0.29031955300000334,
+     "diff_actions": 258,
+     "water": 0.7919921875
+    },
+    "fixed": {
+     "brier": 0.18147570310545863,
+     "cpu": 0.25018261499999994,
+     "diff_actions": 430,
+     "water": 0.8017578125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19159218292270572,
+     "child_reloads": 0,
+     "cpu": 0.2599300060000047,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.78125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19159218292270572,
+     "child_reloads": 0,
+     "cpu": 0.21485367500000052,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.78125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 4,
+   "n": 2048,
+   "seed": 132700205,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.24986671226465854,
+     "cpu": 0.5672307399999994,
+     "diff_actions": 552,
+     "water": 0.5693359375
+    },
+    "fixed": {
+     "brier": 0.20611100786984246,
+     "cpu": 0.46771569800000634,
+     "diff_actions": 493,
+     "water": 0.60888671875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19367399871323596,
+     "child_reloads": 0,
+     "cpu": 0.48989191199999027,
+     "diff_actions": 0,
+     "ticks_sleep": 128,
+     "updates": 1488,
+     "water": 0.60986328125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19367399871323596,
+     "child_reloads": 0,
+     "cpu": 0.5572934750000087,
+     "starts": 0,
+     "ticks_sleep": 128,
+     "updates": 1488,
+     "veto": 0,
+     "water": 0.60986328125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 4,
+   "n": 2048,
+   "seed": 132700605,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.2835576032732088,
+     "cpu": 0.5698242610000079,
+     "diff_actions": 588,
+     "water": 0.5517578125
+    },
+    "fixed": {
+     "brier": 0.2268851845872486,
+     "cpu": 0.47443573600000377,
+     "diff_actions": 587,
+     "water": 0.5859375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.2267446754846747,
+     "child_reloads": 0,
+     "cpu": 0.4448738659999947,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.5771484375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.2267446754846747,
+     "child_reloads": 0,
+     "cpu": 0.527996231000003,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.5771484375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 5,
+   "n": 1024,
+   "seed": 132700306,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.1858937174333654,
+     "cpu": 0.27966426400000444,
+     "diff_actions": 208,
+     "water": 0.6142578125
+    },
+    "fixed": {
+     "brier": 0.20219561330975636,
+     "cpu": 0.25491068399999506,
+     "diff_actions": 209,
+     "water": 0.6103515625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1879334400162582,
+     "child_reloads": 0,
+     "cpu": 0.2786376509999968,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 320,
+     "water": 0.623046875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1879334400162582,
+     "child_reloads": 0,
+     "cpu": 0.2695502180000062,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 320,
+     "veto": 0,
+     "water": 0.623046875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 5,
+   "n": 1024,
+   "seed": 132700406,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.182943634354736,
+     "cpu": 0.2767235680000084,
+     "diff_actions": 149,
+     "water": 0.654296875
+    },
+    "fixed": {
+     "brier": 0.1985013800722345,
+     "cpu": 0.25895869899999013,
+     "diff_actions": 189,
+     "water": 0.642578125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18280588328825864,
+     "child_reloads": 0,
+     "cpu": 0.2682419220000014,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.646484375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18280588328825864,
+     "child_reloads": 0,
+     "cpu": 0.2756504860000035,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.646484375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 5,
+   "n": 1024,
+   "seed": 132700506,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.24068441867578413,
+     "cpu": 0.2920452850000004,
+     "diff_actions": 283,
+     "water": 0.794921875
+    },
+    "fixed": {
+     "brier": 0.18304852387838408,
+     "cpu": 0.29228982800000836,
+     "diff_actions": 390,
+     "water": 0.796875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.18158390567820443,
+     "child_reloads": 0,
+     "cpu": 0.20554491500000438,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.80078125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.18158390567820443,
+     "child_reloads": 0,
+     "cpu": 0.26735733399999617,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.80078125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 5,
+   "n": 2048,
+   "seed": 132700206,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.22803542386599476,
+     "cpu": 0.570914407999993,
+     "diff_actions": 575,
+     "water": 0.58251953125
+    },
+    "fixed": {
+     "brier": 0.20044708258902594,
+     "cpu": 0.49080053000000134,
+     "diff_actions": 428,
+     "water": 0.62158203125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19318313759860217,
+     "child_reloads": 0,
+     "cpu": 0.5487080309999897,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1440,
+     "water": 0.61767578125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19318313759860217,
+     "child_reloads": 0,
+     "cpu": 0.5710444820000049,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1440,
+     "veto": 0,
+     "water": 0.61767578125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 5,
+   "n": 2048,
+   "seed": 132700606,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.28025100597286345,
+     "cpu": 0.5516498989999974,
+     "diff_actions": 642,
+     "water": 0.541015625
+    },
+    "fixed": {
+     "brier": 0.22258207951924833,
+     "cpu": 0.5391570400000063,
+     "diff_actions": 558,
+     "water": 0.59814453125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.2188062221866704,
+     "child_reloads": 0,
+     "cpu": 0.5186854589999967,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.59326171875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.2188062221866704,
+     "child_reloads": 0,
+     "cpu": 0.5361973669999998,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.59326171875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 6,
+   "n": 1024,
+   "seed": 132700307,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.190486370554647,
+     "cpu": 0.2845184009999997,
+     "diff_actions": 203,
+     "water": 0.642578125
+    },
+    "fixed": {
+     "brier": 0.20207174063616495,
+     "cpu": 0.23324650100001065,
+     "diff_actions": 196,
+     "water": 0.6552734375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19502986354367133,
+     "child_reloads": 0,
+     "cpu": 0.26563445499999716,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 224,
+     "water": 0.640625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19502986354367133,
+     "child_reloads": 0,
+     "cpu": 0.2683472519999981,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 224,
+     "veto": 0,
+     "water": 0.640625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 6,
+   "n": 1024,
+   "seed": 132700407,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.18432082928805063,
+     "cpu": 0.28871449999999754,
+     "diff_actions": 173,
+     "water": 0.638671875
+    },
+    "fixed": {
+     "brier": 0.1972618129563573,
+     "cpu": 0.2608142290000046,
+     "diff_actions": 167,
+     "water": 0.640625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1857419586342211,
+     "child_reloads": 0,
+     "cpu": 0.26902912999999273,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.6396484375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1857419586342211,
+     "child_reloads": 0,
+     "cpu": 0.2745766900000035,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.6396484375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 6,
+   "n": 1024,
+   "seed": 132700507,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.23055897729434377,
+     "cpu": 0.29767871800000023,
+     "diff_actions": 305,
+     "water": 0.7919921875
+    },
+    "fixed": {
+     "brier": 0.1846820333943949,
+     "cpu": 0.25565943599998775,
+     "diff_actions": 460,
+     "water": 0.798828125
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.1782594275898335,
+     "child_reloads": 0,
+     "cpu": 0.26715622400000427,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.806640625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.1782594275898335,
+     "child_reloads": 0,
+     "cpu": 0.2696270269999985,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.806640625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 6,
+   "n": 2048,
+   "seed": 132700207,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.2204172500710426,
+     "cpu": 0.49240210699998954,
+     "diff_actions": 555,
+     "water": 0.58251953125
+    },
+    "fixed": {
+     "brier": 0.20326287037064755,
+     "cpu": 0.5449487140000002,
+     "diff_actions": 441,
+     "water": 0.61962890625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19276427092652854,
+     "child_reloads": 0,
+     "cpu": 0.612742917999995,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1472,
+     "water": 0.626953125
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19276427092652854,
+     "child_reloads": 0,
+     "cpu": 0.5833256840000018,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1472,
+     "veto": 0,
+     "water": 0.626953125
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 6,
+   "n": 2048,
+   "seed": 132700607,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.26179766170706253,
+     "cpu": 0.4912151359999939,
+     "diff_actions": 623,
+     "water": 0.5302734375
+    },
+    "fixed": {
+     "brier": 0.23117904750948334,
+     "cpu": 0.4088930070000032,
+     "diff_actions": 576,
+     "water": 0.58447265625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.22465177432699468,
+     "child_reloads": 0,
+     "cpu": 0.6626376309999955,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1616,
+     "water": 0.57421875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.22465177432699468,
+     "child_reloads": 0,
+     "cpu": 0.5537086049999971,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1616,
+     "veto": 0,
+     "water": 0.57421875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 7,
+   "n": 1024,
+   "seed": 132700308,
+   "task": "prior",
+   "v": {
+    "base": {
+     "brier": 0.1918366587931256,
+     "cpu": 0.2907054260000024,
+     "diff_actions": 198,
+     "water": 0.603515625
+    },
+    "fixed": {
+     "brier": 0.2078058640460937,
+     "cpu": 0.3133793080000089,
+     "diff_actions": 215,
+     "water": 0.591796875
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19266504910508722,
+     "child_reloads": 0,
+     "cpu": 0.2706748890000057,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 304,
+     "water": 0.6015625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19266504910508722,
+     "child_reloads": 0,
+     "cpu": 0.2529422369999992,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 304,
+     "veto": 0,
+     "water": 0.6015625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 7,
+   "n": 1024,
+   "seed": 132700408,
+   "task": "stable",
+   "v": {
+    "base": {
+     "brier": 0.18217575557553772,
+     "cpu": 0.2734372339999993,
+     "diff_actions": 175,
+     "water": 0.640625
+    },
+    "fixed": {
+     "brier": 0.1978767679446447,
+     "cpu": 0.21890179500000784,
+     "diff_actions": 204,
+     "water": 0.6318359375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19051932695792007,
+     "child_reloads": 0,
+     "cpu": 0.17747326799999996,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.63671875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19051932695792007,
+     "child_reloads": 0,
+     "cpu": 0.17824844999999812,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.63671875
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 7,
+   "n": 1024,
+   "seed": 132700508,
+   "task": "biased",
+   "v": {
+    "base": {
+     "brier": 0.23432531790926614,
+     "cpu": 0.26403527700000495,
+     "diff_actions": 313,
+     "water": 0.76953125
+    },
+    "fixed": {
+     "brier": 0.188356915171052,
+     "cpu": 0.23516558100000395,
+     "diff_actions": 449,
+     "water": 0.7890625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19129825254643512,
+     "child_reloads": 0,
+     "cpu": 0.2629585429999963,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.7822265625
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19129825254643512,
+     "child_reloads": 0,
+     "cpu": 0.22150609099999485,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.7822265625
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 7,
+   "n": 2048,
+   "seed": 132700208,
+   "task": "mix",
+   "v": {
+    "base": {
+     "brier": 0.2275204912632229,
+     "cpu": 0.46560595600000454,
+     "diff_actions": 593,
+     "water": 0.5732421875
+    },
+    "fixed": {
+     "brier": 0.1992843822331667,
+     "cpu": 0.5182181049999883,
+     "diff_actions": 497,
+     "water": 0.61962890625
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.19627389638836548,
+     "child_reloads": 0,
+     "cpu": 0.5355459130000071,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 1328,
+     "water": 0.62255859375
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.19627389638836548,
+     "child_reloads": 0,
+     "cpu": 0.44571032000000343,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 1328,
+     "veto": 0,
+     "water": 0.62255859375
+    }
+   }
+  },
+  {
+   "group": "D",
+   "i": 7,
+   "n": 2048,
+   "seed": 132700608,
+   "task": "weakadditive",
+   "v": {
+    "base": {
+     "brier": 0.26408893159719676,
+     "cpu": 0.5139365639999909,
+     "diff_actions": 677,
+     "water": 0.54052734375
+    },
+    "fixed": {
+     "brier": 0.2269717300755542,
+     "cpu": 0.44985122600000693,
+     "diff_actions": 616,
+     "water": 0.57568359375
+    },
+    "strict": {
+     "alarms": 0,
+     "brier": 0.22385985947700288,
+     "child_reloads": 0,
+     "cpu": 0.5211838569999969,
+     "diff_actions": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "water": 0.57421875
+    },
+    "trust": {
+     "alarms": 0,
+     "brier": 0.22385985947700288,
+     "child_reloads": 0,
+     "cpu": 0.44087228600000117,
+     "starts": 0,
+     "ticks_sleep": 0,
+     "updates": 0,
+     "veto": 0,
+     "water": 0.57421875
+    }
+   }
+  }
+ ],
+ "previous": "196a905497a8513de647313d2f661fcd3c2dcd04e742ab4a4c586fc1156ef2c7",
+ "stage": 67,
+ "t28_ok": true
+}

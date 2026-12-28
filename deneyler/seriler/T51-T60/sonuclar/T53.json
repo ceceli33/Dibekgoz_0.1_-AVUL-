@@ -1,0 +1,90 @@
+{
+ "code": "dc61dce362bee8f292a2e85c38caaeadf6b881dbb605d7730f6b33a71edb3409",
+ "data": {
+  "dense": {
+   "equal": true,
+   "extra_calls": 1568
+  },
+  "quick": {
+   "common_prefix": 5120,
+   "decisions_per_trace": 8192,
+   "eight_t28_unchanged": true,
+   "exploration_flips": 512,
+   "guarded_single_outcomes": 8192,
+   "mirror_exact": true,
+   "never": {
+    "after_any": 2,
+    "after_target": 0,
+    "after_target_delays": [],
+    "all_wakes": 2,
+    "early_target": 0
+   },
+   "never_false_activations": 2,
+   "restart_ticks": [
+    117,
+    611,
+    3511,
+    4913,
+    5127,
+    5191,
+    6807
+   ],
+   "restored_state_exact": true,
+   "restored_trace_exact": true,
+   "returnworld": {
+    "after_any": 1,
+    "after_target": 1,
+    "after_target_delays": [
+     64
+    ],
+    "all_wakes": 1,
+    "early_target": 0
+   },
+   "scope": "Single-root integrity test. False wakes are reported, not filtered.",
+   "seed": 98665001,
+   "student": 8701
+  },
+  "strict": {
+   "common_prefix": 5120,
+   "decisions_per_trace": 8192,
+   "eight_t28_unchanged": true,
+   "exploration_flips": 512,
+   "guarded_single_outcomes": 8192,
+   "mirror_exact": true,
+   "never": {
+    "after_any": 0,
+    "after_target": 0,
+    "after_target_delays": [],
+    "all_wakes": 0,
+    "early_target": 0
+   },
+   "never_false_activations": 0,
+   "restart_ticks": [
+    117,
+    611,
+    3511,
+    4913,
+    5127,
+    5191,
+    6807
+   ],
+   "restored_state_exact": true,
+   "restored_trace_exact": true,
+   "returnworld": {
+    "after_any": 1,
+    "after_target": 1,
+    "after_target_delays": [
+     104
+    ],
+    "all_wakes": 1,
+    "early_target": 0
+   },
+   "scope": "Single-root integrity test. False wakes are reported, not filtered.",
+   "seed": 98665001,
+   "student": 8701
+  }
+ },
+ "previous": "651532e0e1f5f96d141a9964ceb9dccb0a8f4d935e4924574943c3f02ad8a927",
+ "stage": 53,
+ "t28_ok": true
+}

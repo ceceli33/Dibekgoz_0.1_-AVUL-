@@ -1,0 +1,9 @@
+# Bir hücrenin çıktısı ikinci hücreye geçebiliyor mu?
+
+Yapay mekanizma testi. Kanıt kapsamı T28’in kararlarını kullanan asıl AVUL deneyinden ayrı tutulacak.
+
+- A ve B iki gizli işaret çiftidir. İlk altı bitten dört ayrı adres seçilir. Kalanlardan biri C’nin ek işaretidir. C, A çıktısının bu işaretle çarpımına karşılık gelir. D ise A veya B’yi bütün olarak içermeyen başka bir üçlüdür. İlişkiler olasılıksaldır. Pozitif durumda su olasılığı 0,8, negatifte 0,2 olur. Her tur iki rastgele kaynak gösterilir. Yalnız seçilen kaynağın sonucu açıklanır. Her 16 adımda bir keşif yapılır.
+- A, B, tekrar A, C, tekrar B, tekrar C, D ve %80 eşit gürültü sırasıyla 512’şer seçim sürer. Öğreniciye evre, sınır veya doğru bağlantı verilmez. 64’lük kesintisiz bloklar kullanılır. İlk grup 731001–731064, ikincisi 743001–743064. İnceleme testi olduğundan sonradan bağımsız doğrulama gerekir.
+- Bir bağlantı, ayrı iki blokta merkezlenmiş birlikte değişim en az 0,36 ve 0,30 ise öğrenilir. Etkin bağlantı 0,15 altına düşünce uyur. Yedek bağlantı aynı yönde 0,30 düzeyine gelirse değişmemiş kimlik ve ağırlıkla geri çağrılabilir. En çok 8 bağlantı, her 64 adımda en çok 35 aday taranır. Bir kanıt turu en çok 35 × 64 işaret ve sonuç eşleşmesi kullanır.
+- Ayrıştırmalar eski çıktıdan çocuk kurmayı veya doğrudan geri çağırmayı kapatır. Matematiksel rakip aynı yolları tek işaret çarpımı ve ortalama ile temsil eder. İkinci rakip bütün 15 ikili ve 20 üçlüyü her taramada görür. Eşit üst sınır ile gerçekleşen maliyet ayrı yazılacak.
+- Birincil ölçüler yeni çocukta su, A’nın geri geldiği ilk 128 seçimde su, doğru kimlik ve ağırlığın geri yüklenmesi, eski çıktının sıfırlanmasıyla çocuğun kaybolması. Üstünlük iddiası için iki grupta da iki matematiksel rakibin toplam su oranını eşli %95 aralığının alt ucu sıfırdan büyük olacak şekilde geçmek, daha çok bellek ve işlem süresi kullanmamak gerekir. Aksi halde bağımsız üstünlük gösterilmemiş sayılır.

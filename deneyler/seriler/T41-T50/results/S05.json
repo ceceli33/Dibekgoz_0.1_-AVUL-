@@ -1,0 +1,260 @@
+{
+ "stage": 5,
+ "previous": "a3f5f0000a68b0344dfaff95e48687373c746fd2e834fb2de073d4934abc9ceb",
+ "t28_unchanged": true,
+ "elapsed_s": 51.763,
+ "data": [
+  {
+   "i": 0,
+   "seed": 95150001,
+   "n": 8192,
+   "task": "returnworld",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.6163330078125,
+    "brier": 0.19475976074971835,
+    "cpu": 2.638151187,
+    "bytes": 65362,
+    "births": [
+     [
+      144,
+      4,
+      1.2509370488743639,
+      "R"
+     ]
+    ],
+    "sleeps": [
+     [
+      4240,
+      4,
+      1.2509370488743639,
+      "R"
+     ]
+    ],
+    "wakes": [
+     [
+      4832,
+      4,
+      1.2509370488743639,
+      "R"
+     ]
+    ],
+    "peak_archive": 1,
+    "reads": 592,
+    "updates": 3360,
+    "motion": 8.057076263537056
+   }
+  },
+  {
+   "i": 1,
+   "seed": 95150002,
+   "n": 1024,
+   "task": "mix",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.5673828125,
+    "brier": 0.21322226673291705,
+    "cpu": 0.31780698799999996,
+    "bytes": 56532,
+    "births": [],
+    "sleeps": [],
+    "wakes": [],
+    "peak_archive": 0,
+    "reads": 0,
+    "updates": 0,
+    "motion": 0.0
+   }
+  },
+  {
+   "i": 2,
+   "seed": 95150003,
+   "n": 1024,
+   "task": "mix",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.583984375,
+    "brier": 0.21118047634338122,
+    "cpu": 0.269386901,
+    "bytes": 56174,
+    "births": [],
+    "sleeps": [],
+    "wakes": [],
+    "peak_archive": 0,
+    "reads": 0,
+    "updates": 0,
+    "motion": 0.0
+   }
+  },
+  {
+   "i": 3,
+   "seed": 95150004,
+   "n": 1024,
+   "task": "mix",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.6240234375,
+    "brier": 0.20708749694261586,
+    "cpu": 0.291746158,
+    "bytes": 56385,
+    "births": [
+     [
+      384,
+      7,
+      -0.9087272518937133,
+      "R"
+     ],
+     [
+      752,
+      8,
+      1.2506324343494446,
+      "R"
+     ]
+    ],
+    "sleeps": [],
+    "wakes": [],
+    "peak_archive": 0,
+    "reads": 0,
+    "updates": 0,
+    "motion": 0.0
+   }
+  },
+  {
+   "i": 4,
+   "seed": 95150005,
+   "n": 1024,
+   "task": "mix",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.57421875,
+    "brier": 0.2117765094042962,
+    "cpu": 0.311771104,
+    "bytes": 55927,
+    "births": [
+     [
+      720,
+      6,
+      0.6444107027351678,
+      "R"
+     ]
+    ],
+    "sleeps": [],
+    "wakes": [],
+    "peak_archive": 0,
+    "reads": 0,
+    "updates": 0,
+    "motion": 0.0
+   }
+  },
+  {
+   "i": 5,
+   "seed": 95150006,
+   "n": 1024,
+   "task": "mix",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.5927734375,
+    "brier": 0.22415414665200845,
+    "cpu": 0.285703973,
+    "bytes": 56337,
+    "births": [
+     [
+      320,
+      6,
+      -0.9737256262104234,
+      "R"
+     ]
+    ],
+    "sleeps": [],
+    "wakes": [],
+    "peak_archive": 0,
+    "reads": 0,
+    "updates": 0,
+    "motion": 0.0
+   }
+  },
+  {
+   "i": 6,
+   "seed": 95150007,
+   "n": 1024,
+   "task": "mix",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.6337890625,
+    "brier": 0.1963727580984285,
+    "cpu": 0.2672760310000002,
+    "bytes": 56070,
+    "births": [
+     [
+      320,
+      7,
+      -0.8385088068364095,
+      "R"
+     ],
+     [
+      832,
+      8,
+      0.5922924061215273,
+      "R"
+     ]
+    ],
+    "sleeps": [],
+    "wakes": [],
+    "peak_archive": 0,
+    "reads": 0,
+    "updates": 0,
+    "motion": 0.0
+   }
+  },
+  {
+   "i": 7,
+   "seed": 95150008,
+   "n": 1024,
+   "task": "mix",
+   "reference": true,
+   "cut": true,
+   "unseen": true,
+   "mirror": true,
+   "hybrid": {
+    "water": 0.603515625,
+    "brier": 0.21689340526390588,
+    "cpu": 0.28375453500000036,
+    "bytes": 56599,
+    "births": [
+     [
+      768,
+      6,
+      0.8634981098285119,
+      "R"
+     ]
+    ],
+    "sleeps": [],
+    "wakes": [],
+    "peak_archive": 0,
+    "reads": 0,
+    "updates": 0,
+    "motion": 0.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,2851 @@
+{
+ "stage": 8,
+ "previous": "2b434efaf59022eee3c1b95b67fe08343bfa974e066231a6036f3951b5159d21",
+ "t28_unchanged": true,
+ "elapsed_s": 146.891,
+ "data": [
+  {
+   "group": "dev",
+   "i": 0,
+   "seed": 95180001,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "fusion": {
+     "water": 0.5909423828125,
+     "brier": 0.22156292434032343,
+     "cpu": 2.1903206610000003,
+     "bytes": 63924,
+     "births": [
+      [
+       416,
+       4,
+       1.3376648989198852,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4512,
+       4,
+       1.3376648989198852,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3680,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.65625,
+     "first64": 0.53125,
+     "first128": 0.5625,
+     "late": 0.58203125
+    },
+    "erase": {
+     "water": 0.606689453125,
+     "brier": 0.20791369978369686,
+     "cpu": 2.5197889179999997,
+     "bytes": 65103,
+     "births": [
+      [
+       416,
+       4,
+       1.3376648989198852,
+       "R"
+      ],
+      [
+       5536,
+       4,
+       -0.6072972302426913,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4512,
+       4,
+       1.3376648989198852,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.65625,
+     "first64": 0.53125,
+     "first128": 0.5546875,
+     "late": 0.6240234375
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 1,
+   "seed": 95180002,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "erase": {
+     "water": 0.611572265625,
+     "brier": 0.20025168990183312,
+     "cpu": 2.38850045,
+     "bytes": 65425,
+     "births": [
+      [
+       144,
+       4,
+       0.8159708180506023,
+       "R"
+      ],
+      [
+       5392,
+       4,
+       -0.9180891389582342,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       4,
+       0.8159708180506023,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.625,
+     "first64": 0.5625,
+     "first128": 0.53125,
+     "late": 0.6331380208333334
+    },
+    "fusion": {
+     "water": 0.5875244140625,
+     "brier": 0.2206271223591631,
+     "cpu": 2.443385339,
+     "bytes": 67398,
+     "births": [
+      [
+       144,
+       4,
+       0.8159708180506023,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       4,
+       0.8159708180506023,
+       "R"
+      ],
+      [
+       5248,
+       4,
+       0.8159708180506023,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4480,
+       4,
+       0.8159708180506023,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3440,
+     "updates": 768,
+     "motion": 3.226453072523625,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 0,
+     "first32": 0.59375,
+     "first64": 0.5625,
+     "first128": 0.578125,
+     "late": 0.568359375
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 2,
+   "seed": 95180003,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "fusion": {
+     "water": 0.5953369140625,
+     "brier": 0.21806695991996816,
+     "cpu": 2.1981238480000003,
+     "bytes": 66499,
+     "births": [
+      [
+       640,
+       5,
+       1.0899742233269234,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4096,
+       5,
+       1.0899742233269234,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4096,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.65625,
+     "first64": 0.640625,
+     "first128": 0.5546875,
+     "late": 0.5670572916666666
+    },
+    "erase": {
+     "water": 0.6201171875,
+     "brier": 0.19922709162308952,
+     "cpu": 2.3297280390000004,
+     "bytes": 65015,
+     "births": [
+      [
+       640,
+       5,
+       1.0899742233269234,
+       "R"
+      ],
+      [
+       5536,
+       5,
+       -0.8410841788472627,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4096,
+       5,
+       1.0899742233269234,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.65625,
+     "first64": 0.640625,
+     "first128": 0.5703125,
+     "late": 0.6331380208333334
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 3,
+   "seed": 95180004,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "erase": {
+     "water": 0.6195068359375,
+     "brier": 0.20075878601260294,
+     "cpu": 2.423401567,
+     "bytes": 58462,
+     "births": [
+      [
+       144,
+       5,
+       0.5767611434807801,
+       "R"
+      ],
+      [
+       5264,
+       5,
+       -0.9140087919749051,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       5008,
+       5,
+       0.5767611434807801,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.5625,
+     "first64": 0.578125,
+     "first128": 0.5546875,
+     "late": 0.646484375
+    },
+    "fusion": {
+     "water": 0.5950927734375,
+     "brier": 0.21901948338525534,
+     "cpu": 2.362687719,
+     "bytes": 60259,
+     "births": [
+      [
+       144,
+       5,
+       0.5767611434807801,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       5008,
+       5,
+       0.5767611434807801,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3184,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.5625,
+     "first64": 0.578125,
+     "first128": 0.5546875,
+     "late": 0.5813802083333334
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 4,
+   "seed": 95180005,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "fusion": {
+     "water": 0.5831298828125,
+     "brier": 0.21869451568986017,
+     "cpu": 2.1073553379999996,
+     "bytes": 59843,
+     "births": [
+      [
+       144,
+       5,
+       0.9404061111042218,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.9404061111042218,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4208,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.75,
+     "first64": 0.578125,
+     "first128": 0.5625,
+     "late": 0.5543619791666666
+    },
+    "erase": {
+     "water": 0.612060546875,
+     "brier": 0.20142875890745926,
+     "cpu": 2.423099764,
+     "bytes": 64756,
+     "births": [
+      [
+       144,
+       5,
+       0.9404061111042218,
+       "R"
+      ],
+      [
+       5360,
+       5,
+       -0.7568882375629171,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.9404061111042218,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.75,
+     "first64": 0.578125,
+     "first128": 0.5625,
+     "late": 0.6315104166666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 5,
+   "seed": 95180006,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "erase": {
+     "water": 0.6107177734375,
+     "brier": 0.1968504999801481,
+     "cpu": 2.342223168,
+     "bytes": 65201,
+     "births": [
+      [
+       144,
+       3,
+       0.6226333865400017,
+       "R"
+      ],
+      [
+       5264,
+       3,
+       -1.340123874579474,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3408,
+       3,
+       0.6226333865400017,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.4375,
+     "first64": 0.484375,
+     "first128": 0.578125,
+     "late": 0.642578125
+    },
+    "fusion": {
+     "water": 0.5780029296875,
+     "brier": 0.22057672589086247,
+     "cpu": 2.386732002,
+     "bytes": 60443,
+     "births": [
+      [
+       144,
+       3,
+       0.6226333865400017,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3408,
+       3,
+       0.6226333865400017,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4784,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.4375,
+     "first64": 0.484375,
+     "first128": 0.578125,
+     "late": 0.5553385416666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 6,
+   "seed": 95180007,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "fusion": {
+     "water": 0.60595703125,
+     "brier": 0.21738371941184922,
+     "cpu": 2.3514266369999994,
+     "bytes": 60390,
+     "births": [
+      [
+       192,
+       4,
+       0.8786432384015965,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4032,
+       4,
+       0.8786432384015965,
+       "R"
+      ],
+      [
+       5200,
+       4,
+       0.8786432384015965,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       5008,
+       4,
+       0.8786432384015965,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3968,
+     "updates": 192,
+     "motion": 0.4809076907610676,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 0,
+     "first32": 0.65625,
+     "first64": 0.6875,
+     "first128": 0.609375,
+     "late": 0.5852864583333334
+    },
+    "erase": {
+     "water": 0.6273193359375,
+     "brier": 0.19900901253066433,
+     "cpu": 2.2356137910000005,
+     "bytes": 65219,
+     "births": [
+      [
+       192,
+       4,
+       0.8786432384015965,
+       "R"
+      ],
+      [
+       5392,
+       4,
+       -0.8082353079333298,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4032,
+       4,
+       0.8786432384015965,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.6875,
+     "first64": 0.671875,
+     "first128": 0.59375,
+     "late": 0.6416015625
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 7,
+   "seed": 95180008,
+   "n": 8192,
+   "task": "reverse",
+   "v": {
+    "erase": {
+     "water": 0.611328125,
+     "brier": 0.19503279432121,
+     "cpu": 2.339694981,
+     "bytes": 65175,
+     "births": [
+      [
+       144,
+       3,
+       0.9857227897875783,
+       "R"
+      ],
+      [
+       5280,
+       3,
+       -1.1930763557576631,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4240,
+       3,
+       0.9857227897875783,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.46875,
+     "first64": 0.5,
+     "first128": 0.59375,
+     "late": 0.6468098958333334
+    },
+    "fusion": {
+     "water": 0.5877685546875,
+     "brier": 0.21734381825174903,
+     "cpu": 2.3345595779999995,
+     "bytes": 61021,
+     "births": [
+      [
+       144,
+       3,
+       0.9857227897875783,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4240,
+       3,
+       0.9857227897875783,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3952,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.46875,
+     "first64": 0.5,
+     "first128": 0.5703125,
+     "late": 0.583984375
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 0,
+   "seed": 95180101,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "erase": {
+     "water": 0.582763671875,
+     "brier": 0.2217512939605899,
+     "cpu": 2.3767763989999997,
+     "bytes": 59108,
+     "births": [
+      [
+       240,
+       4,
+       0.5324095361621833,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3696,
+       4,
+       0.5324095361621833,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.46875,
+     "first64": 0.546875,
+     "first128": 0.5234375,
+     "late": 0.5651041666666666
+    },
+    "fusion": {
+     "water": 0.58251953125,
+     "brier": 0.22177501962902738,
+     "cpu": 2.2261093450000002,
+     "bytes": 59314,
+     "births": [
+      [
+       240,
+       4,
+       0.5324095361621833,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3696,
+       4,
+       0.5324095361621833,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       7952,
+       4,
+       0.5324095361621833,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 4256,
+     "updates": 240,
+     "motion": 0.7316990398992809,
+     "born": true,
+     "asleep": true,
+     "matched": true,
+     "direct_delay": 2832,
+     "full": true,
+     "latency": 2832,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.46875,
+     "first64": 0.546875,
+     "first128": 0.5234375,
+     "late": 0.564453125
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 1,
+   "seed": 95180102,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "fusion": {
+     "water": 0.59765625,
+     "brier": 0.21742346236972562,
+     "cpu": 2.3407771029999997,
+     "bytes": 60842,
+     "births": [
+      [
+       144,
+       4,
+       0.7729155094596645,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       4,
+       0.7729155094596645,
+       "R"
+      ],
+      [
+       7648,
+       4,
+       0.7729155094596645,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       6880,
+       4,
+       0.7729155094596645,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3440,
+     "updates": 768,
+     "motion": 3.296465664508079,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.4375,
+     "first64": 0.59375,
+     "first128": 0.6171875,
+     "late": 0.57421875
+    },
+    "erase": {
+     "water": 0.597900390625,
+     "brier": 0.216758705088075,
+     "cpu": 2.2406269379999992,
+     "bytes": 58790,
+     "births": [
+      [
+       144,
+       4,
+       0.7729155094596645,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       4,
+       0.7729155094596645,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.4375,
+     "first64": 0.59375,
+     "first128": 0.6171875,
+     "late": 0.5748697916666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 2,
+   "seed": 95180103,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "erase": {
+     "water": 0.588134765625,
+     "brier": 0.22169286860972637,
+     "cpu": 2.4234453159999996,
+     "bytes": 64869,
+     "births": [
+      [
+       144,
+       5,
+       0.6923966902210028,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.6923966902210028,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.46875,
+     "first64": 0.59375,
+     "first128": 0.578125,
+     "late": 0.5621744791666666
+    },
+    "fusion": {
+     "water": 0.588134765625,
+     "brier": 0.22169286860972637,
+     "cpu": 2.438786069,
+     "bytes": 66959,
+     "births": [
+      [
+       144,
+       5,
+       0.6923966902210028,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.6923966902210028,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4208,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.46875,
+     "first64": 0.59375,
+     "first128": 0.578125,
+     "late": 0.5621744791666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 3,
+   "seed": 95180104,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "fusion": {
+     "water": 0.5872802734375,
+     "brier": 0.21909679280052624,
+     "cpu": 2.5347431929999997,
+     "bytes": 66929,
+     "births": [
+      [
+       160,
+       5,
+       0.9749028739319392,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4000,
+       5,
+       0.9749028739319392,
+       "R"
+      ],
+      [
+       5520,
+       5,
+       0.9749028739319392,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4752,
+       5,
+       0.9749028739319392,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3424,
+     "updates": 768,
+     "motion": 2.8066120146950078,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 0,
+     "first32": 0.625,
+     "first64": 0.578125,
+     "first128": 0.5625,
+     "late": 0.5654296875
+    },
+    "erase": {
+     "water": 0.58837890625,
+     "brier": 0.2185012996761816,
+     "cpu": 2.5963922309999994,
+     "bytes": 65130,
+     "births": [
+      [
+       160,
+       5,
+       0.9749028739319392,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4000,
+       5,
+       0.9749028739319392,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.65625,
+     "first64": 0.578125,
+     "first128": 0.5703125,
+     "late": 0.5651041666666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 4,
+   "seed": 95180105,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "erase": {
+     "water": 0.5965576171875,
+     "brier": 0.21510668536272026,
+     "cpu": 2.5835442230000005,
+     "bytes": 58789,
+     "births": [
+      [
+       352,
+       5,
+       0.8067096258840323,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3808,
+       5,
+       0.8067096258840323,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.46875,
+     "first64": 0.484375,
+     "first128": 0.546875,
+     "late": 0.5823567708333334
+    },
+    "fusion": {
+     "water": 0.596435546875,
+     "brier": 0.21500624459335482,
+     "cpu": 2.2537735340000005,
+     "bytes": 60778,
+     "births": [
+      [
+       352,
+       5,
+       0.8067096258840323,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3808,
+       5,
+       0.8067096258840323,
+       "R"
+      ],
+      [
+       7296,
+       5,
+       0.8067096258840323,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       7104,
+       5,
+       0.8067096258840323,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 4192,
+     "updates": 192,
+     "motion": 0.7431582369667769,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.46875,
+     "first64": 0.484375,
+     "first128": 0.546875,
+     "late": 0.58203125
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 5,
+   "seed": 95180106,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "fusion": {
+     "water": 0.5888671875,
+     "brier": 0.21396214976684874,
+     "cpu": 2.310371342,
+     "bytes": 64212,
+     "births": [
+      [
+       144,
+       3,
+       1.146103998013808,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       3,
+       1.146103998013808,
+       "R"
+      ],
+      [
+       7888,
+       3,
+       1.146103998013808,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       7120,
+       3,
+       1.146103998013808,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3440,
+     "updates": 768,
+     "motion": 2.049169986858473,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.59375,
+     "first64": 0.65625,
+     "first128": 0.578125,
+     "late": 0.5628255208333334
+    },
+    "erase": {
+     "water": 0.5897216796875,
+     "brier": 0.21257380343546733,
+     "cpu": 2.2198696269999996,
+     "bytes": 62130,
+     "births": [
+      [
+       144,
+       3,
+       1.146103998013808,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       3,
+       1.146103998013808,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.59375,
+     "first64": 0.65625,
+     "first128": 0.578125,
+     "late": 0.5651041666666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 6,
+   "seed": 95180107,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "erase": {
+     "water": 0.5982666015625,
+     "brier": 0.21770756661653143,
+     "cpu": 2.4211459469999994,
+     "bytes": 58383,
+     "births": [
+      [
+       144,
+       4,
+       0.661653268670628,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4240,
+       4,
+       0.661653268670628,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.59375,
+     "first64": 0.484375,
+     "first128": 0.5859375,
+     "late": 0.5777994791666666
+    },
+    "fusion": {
+     "water": 0.599609375,
+     "brier": 0.2183080315566523,
+     "cpu": 2.2353330650000007,
+     "bytes": 58515,
+     "births": [
+      [
+       144,
+       4,
+       0.661653268670628,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4240,
+       4,
+       0.661653268670628,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       6800,
+       4,
+       0.661653268670628,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 2560,
+     "updates": 1392,
+     "motion": 6.437731962597816,
+     "born": true,
+     "asleep": true,
+     "matched": true,
+     "direct_delay": 1680,
+     "full": true,
+     "latency": 1680,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.59375,
+     "first64": 0.484375,
+     "first128": 0.5859375,
+     "late": 0.5813802083333334
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 7,
+   "seed": 95180108,
+   "n": 8192,
+   "task": "never",
+   "v": {
+    "fusion": {
+     "water": 0.58056640625,
+     "brier": 0.21883976459544477,
+     "cpu": 2.558451463000001,
+     "bytes": 68008,
+     "births": [
+      [
+       240,
+       3,
+       1.0659656694334387,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3696,
+       3,
+       1.0659656694334387,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4496,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.375,
+     "first64": 0.46875,
+     "first128": 0.515625,
+     "late": 0.5501302083333334
+    },
+    "erase": {
+     "water": 0.5806884765625,
+     "brier": 0.2188544362014776,
+     "cpu": 1.9909137130000012,
+     "bytes": 65950,
+     "births": [
+      [
+       240,
+       3,
+       1.0659656694334387,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3696,
+       3,
+       1.0659656694334387,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 0,
+     "reads": 0,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.375,
+     "first64": 0.46875,
+     "first128": 0.515625,
+     "late": 0.5501302083333334
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 0,
+   "seed": 95180201,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "flat": {
+     "water": 0.585693359375,
+     "brier": 0.21694821366153888,
+     "cpu": 2.338175586,
+     "bytes": 62084,
+     "births": [
+      [
+       192,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4032,
+       4,
+       0.8777166632509605,
+       "R"
+      ],
+      [
+       5312,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4544,
+       4,
+       0.8777166632509605,
+       "R"
+      ],
+      [
+       8064,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3264,
+     "updates": 896,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 1,
+     "first32": 0.65625,
+     "first64": 0.703125,
+     "first128": 0.6484375,
+     "late": 0.5774739583333334
+    },
+    "fusion": {
+     "water": 0.5858154296875,
+     "brier": 0.21741341209076653,
+     "cpu": 2.437329843999999,
+     "bytes": 62246,
+     "births": [
+      [
+       192,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4032,
+       4,
+       0.8777166632509605,
+       "R"
+      ],
+      [
+       4928,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4544,
+       4,
+       0.8777166632509605,
+       "R"
+      ],
+      [
+       8064,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3648,
+     "updates": 512,
+     "motion": 1.9862693227283579,
+     "born": true,
+     "asleep": true,
+     "matched": true,
+     "direct_delay": 2944,
+     "full": true,
+     "latency": 2944,
+     "premature": 1,
+     "after": 1,
+     "first32": 0.625,
+     "first64": 0.65625,
+     "first128": 0.625,
+     "late": 0.5751953125
+    },
+    "fast": {
+     "water": 0.585693359375,
+     "brier": 0.21907926233153216,
+     "cpu": 2.0383543829999997,
+     "bytes": 58420,
+     "births": [
+      [
+       192,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4032,
+       4,
+       0.8777166632509605,
+       "R"
+      ],
+      [
+       5312,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4544,
+       4,
+       0.8777166632509605,
+       "R"
+      ],
+      [
+       8064,
+       4,
+       0.8777166632509605,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3264,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 1,
+     "first32": 0.625,
+     "first64": 0.65625,
+     "first128": 0.6328125,
+     "late": 0.5729166666666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 1,
+   "seed": 95180202,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "fusion": {
+     "water": 0.5975341796875,
+     "brier": 0.21885510362803035,
+     "cpu": 2.342392963,
+     "bytes": 67689,
+     "births": [
+      [
+       240,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3696,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       5584,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       6976,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4816,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       6784,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3536,
+     "updates": 960,
+     "motion": 4.916199877229309,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 1,
+     "first32": 0.65625,
+     "first64": 0.5625,
+     "first128": 0.609375,
+     "late": 0.5758463541666666
+    },
+    "fast": {
+     "water": 0.591552734375,
+     "brier": 0.22314161215228684,
+     "cpu": 2.4404842099999993,
+     "bytes": 67580,
+     "births": [
+      [
+       240,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3696,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       5584,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       7168,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4816,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       6784,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3344,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 1,
+     "first32": 0.65625,
+     "first64": 0.578125,
+     "first128": 0.5859375,
+     "late": 0.5592447916666666
+    },
+    "flat": {
+     "water": 0.599609375,
+     "brier": 0.21674537992773868,
+     "cpu": 2.074964221000002,
+     "bytes": 67507,
+     "births": [
+      [
+       240,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3696,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       5584,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       7168,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4816,
+       4,
+       0.5880416044649777,
+       "R"
+      ],
+      [
+       6784,
+       4,
+       0.5880416044649777,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3344,
+     "updates": 1152,
+     "motion": 0.0,
+     "born": true,
+     "asleep": false,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 1,
+     "first32": 0.6875,
+     "first64": 0.640625,
+     "first128": 0.6484375,
+     "late": 0.58203125
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 2,
+   "seed": 95180203,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "fast": {
+     "water": 0.5675048828125,
+     "brier": 0.2226723472160499,
+     "cpu": 2.3401912960000004,
+     "bytes": 67143,
+     "births": [
+      [
+       160,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3616,
+       5,
+       0.6337151449523476,
+       "R"
+      ],
+      [
+       5920,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       5152,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3808,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.40625,
+     "first64": 0.546875,
+     "first128": 0.546875,
+     "late": 0.5452473958333334
+    },
+    "flat": {
+     "water": 0.5721435546875,
+     "brier": 0.21852260175347402,
+     "cpu": 2.2573473909999997,
+     "bytes": 67087,
+     "births": [
+      [
+       160,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3616,
+       5,
+       0.6337151449523476,
+       "R"
+      ],
+      [
+       5920,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       5152,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3808,
+     "updates": 768,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.40625,
+     "first64": 0.546875,
+     "first128": 0.5625,
+     "late": 0.5576171875
+    },
+    "fusion": {
+     "water": 0.572021484375,
+     "brier": 0.2187445903433462,
+     "cpu": 2.416099261000003,
+     "bytes": 67177,
+     "births": [
+      [
+       160,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3616,
+       5,
+       0.6337151449523476,
+       "R"
+      ],
+      [
+       5920,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       5152,
+       5,
+       0.6337151449523476,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3808,
+     "updates": 768,
+     "motion": 4.1421317496119725,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 1,
+     "first32": 0.40625,
+     "first64": 0.546875,
+     "first128": 0.578125,
+     "late": 0.5572916666666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 3,
+   "seed": 95180204,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "flat": {
+     "water": 0.6026611328125,
+     "brier": 0.2119817745133041,
+     "cpu": 2.225441713000002,
+     "bytes": 59114,
+     "births": [
+      [
+       144,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5120,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5904,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4736,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5520,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       7728,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 2976,
+     "updates": 1232,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": true,
+     "direct_delay": 2608,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 2,
+     "first32": 0.59375,
+     "first64": 0.53125,
+     "first128": 0.5546875,
+     "late": 0.6028645833333334
+    },
+    "fusion": {
+     "water": 0.6004638671875,
+     "brier": 0.2128106822366343,
+     "cpu": 2.2500582479999984,
+     "bytes": 59075,
+     "births": [
+      [
+       144,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5120,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5712,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4736,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5520,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       7728,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3168,
+     "updates": 1040,
+     "motion": 4.306835268604217,
+     "born": true,
+     "asleep": true,
+     "matched": true,
+     "direct_delay": 2608,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 2,
+     "first32": 0.59375,
+     "first64": 0.53125,
+     "first128": 0.5546875,
+     "late": 0.5960286458333334
+    },
+    "fast": {
+     "water": 0.5985107421875,
+     "brier": 0.2162112670492474,
+     "cpu": 2.357020899000002,
+     "bytes": 64807,
+     "births": [
+      [
+       144,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5120,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       7312,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4736,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       5520,
+       5,
+       0.8239358472693404,
+       "R"
+      ],
+      [
+       7728,
+       5,
+       0.8239358472693404,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 1568,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": true,
+     "direct_delay": 2608,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 2,
+     "first32": 0.59375,
+     "first64": 0.53125,
+     "first128": 0.5546875,
+     "late": 0.5862630208333334
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 4,
+   "seed": 95180205,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "fusion": {
+     "water": 0.59228515625,
+     "brier": 0.2168971279677886,
+     "cpu": 2.2602395590000004,
+     "bytes": 66774,
+     "births": [
+      [
+       144,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.7928635121670522,
+       "R"
+      ],
+      [
+       4464,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4080,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3824,
+     "updates": 384,
+     "motion": 1.4680004952758918,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 0,
+     "first32": 0.5,
+     "first64": 0.515625,
+     "first128": 0.5546875,
+     "late": 0.5699869791666666
+    },
+    "fast": {
+     "water": 0.592041015625,
+     "brier": 0.2175227733765966,
+     "cpu": 2.103064301,
+     "bytes": 66802,
+     "births": [
+      [
+       144,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.7928635121670522,
+       "R"
+      ],
+      [
+       4464,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4080,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3824,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 0,
+     "first32": 0.5,
+     "first64": 0.515625,
+     "first128": 0.5546875,
+     "late": 0.5699869791666666
+    },
+    "flat": {
+     "water": 0.5921630859375,
+     "brier": 0.21721961865565081,
+     "cpu": 2.356534086,
+     "bytes": 66897,
+     "births": [
+      [
+       144,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3984,
+       5,
+       0.7928635121670522,
+       "R"
+      ],
+      [
+       4848,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "wakes": [
+      [
+       4080,
+       5,
+       0.7928635121670522,
+       "R"
+      ]
+     ],
+     "peak_archive": 1,
+     "reads": 3440,
+     "updates": 768,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 1,
+     "after": 0,
+     "first32": 0.5,
+     "first64": 0.515625,
+     "first128": 0.5546875,
+     "late": 0.5699869791666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 5,
+   "seed": 95180206,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "fast": {
+     "water": 0.5882568359375,
+     "brier": 0.21833459744780837,
+     "cpu": 2.357482146999999,
+     "bytes": 67607,
+     "births": [
+      [
+       480,
+       3,
+       0.7265607969029173,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3936,
+       3,
+       0.7265607969029173,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4256,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.625,
+     "first64": 0.5625,
+     "first128": 0.578125,
+     "late": 0.5654296875
+    },
+    "flat": {
+     "water": 0.5882568359375,
+     "brier": 0.21833459744780837,
+     "cpu": 2.2219495849999973,
+     "bytes": 67607,
+     "births": [
+      [
+       480,
+       3,
+       0.7265607969029173,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3936,
+       3,
+       0.7265607969029173,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4256,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.625,
+     "first64": 0.5625,
+     "first128": 0.578125,
+     "late": 0.5654296875
+    },
+    "fusion": {
+     "water": 0.5882568359375,
+     "brier": 0.21833459744780837,
+     "cpu": 2.3257919340000015,
+     "bytes": 67609,
+     "births": [
+      [
+       480,
+       3,
+       0.7265607969029173,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       3936,
+       3,
+       0.7265607969029173,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 4256,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.625,
+     "first64": 0.5625,
+     "first128": 0.578125,
+     "late": 0.5654296875
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 6,
+   "seed": 95180207,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "flat": {
+     "water": 0.5955810546875,
+     "brier": 0.21612252485359273,
+     "cpu": 2.2252804860000026,
+     "bytes": 66525,
+     "births": [
+      [
+       144,
+       4,
+       0.8205912820599005,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4240,
+       4,
+       0.8205912820599005,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3952,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.6875,
+     "first64": 0.640625,
+     "first128": 0.578125,
+     "late": 0.5680338541666666
+    },
+    "fusion": {
+     "water": 0.5955810546875,
+     "brier": 0.21612252485359273,
+     "cpu": 1.759248737,
+     "bytes": 66527,
+     "births": [
+      [
+       144,
+       4,
+       0.8205912820599005,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4240,
+       4,
+       0.8205912820599005,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3952,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.6875,
+     "first64": 0.640625,
+     "first128": 0.578125,
+     "late": 0.5680338541666666
+    },
+    "fast": {
+     "water": 0.5955810546875,
+     "brier": 0.21612252485359273,
+     "cpu": 1.6588179760000017,
+     "bytes": 66525,
+     "births": [
+      [
+       144,
+       4,
+       0.8205912820599005,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       4240,
+       4,
+       0.8205912820599005,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3952,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.6875,
+     "first64": 0.640625,
+     "first128": 0.578125,
+     "late": 0.5680338541666666
+    }
+   }
+  },
+  {
+   "group": "dev",
+   "i": 7,
+   "seed": 95180208,
+   "n": 8192,
+   "task": "transfer",
+   "v": {
+    "fusion": {
+     "water": 0.5933837890625,
+     "brier": 0.21583228845210412,
+     "cpu": 2.3517268550000026,
+     "bytes": 60937,
+     "births": [
+      [
+       208,
+       3,
+       0.7356650887680225,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       5072,
+       3,
+       0.7356650887680225,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3120,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.8125,
+     "first64": 0.59375,
+     "first128": 0.5234375,
+     "late": 0.5706380208333334
+    },
+    "fast": {
+     "water": 0.5933837890625,
+     "brier": 0.21583228845210412,
+     "cpu": 1.9258925689999984,
+     "bytes": 60935,
+     "births": [
+      [
+       208,
+       3,
+       0.7356650887680225,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       5072,
+       3,
+       0.7356650887680225,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3120,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.8125,
+     "first64": 0.59375,
+     "first128": 0.5234375,
+     "late": 0.5706380208333334
+    },
+    "flat": {
+     "water": 0.5933837890625,
+     "brier": 0.21583228845210412,
+     "cpu": 1.8494377290000017,
+     "bytes": 60935,
+     "births": [
+      [
+       208,
+       3,
+       0.7356650887680225,
+       "R"
+      ]
+     ],
+     "sleeps": [
+      [
+       5072,
+       3,
+       0.7356650887680225,
+       "R"
+      ]
+     ],
+     "wakes": [],
+     "peak_archive": 1,
+     "reads": 3120,
+     "updates": 0,
+     "motion": 0.0,
+     "born": true,
+     "asleep": true,
+     "matched": false,
+     "direct_delay": null,
+     "full": false,
+     "latency": null,
+     "premature": 0,
+     "after": 0,
+     "first32": 0.8125,
+     "first64": 0.59375,
+     "first128": 0.5234375,
+     "late": 0.5706380208333334
+    }
+   }
+  }
+ ]
+}

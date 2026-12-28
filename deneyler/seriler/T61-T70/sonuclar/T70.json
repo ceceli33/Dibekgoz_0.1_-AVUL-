@@ -1,0 +1,149 @@
+{
+ "code": "e9891d13e290b4f7a230924912cbcf45fa572615336fb5dc16b2e7950d12ee76",
+ "data": {
+  "accepted": "T28",
+  "checks": {
+   "A_absent": {
+    "pass": true,
+    "value": 0
+   },
+   "A_cpu": {
+    "pass": true,
+    "value": 1.024194479362771
+   },
+   "A_early": {
+    "pass": true,
+    "value": 8
+   },
+   "A_first_constant": {
+    "pass": false,
+    "value": -0.390625
+   },
+   "A_first_fusion": {
+    "pass": false,
+    "value": -1.07421875
+   },
+   "A_first_keep": {
+    "pass": false,
+    "value": -3.41796875
+   },
+   "A_first_strict": {
+    "pass": true,
+    "value": 1.5625
+   },
+   "A_flash": {
+    "pass": true,
+    "value": 0
+   },
+   "A_flash_tail": {
+    "pass": true,
+    "value": 0.03289473684210953
+   },
+   "A_mix": {
+    "pass": true,
+    "value": 7
+   },
+   "A_reverse_fusion": {
+    "pass": true,
+    "value": 6.33544921875
+   },
+   "A_reverse_strict": {
+    "pass": true,
+    "value": 0.0
+   },
+   "A_shortreverse": {
+    "pass": true,
+    "value": 0
+   },
+   "A_shortreverse_tail": {
+    "pass": true,
+    "value": 0.024671052631576595
+   },
+   "A_temporary_pct": {
+    "pass": true,
+    "value": 0.32958984375
+   },
+   "A_vs_constant": {
+    "pass": true,
+    "value": -0.576171875
+   },
+   "B_absent": {
+    "pass": true,
+    "value": 1
+   },
+   "B_cpu": {
+    "pass": true,
+    "value": 1.014142899231081
+   },
+   "B_early": {
+    "pass": true,
+    "value": 8
+   },
+   "B_first_constant": {
+    "pass": false,
+    "value": -0.87890625
+   },
+   "B_first_fusion": {
+    "pass": true,
+    "value": -0.48828125
+   },
+   "B_first_keep": {
+    "pass": false,
+    "value": -2.24609375
+   },
+   "B_first_strict": {
+    "pass": false,
+    "value": 0.1953125
+   },
+   "B_flash": {
+    "pass": true,
+    "value": 1
+   },
+   "B_flash_tail": {
+    "pass": true,
+    "value": -0.05345394736842174
+   },
+   "B_mix": {
+    "pass": true,
+    "value": 8
+   },
+   "B_reverse_fusion": {
+    "pass": true,
+    "value": 7.002766927083333
+   },
+   "B_reverse_strict": {
+    "pass": true,
+    "value": 0.048828125
+   },
+   "B_shortreverse": {
+    "pass": true,
+    "value": 0
+   },
+   "B_shortreverse_tail": {
+    "pass": true,
+    "value": -0.020559210526316374
+   },
+   "B_temporary_pct": {
+    "pass": true,
+    "value": 0.19775390625
+   },
+   "B_vs_constant": {
+    "pass": true,
+    "value": -0.7495117187499999
+   },
+   "prior": {
+    "pass": true,
+    "value": 0.0244140625
+   },
+   "stable": {
+    "pass": true,
+    "value": -0.15869140625
+   }
+  },
+  "passed": 28,
+  "total": 34
+ },
+ "previous": "d91add56d05ed77a60a7134e5d16ca7a727150044e2a49f0e2ef0cc15ac231c5",
+ "stage": 70,
+ "t28_ok": true
+}

@@ -1,0 +1,30 @@
+A 64
+arm total A_return_first128 child child_return unrelated3 A_off A_recall child_64muted child_recall checks cpu_seconds
+net 62.237 55.933 60.217 61.880 50.909 64 64 64 64 5830144 0.049054
+no_parent 59.487 55.933 50.049 50.024 50.885 64 64 0 0 3932160 0.014180
+no_wake 57.709 49.817 60.599 49.927 50.842 64 0 64 0 5833728 0.047734
+collapsed 62.237 55.933 60.217 61.880 50.909 64 64 0 64 5830144 0.013034
+math_all 63.452 55.933 60.217 61.880 60.709 64 64 0 64 9175040 0.017380
+net minus collapsed 0.000 [0.000, 0.000]
+net minus math_all -1.215 [-1.267, -1.163]
+distinct child masks 20
+B 64
+arm total A_return_first128 child child_return unrelated3 A_off A_recall child_64muted child_recall checks cpu_seconds
+net 62.098 56.238 60.367 62.122 49.881 64 64 64 63 5830144 0.049036
+no_parent 59.241 56.238 49.689 49.997 49.817 64 64 0 0 3932160 0.013659
+no_wake 57.592 49.780 60.574 50.125 49.850 64 0 64 0 5830656 0.043489
+collapsed 62.098 56.238 60.367 62.122 49.881 64 64 0 63 5830144 0.012510
+math_all 63.383 56.238 60.367 62.122 60.248 64 64 0 63 9175040 0.017222
+net minus collapsed 0.000 [0.000, 0.000]
+net minus math_all -1.285 [-1.336, -1.235]
+distinct child masks 19
+AB 128
+arm total A_return_first128 child child_return unrelated3 A_off A_recall child_64muted child_recall checks cpu_seconds
+net 62.167 56.085 60.292 62.001 50.395 128 128 128 127 11660288 0.098090
+no_parent 59.364 56.085 49.869 50.011 50.351 128 128 0 0 7864320 0.027839
+no_wake 57.651 49.799 60.587 50.026 50.346 128 0 128 0 11664384 0.091223
+collapsed 62.167 56.085 60.292 62.001 50.395 128 128 0 127 11660288 0.025544
+math_all 63.417 56.085 60.292 62.001 60.478 128 128 0 127 18350080 0.034602
+net minus collapsed 0.000 [0.000, 0.000]
+net minus math_all -1.250 [-1.287, -1.213]
+distinct child masks 20

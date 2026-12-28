@@ -1,0 +1,18 @@
+{
+ "code": "e9891d13e290b4f7a230924912cbcf45fa572615336fb5dc16b2e7950d12ee76",
+ "data": {
+  "T60": true,
+  "roots": 8,
+  "world": {
+   "exact_never_tail": true,
+   "prefix": 5120,
+   "pulse": 32,
+   "roots": 2,
+   "shared_draws": true,
+   "weak_strength": 0.12
+  }
+ },
+ "previous": "3e0f440fae404e3cdf6dae62d3646aa0b28e1dc353283453f6c144c70295be53",
+ "stage": 61,
+ "t28_ok": true
+}

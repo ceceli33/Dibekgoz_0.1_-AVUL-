@@ -1,0 +1,1929 @@
+{
+ "title": "İlk işaretten ses ve görüntüye",
+ "sections": [
+  "Güven, yön ve ilk işaretler",
+  "Nesne tanıma ve hareket",
+  "İhtiyaca göre yeni bağlantılar",
+  "Eski beceri, uyku ve T40 tekrarı",
+  "T37 ile QHM yedek çağrısı",
+  "İki zıt bilgiyi saklama",
+  "Yanıltıcı işaret ve geçici güven",
+  "Sıkılma, merak ve keşif",
+  "AVUL 0.2 ve kabul sınaması",
+  "Hafıza seçimi, ses ve görüntü"
+ ],
+ "records": [
+  {
+   "n": 1,
+   "title": "Sağ ve sol yanlılığı",
+   "question": "Sağ ile solu aynı kuralla okursak ne olur?",
+   "result": "Yön yanlılığı azaltılınca su oranı %65,59’dan %75,24’e yükseldi. Aynı süre ek eğitim alan eski yöntem %70,82 aldı. Aday iki kıyasta da 7/8 öne geçti. Yapısı sabit eş kopya da %75,13 aldığı için kazancın ne kadarının büyümeden geldiği açık kaldı.",
+   "status": "kabul",
+   "topics": [
+    "güven",
+    "duyu",
+    "denetim"
+   ],
+   "code": "deneyler/5A/t01.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t01",
+   "plan": "deneyler/5A/T01/PLAN.md",
+   "keywords": [
+    "Dibekgöz"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Yeni işareti tanıma",
+   "question": "Yeni bir işareti okumayı öğrenebilir mi?",
+   "result": "Su oranı %54,50’den %60,03’e çıktı. Sekiz öğrenci de gelişti. Seçilmeyen sonuçlar değiştirildiğinde 24.576 seçim aynı kaldı. Basit işaret okuyucusu %60,02 aldı. Gürültüyle eğitilen sekiz kopyanın beşinde gereksiz büyüme görüldü.",
+   "status": "kabul",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "code": "deneyler/5A/t02.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t02",
+   "plan": "deneyler/5A/T02/PLAN.md",
+   "keywords": [
+    "Dibekgöz"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Aynı işi yapan hücreler",
+   "question": "Aynı işi yapan hücreler birleştirilebilir mi?",
+   "result": "Sekiz kopyadaki 23 duyu hücresi 9’a indi. Önceki ve sıkıştırılmış ağ %59,63 aldı. Hedef en az sekiz hücre azaltmaktı. Bir kopyadaki başarısız birleştirme geri alındı. Ayrı sınamada 24.576 kararın ikisi değişti.",
+   "status": "kabul",
+   "topics": [
+    "ağ",
+    "ihtiyaç",
+    "işlem"
+   ],
+   "code": "deneyler/5A/t03.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t03",
+   "plan": "deneyler/5A/T03/PLAN.md",
+   "keywords": [
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "İşaretin tersine dönmesi",
+   "question": "İşaretin anlamı ters dönünce yeni hücre yeterli mi?",
+   "result": "Sekiz kopyadan yalnız biri yararlı ortamda büyüdü. Aday %51,84, T03 %51,82 ve basit yön kuralı %55,72 aldı. Beklenen iki puanlık kazanç yoktu. Ajanın sık seçtiği taraftan daha çok örnek alması ilişkiyi olduğundan güçlü gösterebiliyordu.",
+   "status": "ret",
+   "topics": [
+    "ağ",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t04.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t04",
+   "plan": "deneyler/5A/T04/PLAN.md"
+  },
+  {
+   "n": 5,
+   "title": "Eğitim sonrası doğrulama",
+   "question": "Önce eğitip sonra doğrulamak kararı düzeltir mi?",
+   "result": "Yeni hücre 8/8 doğrulandı. Tahmin hatası azalırken iki seçenek arasındaki sıralama çoğu zaman korunuyordu. Su oranı +0,87 puan ve 5/8 ile sınırlı kaldı. Eski görevde 6,23 puan kaybedildi. Tohum çakışması giderildikten sonra üç gürültü kontrolünde de yeni hücre onayı 0/8 oldu.",
+   "status": "ret",
+   "topics": [
+    "ağ",
+    "duyu",
+    "denetim"
+   ],
+   "code": "deneyler/5A/t05.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t05",
+   "plan": "deneyler/5A/T05/PLAN.md"
+  },
+  {
+   "n": 6,
+   "title": "İki kaynakta ortak geçmiş",
+   "question": "İki kaynak birlikte değişirse ortak geçmiş işe yarar mı?",
+   "result": "Su oranı %51,67’den %57,13’e çıktı. Kazanç +5,46 puan ve 8/8 oldu. Eski görevdeki 0,44 puanlık kayıp sınır içindeydi. Her öğrenci üç bağlantıyı da seçti. Sabit ve büyüyen kopyaların kayıtları birebir aynıydı. Kaynaklar birbirine ters işaret verdiğinde yarar kayboldu.",
+   "status": "kabul",
+   "topics": [
+    "hafıza",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t06.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t06",
+   "plan": "deneyler/5A/T06/PLAN.md"
+  },
+  {
+   "n": 7,
+   "title": "Çelişen kaynaklara ayrı güven",
+   "question": "İki kaynak birbiriyle çelişirse ne yapmalı?",
+   "result": "Kaynakların geçmişlerini ayrı izlemek, ters yönlü veya tek taraflı değişimde %54,08’den %57,86’ya çıkardı. Yuvarlanmamış fark +3,77 puan, üstünlük 8/8. Her zaman ayrı kayıt tutan basit yöntem %57,67 aldı. İki geçmişi öğrenerek karıştırmanın ek yararı küçük kaldı.",
+   "status": "kabul",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "code": "deneyler/5A/t07.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t07",
+   "plan": "deneyler/5A/T07/PLAN.md"
+  },
+  {
+   "n": 8,
+   "title": "Yeni seçeneği deneme",
+   "question": "Farklı bir seçeneği ne zaman denemeli?",
+   "result": "Her 16 seçimde bir deneme hakkının zamanını ayarlayan aday %57,69 aldı. T07 %57,03, rastgele zaman %57,11 aldı. İki kıyasta da 7/8 öndeydi. Zorunlu deneme yapmadan hep en iyi tahminini seçen kural %58,02’ye ulaştı.",
+   "status": "kabul",
+   "topics": [
+    "ihtiyaç",
+    "güven"
+   ],
+   "code": "deneyler/5A/t08.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t08",
+   "plan": "deneyler/5A/T08/PLAN.md"
+  },
+  {
+   "n": 9,
+   "title": "Kısa ve uzun hafıza",
+   "question": "Kısa yanıltmayı uzun değişimden iki farklı hafıza süresi ayırır mı?",
+   "result": "İlk 32 adımda oran %51,66’dan %51,22’ye indi. Aday 2/8 öne geçti. Hedef +1 puan ve 6/8 idi. İlk sekiz adım iki durumda da aynı kanıtı sunduğundan erken karar vermek zordu.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t09.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t09",
+   "plan": "deneyler/5A/T09/PLAN.md"
+  },
+  {
+   "n": 10,
+   "title": "Geçici izden sonra tanıma",
+   "question": "Geçici geçmiş silinince kaynak işareti hatırlanıyor mu?",
+   "result": "Her kaynağa özgü bir işaretle oran %56,04’ten %57,97’ye çıktı. Sekiz öğrenci de gelişti ama +1,929 puan, +2 eşiğini geçmedi. İki basit sıklık hesabı %58,40 aldı. Sekiz adımlık yanıltmada aday yaklaşık 6 puan kaybetti.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "duyu"
+   ],
+   "code": "deneyler/5A/t10.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t10",
+   "plan": "deneyler/5A/T10/PLAN.md"
+  },
+  {
+   "n": 11,
+   "title": "Kaynağa özgü katsayı",
+   "question": "Kaynak başına tek bir katsayı yeterli mi?",
+   "result": "Temiz sınamada %56,75’ten %59,32’ye çıkıldı. Fark +2,57 puan ve 8/8. Yanıltmalı bölümün toplamı iyileşse de bozuk sekiz adımın içinde 10,13 puan kaybedildi. Sekiz adresin tamamı kullanıldığından sabit ve büyüyen sürümlerin kayıtları aynıydı.",
+   "status": "kabul",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "code": "deneyler/5A/t11.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t11",
+   "plan": "deneyler/5A/T11/PLAN.md"
+  },
+  {
+   "n": 12,
+   "title": "Geçici düzeltme",
+   "question": "Eski yönü silmeden geçici düzeltme yapılabilir mi?",
+   "result": "Uzun tersliğin son 16 adımında +12,77 puan ve 8/8, kısa yanıltmada +6,47 puan kazandı. Temizde 1,52, işaret normale dönünce 2,61 puan kayıp planın sınırları içindeydi. Basit çoğunluk kuralı uzun terslikte daha başarılıydı.",
+   "status": "kabul",
+   "topics": [
+    "hafıza",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t12.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t12",
+   "plan": "deneyler/5A/T12/PLAN.md"
+  },
+  {
+   "n": 13,
+   "title": "Bozuk görüntü",
+   "question": "Bozulmuş görüntüden kaynak tanınabilir mi?",
+   "result": "Kaynağın 16 bitlik görüntüsünde %6 bozulma varken +2,54 puan ve 8/8 görüldü. Hedef +4 puandı. Görüntü bütünüyle rastgele olunca aday %50,99’da kaldı. Önceki sürüm kalan işaretlerle %58,08 aldı.",
+   "status": "ret",
+   "topics": [
+    "duyu",
+    "güven"
+   ],
+   "code": "deneyler/5A/t13.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t13",
+   "plan": "deneyler/5A/T13/PLAN.md"
+  },
+  {
+   "n": 14,
+   "title": "Yeni hücrenin yararı",
+   "question": "Yeni gözlemlerde faydası doğrulanan hücreler tutulabilir mi?",
+   "result": "67 adaydan 58’i kaldı. %6 bozulmada +1,73 puan ve 8/8, anlamsız görüntüde yalnız 0,20 puan kayıp görüldü. Karıştırılmış kayıtlarda hiçbir hücre kalmadı. Tam hücre havuzu geri yüklenebildi. Sabit ve budamasız yöntemler az farkla öndeydi.",
+   "status": "kabul",
+   "topics": [
+    "ağ",
+    "duyu"
+   ],
+   "code": "deneyler/5A/t14.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t14",
+   "plan": "deneyler/5A/T14/PLAN.md"
+  },
+  {
+   "n": 15,
+   "title": "Benzer görünüş ve ters davranış",
+   "question": "Benzer görünen ama ters davranan kaynağa daha az güvenmeli mi?",
+   "result": "Yakın görünümlü ters örneklerde +18,25, karışık örneklerde +4,40 puan kazandı. Temiz kayıp 1,16 puanla sınır içindeydi. Ek kontrolde görüntü aynı ölçüde değişip doğru yön korunduğunda oran %59,50’den %49,44’e düştü. Ajan görüntü farkını terslik işareti gibi kullanabiliyordu.",
+   "status": "kabul",
+   "topics": [
+    "güven",
+    "duyu"
+   ],
+   "code": "deneyler/5A/t15.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t15",
+   "plan": "deneyler/5A/T15/PLAN.md"
+  },
+  {
+   "n": 16,
+   "title": "Konum değişiminde güven",
+   "question": "Kaynağın yeri değişirse güveni nereye bağlamalı?",
+   "result": "Hareketli tek ters durumda görüntüye bağlı geçmiş %57,50, sağ ve sola bağlı geçmiş %53,52 aldı. Fark +3,98 puan ve 8/8. Yakın ama doğru örnekte T15’e göre +8,89 puan kazandı. İki ters işarette 3,58 puan kayıp izin verilen 5 puanın içinde kaldı.",
+   "status": "kabul",
+   "topics": [
+    "duyu",
+    "güven"
+   ],
+   "code": "deneyler/5A/t16.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t16",
+   "plan": "deneyler/5A/T16/PLAN.md"
+  },
+  {
+   "n": 17,
+   "title": "İkinci kaynak ailesi",
+   "question": "İkinci bir kaynak ailesi öğrenilebilir mi?",
+   "result": "128 adaydan 9 birleşme ve eleme sonrasında 62 ek hücre kaldı. Kazanç +0,952 puan ve 5/8 oldu. Hedef +1 ve 7/8 idi. Ayrı bir kontroldeki 94 birleşmenin ikisi zıt yönleri birleştirdi. Bu kontrol ana dokuz birleşmeden ayrı yapıldı. İlk özetteki +0,96 değeri, ölçüm satırlarından iki ondalığa yuvarlandığında +0,95 oluyor. Karar değişmedi.",
+   "status": "ret",
+   "topics": [
+    "duyu",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t17.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t17",
+   "plan": "deneyler/5A/T17/PLAN.md"
+  },
+  {
+   "n": 18,
+   "title": "Yeni eşleşmeye güven",
+   "question": "Yeni eşleşmeye hemen güvenip sonra düzeltmek yeterli mi?",
+   "result": "Sabit yönde +1,76 puan ve 8/8 kazanç vardı. İki işaret birden terslenince 3,92 puan kaybedildi. Sınır 3 puandı ve ilk öğrenci de geriledi.",
+   "status": "ret",
+   "topics": [
+    "güven",
+    "duyu"
+   ],
+   "code": "deneyler/5A/t18.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t18",
+   "plan": "deneyler/5A/T18/PLAN.md"
+  },
+  {
+   "n": 19,
+   "title": "Hareket eden kaynağın belleği",
+   "question": "Hareket eden yeni kaynakların geçmişleri ayrı tutulabilir mi?",
+   "result": "Üç koşulun ortalaması %53,03’ten %55,99’a yükseldi. +2,96 puan ve 8/8. Sekiz öğrencide 128 öneriden 12 birleşme ve 54 eleme sonunda 62 yeni hücre kaldı. Sabit yapıya fark +0,39 puandı. Aynı yeni hücrelerle basit yerel okuma %56,51 aldı. Rastgele sonuç kontrolünde bir gereksiz hücre kaldı.",
+   "status": "kabul",
+   "topics": [
+    "duyu",
+    "hafıza",
+    "işlem"
+   ],
+   "code": "deneyler/5A/t19.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t19",
+   "plan": "deneyler/5A/T19/PLAN.md",
+   "keywords": [
+    "Dibekgöz",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Kaynaklar arası aktarım",
+   "question": "Diğer kaynakların bilgisini de hesaba katmak işe yarar mı?",
+   "result": "T19 %56,38, aday %56,59 aldı. +0,21 puan ve 4/8, gereken +1 ve 7/8’e yetmedi. İlk öğrenci de geriledi. Ek hız sınavında T19, iki adımda bir harekette T16’yı 3,61 puan geçti. Hareketsiz durumda 1,01 puan gerideydi.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "bağlam",
+    "işlem",
+    "denetim"
+   ],
+   "code": "deneyler/5A/t20.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t20",
+   "plan": "deneyler/5A/T20/PLAN.md",
+   "keywords": [
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 21,
+   "title": "İlk gözlemlerin ağırlığı",
+   "question": "İlk birkaç sonuca ne kadar güvenmeli?",
+   "result": "Aday yerel ve ortak geçmişin ağırlığını öğrendi. Üç yeni durumda %56,972, T19 %56,340 ve yerel Bayes yöntemi %56,893 aldı. Aday T19’u 8/8 geçti ama +0,632 puan ve ilk sekiz adımda +0,206 puan hedeflenen +2’nin altında kaldı. Ayrı sınamada aynı üç koşulda aday %57,624, T19 %57,233 aldı.",
+   "status": "ret",
+   "topics": [
+    "güven",
+    "duyu"
+   ],
+   "code": "deneyler/5A/t21.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t21",
+   "plan": "deneyler/5A/T21/PLAN.md"
+  },
+  {
+   "n": 22,
+   "title": "Unutma hızı",
+   "question": "Eski bilgi ne hızla unutulmalı?",
+   "result": "Hızlı ve yavaş unutmayı karıştıran aday %55,688, T19 %55,377, tek hız kullanan yöntem %55,530 aldı. Kesintisiz akışta T19’a +2,31 puan kazandırdı. Dört koşulda +0,311 puan ve 6/8 yetersizdi. İlk denemedeki sayısal taşma giderildi ve sonuç okunmadan yeni sınama tohumları belirlendi.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "güven"
+   ],
+   "code": "deneyler/5A/t22.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t22",
+   "plan": "deneyler/5A/T22/PLAN.md"
+  },
+  {
+   "n": 23,
+   "title": "Değişim işareti",
+   "question": "Gerçek değişim fark edilince geçici bir tahmin açılmalı mı?",
+   "result": "Değişen üç durumda aday %55,553, T19 %54,452, yakın geçmişi öne çıkaran basit yöntem %55,783 aldı. İlk sekiz adımda +2,487 puana karşılık sabit düzende 1,497 ve kısa yanıltmada 0,586 puan kaybedildi. Her iki kayıp da 0,5 puan sınırını aştı.",
+   "status": "ret",
+   "topics": [
+    "güven",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t23.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t23",
+   "plan": "deneyler/5A/T23/PLAN.md"
+  },
+  {
+   "n": 24,
+   "title": "Keşif zamanlaması",
+   "question": "Hangi anda keşif yapılmalı?",
+   "result": "Her yönteme 1.536 adımda 96 deneme hakkı verildi. Aday %55,587, aynı okumayla eski takvim %55,575, belirsiz seçeneğe pay veren UCB %55,679 aldı. Zamanlamanın katkısı +0,012 puan ve 4/8. Ayrı sınamada aday %55,776 ile UCB’nin %55,617 sonucunu geçti. Ana ölçüt sağlanmadı.",
+   "status": "ret",
+   "topics": [
+    "ihtiyaç",
+    "güven"
+   ],
+   "code": "deneyler/5A/t24.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t24",
+   "plan": "deneyler/5A/T24/PLAN.md"
+  },
+  {
+   "n": 25,
+   "title": "Yeni nöron",
+   "question": "Yeni nöron eklemek seçimi iyileştiriyor mu?",
+   "result": "Üç ek işaret tanıtıldı. Sekiz öğrencide toplam 26 yeni sinir birimi giriş ve çıkış ağırlıklarını öğrendi. Aday %62,419, T19 %55,196, yeni birimler çıkarılınca %55,536 aldı. Baştan aynı sayıda birimle kurulan rakip %62,691 ile 8/8 öne geçti. Yeni birimlerin katkısı var. Onları sonradan eklemenin avantajı gösterilemedi.",
+   "status": "ret",
+   "topics": [
+    "ağ",
+    "ihtiyaç"
+   ],
+   "code": "deneyler/5A/t25.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t25",
+   "plan": "deneyler/5A/T25/PLAN.md"
+  },
+  {
+   "n": 26,
+   "title": "İki ipucunun birlikteliği",
+   "question": "Hangi iki işaret birlikte işe yarıyor?",
+   "result": "Altı olası çift arasından yararlı olanı 8/8 buldu. Aday %62,924 / %62,271, önceki sürüm %55,127 / %55,444 aldı. Öğrenilen çifti çıkarmak 7,828 / 7,065 puan kaybettirdi. Tam polinoma +0,150 / +0,027 puanla yakındı ve yeni bölümde 13 yerine 7 katsayı kullandı. Bu ikinci kabul koşulunu sağladı. Ayrı budama kontrolünde hata sınırı 5/8’de korundu. İpuçlarının yerleri kayınca başarı %63,37’den %50,89’a düştü.",
+   "status": "kabul",
+   "topics": [
+    "ağ",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t26.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t26",
+   "plan": "deneyler/5A/T26/PLAN.md"
+  },
+  {
+   "n": 27,
+   "title": "Kural değişimi ve dönüş",
+   "question": "İpucu değişince yeni kural ekleyip eskisine dönebilir mi?",
+   "result": "T26’ya göre +2,069 / +2,081 puan kazandı. Altı çifti hazır tutan sabit rakibin 1,642 / 1,782 puan gerisinde kaldı. Rastgele sonuçlarla eğitimde 5/8 başlangıçta toplam altı gereksiz kalıcı bağ eklendi. İzin verilen en fazla bir başlangıçtı.",
+   "status": "ret",
+   "topics": [
+    "bağlam",
+    "hafıza"
+   ],
+   "code": "deneyler/5A/t27.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t27",
+   "plan": "deneyler/5A/T27/PLAN.md"
+  },
+  {
+   "n": 28,
+   "title": "İhtiyaca göre yeni bağ",
+   "question": "Az sayıda yeni bağla değişime ayak uydurabilir mi?",
+   "result": "Ortak altı katsayıyı korudu. Her öğrenci T26’dan gelen çifte bir kalıcı çift ekledi. Aday %61,670 / %61,420, T26 %57,758 / %57,849 aldı. İki sınamada da 8/8 öne geçti. En güçlü sabit rakip %61,462 / %61,230 aldı. Rakibin altı çiftine karşı etkin ve geçici çift ortalaması 2,391 / 2,377 oldu. Böylece daha az bağlantıyla yakın başarı koşulu geçti. 24 kontrol akışında gereksiz kalıcı bağlantı görülmedi. Rastgele ödülde geçici çift ortalama 339/2.048 adımda kullanıldı.  Yöntem notu. Ters işaretli ikincil sınama planda 1.024, uygulamada 2.048 adımdı. Ana değişim sınaması ikisinde de 2.048 adımdı. T27 eski ilişkiye dönüşü sonuçtan sonra, T28 karar öncesinde ölçtü. T28’in 8/8 eski ilişkiye dönüş ölçümü ilk 64 adımı dışarıda bırakır.",
+   "status": "kabul",
+   "topics": [
+    "ağ",
+    "ihtiyaç",
+    "işlem",
+    "hafıza"
+   ],
+   "code": "deneyler/5A/t28.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t28",
+   "plan": "deneyler/5A/T28/PLAN.md",
+   "keywords": [
+    "Dibekgöz",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 29,
+   "title": "Tek ipucunun yeterliliği",
+   "question": "Tek bir ipucu yeterliyse bunu anlayabilir mi?",
+   "result": "Tek işaretli sınamada T28’e göre +11,194 / +10,510 puan kazandı. Karma sınamada +3,284 / +3,918 puan kazandı. Ana sınamada en güçlü rakibin en fazla bir puan gerisinde kalan veya onu geçen öğrenci sayısı 6/8 oldu. En az 7/8 gerekiyordu.",
+   "status": "ret",
+   "topics": [
+    "duyu",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t29.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t29",
+   "plan": "deneyler/5A/T29/PLAN.md"
+  },
+  {
+   "n": 30,
+   "title": "Eski tahmini koruma",
+   "question": "Yeni tahmine yarım pay vermek eski kuralı koruyor mu?",
+   "result": "Karma görevde T28’e göre +4,022 / +3,900 puan kazandı. İki sınamada güçlü rakibe yakınlık koşulunu geçti. Eski görevde ayrı sınamada %60,596 aldı. T28’in %61,755 sonucuna göre 1,160 puan kaybetti. Tek resmî ret nedeni bir puanlık kayıp sınırının aşılmasıydı. Ek denetimde tek ipucunun yeterli olduğu durumda 6/8 gereksiz bağ görüldü.",
+   "status": "ret",
+   "topics": [
+    "bağlam",
+    "hafıza"
+   ],
+   "code": "deneyler/5A/t30.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t30",
+   "plan": "deneyler/5A/T30/PLAN.md"
+  },
+  {
+   "n": 31,
+   "title": "Tek ve çift işareti ayırma",
+   "question": "Tek ipucuyla ipucu çiftini ayıran bir seçim yöntemi yeterli mi?",
+   "result": "Karma görevde T28’e +3,430 / +3,113 puan kazandırdı. Güçlü rakibe ortalama fark yalnız −0,403 / −0,488 puan oldu. Yine de bir puanlık yakınlık koşulunu 6/8 ve 5/8 öğrenci sağladı. Ana sınamada kullanılan bağlantı sayısı da yeterince azalmadı.",
+   "status": "ret",
+   "topics": [
+    "ağ",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t31.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t31",
+   "plan": "deneyler/5A/T31/PLAN.md"
+  },
+  {
+   "n": 32,
+   "title": "Bağlamı seçimden öğrenme",
+   "question": "Bulunduğu koşulu kendi seçimlerinden öğrenebilir mi?",
+   "result": "Koşulu okuyan sürüm, bu bilgiyi kullanmayan eşine karşı ilgili görevde +6,165 / +6,506 puan kazandı. Karma görevde güçlü rakibe iki sınamada da yalnız 5/8 öğrenci yeterince yaklaştı. Ek sınamada işaretin anlamı hızla değişince 3/8 gereksiz bağ görüldü.",
+   "status": "ret",
+   "topics": [
+    "bağlam",
+    "hafıza"
+   ],
+   "code": "deneyler/5A/t32.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t32",
+   "plan": "deneyler/5A/T32/PLAN.md"
+  },
+  {
+   "n": 33,
+   "title": "Anlam değişimi ve yeni bağ",
+   "question": "İşaretin anlamı mı değişti, yeni bir ilişki mi doğdu?",
+   "result": "Güçlü ek ilişkiyi 8/8 buldu. 40 ilgisiz akışta gereksiz kalıcı bağ gözlenmedi. Karma görevde T28’e +4,071 / +4,150 puan kazandırdı. Ana sınamanın tüm koşulları geçti. Ayrı sınamada güçlü rakibe yakınlık 6/8’de kaldı. Zayıf bağı bulamama sonucu 0/8, ayrı bir ek kontrolden geldi.",
+   "status": "ret",
+   "topics": [
+    "güven",
+    "bağlam"
+   ],
+   "code": "deneyler/5A/t33.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t33",
+   "plan": "deneyler/5A/T33/PLAN.md"
+  },
+  {
+   "n": 34,
+   "title": "Zayıf ilişkiye kanıt toplama",
+   "question": "Zayıf bir ilişki için daha uzun kanıt toplamak işe yarar mı?",
+   "result": "İlk 96 gözlemle sınırlı yöntem zayıf bağı 0/8, 192 ve gerekirse 384 gözleme kadar bekleyen yöntem 7/8 buldu. Ana sınamada eski bağlam 1,282 puan geriledi. Karma görevde güçlü rakibe fark −1,666 / −0,812 puandı. Her ikisi de yarım puan sınırını aştı.",
+   "status": "ret",
+   "topics": [
+    "güven",
+    "ağ"
+   ],
+   "code": "deneyler/5A/t34.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t34",
+   "plan": "deneyler/5A/T34/PLAN.md"
+  },
+  {
+   "n": 35,
+   "title": "Eski yolu yeniden açma",
+   "question": "Kullanılmayan bir yolu kaldırıp gerektiğinde geri açabilir mi?",
+   "result": "Sekiz başlangıcın üçünde yol kapandı. Ana deneyde geri dönüş 0/8 oldu. Her biri için en az 4/8 gerekiyordu. Aynı ilişki başka bir yoldan hâlâ karara karışabiliyordu. Ayrı kısa kontrolde tam dönüş 1/8 oldu. İki karma sınamada güçlü rakip koşulu da kaçtı.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "ihtiyaç",
+    "işlem"
+   ],
+   "code": "deneyler/5A/t35.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t35",
+   "plan": "deneyler/5A/T35/PLAN.md",
+   "keywords": [
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 36,
+   "title": "Aynı ilişkiyi gruplama",
+   "question": "Aynı ilişkiyi tek grupta toplamak yeterli mi?",
+   "result": "Yinelenen yollar kaldırıldı. Ana deneyin 8.192 adımında uyuma ve uyanma 0/8 kaldı. Ayrı ikili kontrolde 2/8 tam dönüş vardı. Ana ölçümde eski seçime dönüş 4/8, ayrı ölçümde eski bağlam kaybı 1,538 puandı. İki karma sınamada da güçlü rakip koşulu geçilmedi.",
+   "status": "ret",
+   "topics": [
+    "ağ",
+    "ihtiyaç"
+   ],
+   "code": "deneyler/5A/t36.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t36",
+   "plan": "deneyler/5A/T36/PLAN.md"
+  },
+  {
+   "n": 37,
+   "title": "Bağlantıyı uyutma ve geri çağırma",
+   "question": "Bağın yokluğunun etkisini ölçerek onu güvenle uyutabilir mi?",
+   "result": "İlişkinin katkısı çıkarıldığında tahminin ne kadar bozulacağı ölçüldü. Yeterli kanıtla bütün grup kapatıldı. Aynı kimlik, yol ve ağırlıkla geri dönüş 8/8 oldu. Dönüş ortancası 168 adım. Eski bağlam kaybı 1,086 / 1,782 puandı. Güçlü rakibe fark −1,367 / −1,917 puan oldu. İki ölçüt de iki sınamada kaçtı. Kararda yeni ilişki işlemleri %16,32 azalırken süreç CPU süresi %40,4 arttı.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "işlem"
+   ],
+   "code": "deneyler/5A/t37.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t37",
+   "plan": "deneyler/5A/T37/PLAN.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 38,
+   "title": "Geçici erişim",
+   "question": "Kalıcı dönüşten önce geçici erişim vermek yararlı mı?",
+   "result": "Bağ 8/8 uyudu. Bir öğrencide dönüşten hemen önce geçici erişim açıktı. Bu yüzden tam döngü 7/8 oldu. Ayrı uzun tek ilişki sınamasında ilk erişim ortancası T37’de 68,5 adımdan T38’de 23,5 adıma indi. İki sınamada da eski bağlam, karma görevde güçlü rakip ve güçlü yeni ilişkide yoğun model koşulları geçilmedi.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "güven"
+   ],
+   "code": "deneyler/5A/t38.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t38",
+   "plan": "deneyler/5A/T38/PLAN.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma"
+   ]
+  },
+  {
+   "n": 39,
+   "title": "Aynı bağın iki tahminde kullanımı",
+   "question": "Aynı bağı yerel ve ortak tahminde tek kimlikle kullanabilir mi?",
+   "result": "Güçlü ve zayıf ilişki ayrı eğitimlerde 8/8 bulundu. 40 ilgisiz akışta yanlış kalıcı ekleme görülmedi. Tam dönüş 7/8. Ayrı resmî sınama geçti. Ana sınamada bağlantı sayısı sınır içinde kaldı ama rakibe ortalama fark −0,800 puan, yakınlık 4/8 oldu. Ek uzun denetimde tek ilişkide 3/8 ve ikilide 7/8 tam dönüş görüldü. İkilide ödül kaybı da 1,239 puandı.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "ağ"
+   ],
+   "code": "deneyler/5A/t39.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t39",
+   "plan": "deneyler/5A/T39/PLAN.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma"
+   ]
+  },
+  {
+   "n": 40,
+   "title": "Sabit yöntemle bağımsız tekrar",
+   "question": "Ayarları sabit tutup yeni örneklerle sınayınca sonuç korunuyor mu?",
+   "result": "T28’den başlayıp T39 yöntemini yeniden eğittik. Karma görevde T28’e +3,619 / +3,491 puan kazandırdı. Ana sınamada eski bağlamdaki 1,465 puan kayıp sınırı aştı. Ayrı sınamada güçlü rakibe fark −0,897 puan, yakınlık 4/8 kaldı. Tam geri dönüş 7/8. Bu son tekrar tek başına önceki reddi geri çeviremiyordu. Sayısal koşullar da geçilmedi.",
+   "status": "ret",
+   "topics": [
+    "hafıza",
+    "işlem",
+    "denetim",
+    "ağ"
+   ],
+   "code": "deneyler/5A/t40.py",
+   "data": "deneyler/5A/olcumler.json",
+   "detail": "deneyler/5A/TURLAR.md#t40",
+   "plan": "deneyler/5A/T40/PLAN.md",
+   "keywords": [
+    "Dibekgöz",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 41,
+   "title": "T28 başlangıç kayıtları",
+   "question": "QHM deneyleri için hangi öğrenci kayıtları korundu?",
+   "result": "T28 ile T40 arasındaki sekiz öğrencinin kabul edilmiş kopyaları birebir eşleşti. S01–S10 pilotu bu kopyaları değiştirmedi.",
+   "status": "hazırlık",
+   "topics": [
+    "denetim",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S01",
+   "data": "deneyler/seriler/T41-T50/results/S01.json",
+   "code": "deneyler/seriler/T41-T50/main.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 42,
+   "title": "Seçilmeyen sonucun gizlenmesi",
+   "question": "Yardımcı devre dışıyken öğrenci önceki davranışını koruyor mu?",
+   "result": "Sekiz öğrencinin özgün kararları eşleşti. Öğrenci başına 1.024 adımlık ek denetimde seçenekleri aynalama, kayıttan devam ve seçilmeyen sonucu değiştirme kontrolleri geçti.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S02",
+   "data": "deneyler/seriler/T41-T50/results/S02.json",
+   "code": "deneyler/seriler/T41-T50/main.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 43,
+   "title": "QHM 110 oylaması",
+   "question": "Çoğunluk oyu, basit toplamdan daha iyi seçim yaptırıyor mu?",
+   "result": "Karma görevde su bulma oranı T28 ile %56,93, oylamayla %61,08 ve oylamasız toplamla %61,14 oldu. Oylamanın özel katkısı gösterilemedi.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S03",
+   "data": "deneyler/seriler/T41-T50/results/S03.json",
+   "code": "deneyler/seriler/T41-T50/main.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 44,
+   "title": "Gürültüde gereksiz müdahale",
+   "question": "İki kaynak eşit derecede iyiyse yardımcı ne zaman susmalı?",
+   "result": "İki kaynak da %80 olasılıkla su verirken ortalama kontrolü, puana müdahaleyi %21,68’den sıfıra indirdi. Zayıf ilişkide su oranı %56,67’den %56,32’ye düştü.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S04",
+   "data": "deneyler/seriler/T41-T50/results/S04.json",
+   "code": "deneyler/seriler/T41-T50/main.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "QHM",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 45,
+   "title": "T37 ile bağlantı denetimi",
+   "question": "Uyutma ve geri çağırma mekanizmaları T37 ile uyumlu çalışıyor mu?",
+   "result": "Öğrenci başına 8.192 kararda sekiz referans karşılaştırması geçti. Kayıttan devam, seçimleri aynalama ve görünmeyen sonuç kontrollerinde hata bulunmadı.",
+   "status": "denetim",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S05",
+   "data": "deneyler/seriler/T41-T50/results/S05.json",
+   "code": "deneyler/seriler/T41-T50/hybrid.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM",
+    "Dibekgöz"
+   ]
+  },
+  {
+   "n": 46,
+   "title": "Bağlantının uyuması ve uyanması",
+   "question": "Eski ilişki geri geldiğinde aynı bağlantı geri yüklenebiliyor mu?",
+   "result": "Birleşik yöntem 8 akışın 6’sında doğru uyuma ve geri çağırma döngüsünü tamamladı. İki akışta eski bağ erken uyandı.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S06",
+   "data": "deneyler/seriler/T41-T50/results/S06.json",
+   "code": "deneyler/seriler/T41-T50/hybrid.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM"
+   ]
+  },
+  {
+   "n": 47,
+   "title": "Eski bağdan yeni katmana öğrenme",
+   "question": "Bağlantıyı silmek, açık tutmak ve yedekten çağırmak arasında ne fark var?",
+   "result": "İlk 128 seçimde su oranı silince %55,08, birleşik yöntemde %60,74 ve sürekli açıkken %62,50 oldu. Yeni katmanda 24.976 güncelleme ölçüldü.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S07",
+   "data": "deneyler/seriler/T41-T50/results/S07.json",
+   "code": "deneyler/seriler/T41-T50/hybrid.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 48,
+   "title": "Ters kural ve yanlış çağrı",
+   "question": "Eski ilişki tersine dönerse saklanan bağlantı yeni öğrenmeyi engeller mi?",
+   "result": "Ters dönemde su oranı kaydı silince %63,74, birleşik yöntemde %57,22 oldu. Kuralın hiç dönmediği sekiz akışın altısında gereksiz uyanma görüldü.",
+   "status": "olumsuz",
+   "topics": [
+    "hafıza",
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S08",
+   "data": "deneyler/seriler/T41-T50/results/S08.json",
+   "code": "deneyler/seriler/T41-T50/hybrid.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 49,
+   "title": "Basit rakip ve eski beceriler",
+   "question": "Yeni alt ağ farklı görevlerde ne kadar kullanıldı?",
+   "result": "Yedi görevdeki 56 birleşik akışta yeni katman hiç güncellenmedi. Karma görevde birleşik yöntem T28’i 1,94 puan geçti, sabit rakibin 2,41 puan gerisinde kaldı.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "denetim",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S09",
+   "data": "deneyler/seriler/T41-T50/results/S09.json",
+   "code": "deneyler/seriler/T41-T50/hybrid.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "QHM",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 50,
+   "title": "Hızlı yedek çağrısının kararı",
+   "question": "T37 ve QHM birleşimi T28’in yerini alacak kadar iyi mi?",
+   "result": "Her iki yöntemin başarılı olduğu 12 akışta kalıcı dönüşün ortanca süresi 184 seçimden 32’ye indi. Basit rakibe üstünlük ve sürekli açık yola yakınlık koşulları sağlanmadı, T28 korundu.",
+   "status": "olumsuz",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "işlem",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T41-T50/PLAN.md",
+   "alias": "S10",
+   "data": "deneyler/seriler/T41-T50/results/S10.json",
+   "code": "deneyler/seriler/T41-T50/hybrid.py",
+   "detail": "deneyler/seriler/T41-T50/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 51,
+   "title": "S10 ile T28 arasındaki kayıt zinciri",
+   "question": "İkinci seride hangi deney temel alındı?",
+   "result": "S01–S10 arasındaki on kayıt ve sekiz T28 öğrencisi doğrulandı. Önceki karşılaştırma kolu S10 birleşimiydi, ayrı bir T50 sürüm kabulü bulunmuyor.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T51.json",
+   "code": "deneyler/seriler/T51-T60/zincir.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 52,
+   "title": "QHM 100 işlem yükü",
+   "question": "Gerektiğinde hesaplamak su görevindeki işlem sayısını düşürüyor mu?",
+   "result": "32.768 seçimlik yoğun su deneyinde tahmin çağrısı iki yöntemde de 5.656 oldu. %93,09 azalma yalnızca seyrek sinyal üreten yapay öğretmende görüldü.",
+   "status": "sınırlı",
+   "topics": [
+    "işlem",
+    "ağ",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T52.json",
+   "code": "deneyler/seriler/T51-T60/uyku/run.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "QHM",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 53,
+   "title": "Yanlış uyanma ve doğrulama süresi",
+   "question": "Daha çok yeni gözlem istemek yanlış uyanmayı durdurur mu?",
+   "result": "Tek öğrencide uzun doğrulama iki yanlış açılışı sıfırladı, gerçek dönüşü 64 adımdan 104 adıma geciktirdi. Her iki yöntem yedi ara yüklemede aynı sonuçla devam etti.",
+   "status": "denetim",
+   "topics": [
+    "hafıza",
+    "güven",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T53.json",
+   "code": "deneyler/seriler/T51-T60/red60/test.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 54,
+   "title": "Alt katmanı saklamanın etkisi",
+   "question": "Eski yolla birlikte ondan öğrenen küçük ağı saklamak geri dönüşü hızlandırır mı?",
+   "result": "İlk 128 seçimde ana aday da alt katmanı sıfırlayan yöntem de sekiz akışın yedisinde eski yolu geri getirdi. Bu ölçüde ek kazanç görülmedi.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T54.json",
+   "code": "deneyler/seriler/T51-T60/zincir.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM"
+   ]
+  },
+  {
+   "n": 55,
+   "title": "Kural geri gelmediğinde yanlış alarm",
+   "question": "Kısa ve uzun doğrulama kaç kez gereksiz bağlantı açtı?",
+   "result": "Kuralın dönmediği 8 akıştan 7’sinde hızlı aday toplam 8 yanlış açılış yaptı. Uzun doğrulamada yalnızca bir akışta tek yanlış açılış görüldü.",
+   "status": "bulgu",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T55.json",
+   "code": "deneyler/seriler/T51-T60/zincir.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM"
+   ]
+  },
+  {
+   "n": 56,
+   "title": "Karşıt iki ilişkinin birlikte saklanması",
+   "question": "Ters kuralı öğrendikten sonra ilk bağlantı ve alt ağı korunuyor mu?",
+   "result": "Küçük ağın kaydı 8 öğrencide de birebir geri geldi. Doğru dönemde uyuyup en son ilk kurala dönme koşulunu 6 öğrenci sağladı.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T56.json",
+   "code": "deneyler/seriler/T51-T60/zincir.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM"
+   ]
+  },
+  {
+   "n": 57,
+   "title": "Karma görevde öğrenen alt ağ",
+   "question": "Küçük ağın öğrenmesi su bulmaya ne kadar katkı sağladı?",
+   "result": "Güncelleme sayısı önceki birleşimde sıfırken yeni adayda 11.392 oldu. Su oranı tam adayda %61,57, küçük ağ çıkarılınca %61,50, QHM yardımcısı çıkarılınca %59,79 oldu.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "hafıza",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T57.json",
+   "code": "deneyler/seriler/T51-T60/zincir.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "QHM",
+    "AVUL 0.2",
+    "sinir ağı",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 58,
+   "title": "Önceki becerilerin korunması",
+   "question": "Yeni aday eski ve sabit görevlerde T28’e göre ne kadar kaybetti?",
+   "result": "T28’e göre önceki ilişkilerde 0,04 puan, sabit görevde 0,78 puan artış görüldü. Sonuç yalnız sınanan görevleri kapsıyor.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "bağlam",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T58.json",
+   "code": "deneyler/seriler/T51-T60/zincir.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 59,
+   "title": "İki grupta ters yön ve ilk seçimler",
+   "question": "Yeni aday farklı akışlarda hem ters kuralı hem eski kuralın dönüşünü yönetebiliyor mu?",
+   "result": "Aynı sekiz öğrencinin 16 akışında ters kuralda su oranı önceki birleşime göre 6,47 puan arttı, yanlış açılış görülen akış sayısı 10’dan 3’e indi. Eski kural döndüğünde ilk 128 seçimde 1,95 puan kayıp oluştu.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "bağlam",
+    "güven",
+    "denetim",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T59.json",
+   "code": "deneyler/seriler/T51-T60/zincir.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "QHM",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 60,
+   "title": "İki yönlü yedeğin kararı",
+   "question": "Ters kurala uyum, önceki sürümü değiştirmek için yeterli oldu mu?",
+   "result": "16 koşulun dokuzu geçti. İlk 128 seçimdeki kayıp, yanlış uyanma, karma görev ve CPU süresi sınırları birlikte sağlanamadı, T28 korundu.",
+   "status": "olumsuz",
+   "topics": [
+    "hafıza",
+    "işlem",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T51-T60/PLAN.md",
+   "data": "deneyler/seriler/T51-T60/sonuclar/T60.json",
+   "code": "deneyler/seriler/T51-T60/karar.py",
+   "detail": "deneyler/seriler/T51-T60/SONUC.md",
+   "keywords": [
+    "QHM",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 61,
+   "title": "Geçici yanıltma ortamları",
+   "question": "Kısa işaretin etkisini ölçmek için hangi ortamlar eşleştirildi?",
+   "result": "Sekiz öğrencinin kayıtları doğrulandı. İki başlangıçta 5.120 ortak adım ve 32 adımlık yanıltmadan sonraki bölüm, karşılaştırma ortamıyla birebir eşleşti.",
+   "status": "hazırlık",
+   "topics": [
+    "denetim",
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T61.json",
+   "code": "deneyler/seriler/T61-T70/yaniltma.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 62,
+   "title": "Geçici güvenin yalıtılması",
+   "question": "Geçici öneri kapatıldığında T60 tekrar üretilebiliyor mu?",
+   "result": "Tek öğrenciyle 8.192 seçimde görünmeyen sonuç, yedi ara yükleme ve ayna denetimleri geçti. Yeni etkiler kapatılınca T60 kararları ve sonuçları aynen üretildi.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T62.json",
+   "code": "deneyler/seriler/T61-T70/red70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 63,
+   "title": "Eski öneriye öğrenilen güven",
+   "question": "Gerçek dönüşte güveni öğrenmek sabit güveni geçiyor mu?",
+   "result": "İlk 128 seçimde su oranı T60 ile %57,52, öğrenilen güvenle %58,40, sabit güvenle %59,08 oldu. Öğrenilen güven T60’ı geçti, sabit güveni geçemedi.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T63.json",
+   "code": "deneyler/seriler/T61-T70/zincir70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM"
+   ]
+  },
+  {
+   "n": 64,
+   "title": "Kural yokken eski öneriyi susturma",
+   "question": "Geçici önerinin gereksiz yere tercihi değiştirmesi azaldı mı?",
+   "result": "Kural dönmediğinde keşif öncesi tercih değişikliği sabit güvende 366, öğrenilen güvende 94 oldu. İki yöntemde de kalıcı açılış olmadı.",
+   "status": "bulgu",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T64.json",
+   "code": "deneyler/seriler/T61-T70/zincir70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 65,
+   "title": "Kısa bir yanıltmanın kalıcı etkisi",
+   "question": "Kural yalnız 32 adımlığına geri gelirse öneri ne kadar etkili kalıyor?",
+   "result": "Sahte dönüş bittikten sonraki 128 adımda tercih değişikliği sabit güvende 48, öğrenilen güvende 23 oldu. Bu sayılar kaybedilen su miktarını göstermiyor.",
+   "status": "bulgu",
+   "topics": [
+    "güven",
+    "bağlam",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T65.json",
+   "code": "deneyler/seriler/T61-T70/zincir70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 66,
+   "title": "Ters ve zayıf kuralın ayırt edilmesi",
+   "question": "Öğrenilen güven güçlü ters ilişkiyi ve zayıf dönüşü yönetebiliyor mu?",
+   "result": "Ters kuralda su oranı öğrenilen güvenle %64,445, T60 ile %64,437 oldu. Zayıf dönüşte öğrenilen güven %58,68, sabit güven %58,81 sağladı.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T66.json",
+   "code": "deneyler/seriler/T61-T70/zincir70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 67,
+   "title": "Eski görevlerde güvenin bedeli",
+   "question": "Geçici güven eklenince eski görevlerde su bulma oranı değişti mi?",
+   "result": "T28’e kıyasla önceki ilişkilerde 0,02 puan artış, sabit görevde 0,16 puan düşüş ölçüldü. İki görev de belirlenen bir puanlık kayıp sınırı içinde kaldı.",
+   "status": "bulgu",
+   "topics": [
+    "güven",
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T67.json",
+   "code": "deneyler/seriler/T61-T70/zincir70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 68,
+   "title": "Eski güven izini silme",
+   "question": "Kural iki kez yön değiştirince geçmiş güveni saklamak gerekli mi?",
+   "result": "Dört yöntemin her biri 8 akışın tamamında ilk ilişkiyi kalıcı olarak geri getirdi. Bu deneyde önceki güven izini silmek belirgin bir kayıp yaratmadı.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "hafıza",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T68.json",
+   "code": "deneyler/seriler/T61-T70/zincir70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "QHM"
+   ]
+  },
+  {
+   "n": 69,
+   "title": "Yeni akışlarda geçici güven",
+   "question": "Güveni öğrenmek gereksiz müdahaleyi azaltırken doğru dönüşü hızlandırıyor mu?",
+   "result": "16 akışta kural yokken tercih değişikliği sabit güvenle 759, öğrenilen güvenle 216 oldu. Gerçek dönüşte ilk 128 seçimde su oranı öğrenilen güvenle %60,40, sabit güvenle %61,04 oldu.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T69.json",
+   "code": "deneyler/seriler/T61-T70/zincir70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 70,
+   "title": "Güven öğrenmesinin kararı",
+   "question": "Geçici güven T60’ın erken dönüş sorununu çözdü mü?",
+   "result": "34 koşulun 28’i geçti. Karşılanamayan altı koşul da dönüşün ilk 128 seçimiyle ilgiliydi, T28 korundu.",
+   "status": "olumsuz",
+   "topics": [
+    "güven",
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T61-T70/PLAN70.md",
+   "data": "deneyler/seriler/T61-T70/sonuclar/T70.json",
+   "code": "deneyler/seriler/T61-T70/karar70.py",
+   "detail": "deneyler/seriler/T61-T70/SONUC.md",
+   "keywords": [
+    "QHM"
+   ]
+  },
+  {
+   "n": 71,
+   "title": "T70 sonuçları ve T28 yedeği",
+   "question": "Keşif deneyleri aynı sekiz başlangıçtan mı yürüyor?",
+   "result": "T70’in 34 koşuldan 28’ini sağladığı doğrulandı. Sekiz T28 başlangıcı seri boyunca değişmedi.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T71.json",
+   "code": "deneyler/seriler/T71-T80/chain80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md"
+  },
+  {
+   "n": 72,
+   "title": "Sıkılma, merak ve güvenin sönümü",
+   "question": "Birbirine bağlı altı sinyal ne kadar sürede dengeye dönüyor?",
+   "result": "192 uç denemenin tümünde altı sinyal en geç 44 adımda hedefe 0,01 veya daha az uzaklığa geldi. 178 denemede en az bir sinyal dengeyi aştı.",
+   "status": "bulgu",
+   "topics": [
+    "ihtiyaç",
+    "güven",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T72.json",
+   "code": "deneyler/seriler/T71-T80/m71/loop_audit.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md",
+   "keywords": [
+    "merak",
+    "sıkılma",
+    "sönümleme",
+    "iç sinyaller"
+   ]
+  },
+  {
+   "n": 73,
+   "title": "Tek gözlem ve kayıt denetimi",
+   "question": "Öğrenci yalnız seçtiği sonucu görürken kayıttan aynı şekilde devam ediyor mu?",
+   "result": "Bir öğrencide 8.192 adım, 7 yeniden yükleme ve sağ ile solun değiştirilmesi aynı sonuçları verdi. T70 yolu ayrıca 1.024 adımda birebir tekrarlandı.",
+   "status": "denetim",
+   "topics": [
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T73.json",
+   "code": "deneyler/seriler/T71-T80/chain80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md"
+  },
+  {
+   "n": 74,
+   "title": "Keşif kotasının kaldırılması",
+   "question": "İhtiyaca göre keşif, her 16 adımda bir denemeyi geçiyor mu?",
+   "result": "Sekiz karma akışta su oranı T70’te %62,27 iken yeni düzende %62,94 oldu. Her seferinde en yüksek puanı seçen kol %63,15’e ulaştı.",
+   "status": "sınırlı",
+   "topics": [
+    "ihtiyaç",
+    "güven",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T74.json",
+   "code": "deneyler/seriler/T71-T80/loop80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md",
+   "keywords": [
+    "merak",
+    "sıkılma",
+    "sönümleme",
+    "iç sinyaller"
+   ]
+  },
+  {
+   "n": 75,
+   "title": "Keşif sırasında eski beceriler",
+   "question": "Yeni keşif düzeni eski görevde ve sabit ortamda ne kadar su buldu?",
+   "result": "Eski görevde %62,90, sabit ortamda %64,58 su bulundu. İki sonuç da T70’i geçti ama en yüksek puanı seçen kolun gerisinde kaldı.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "ihtiyaç",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T75.json",
+   "code": "deneyler/seriler/T71-T80/chain80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md"
+  },
+  {
+   "n": 76,
+   "title": "Eşit kaynaklar ve sessiz değişim",
+   "question": "Bir musluk haber verilmeden iyileşince öğrenci ona dönüyor mu?",
+   "result": "Eşit yazı tura kaynaklarında su oranı %50,45 oldu. Musluk iyileştikten sonra seçilen kaynakların ortalama su olasılığı %87,90’a ulaştı.",
+   "status": "bulgu",
+   "topics": [
+    "ihtiyaç",
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T76.json",
+   "code": "deneyler/seriler/T71-T80/chain80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md"
+  },
+  {
+   "n": 77,
+   "title": "Eski kuralın geri gelişi",
+   "question": "Önceden öğrenilen ilişki geri geldiğinde ilk 128 seçim düzeliyor mu?",
+   "result": "İlk 128 seçimde su oranı T70’te %61,62, yeni kolda %63,96 oldu. T79’daki yeni akışlarda fark küçüldü.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "bağlam",
+    "ihtiyaç"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T77.json",
+   "code": "deneyler/seriler/T71-T80/chain80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md"
+  },
+  {
+   "n": 78,
+   "title": "Yanıltıcı işaret ve tersine dönüş",
+   "question": "Kısa süreli bir işaret eski bağlantıyı yanlışlıkla kalıcı olarak uyandırıyor mu?",
+   "result": "Kuralın hiç dönmediği veya yalnız 32 adım göründüğü 16 akışta 5.120. adımdan sonra kalıcı uyanma görülmedi. Tersine dönüşte son bölümün su oranı %64,98 oldu.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T78.json",
+   "code": "deneyler/seriler/T71-T80/chain80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md"
+  },
+  {
+   "n": 79,
+   "title": "Altı iç sinyalin bağımsız katkısı",
+   "question": "Bağlı sinyaller daha basit karar yöntemlerini geçiyor mu?",
+   "result": "16 karma akışta bağlı sürüm %62,31 ile T70’i (%61,54) geçti. Bağları kapalı sürüm %62,44, en yüksek puanı seçen kol %62,61 su buldu.",
+   "status": "sınırlı",
+   "topics": [
+    "ihtiyaç",
+    "güven",
+    "denetim",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T79.json",
+   "code": "deneyler/seriler/T71-T80/plan80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md",
+   "keywords": [
+    "merak",
+    "sıkılma",
+    "sönümleme",
+    "iç sinyaller",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 80,
+   "title": "Keşif düzeninin kabul kararı",
+   "question": "İhtiyaç, sıkılma, merak, odak, güven ve yorgunluğu bağlamak yeterli oldu mu?",
+   "result": "48 koşuldan 29’u geçti. Basit seçeneklere karşı gereken üstünlük sağlanamadı ve T28 korundu.",
+   "status": "olumsuz",
+   "topics": [
+    "ihtiyaç",
+    "güven",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T71-T80/plan_notu.md",
+   "data": "deneyler/seriler/T71-T80/sonuclar/T80.json",
+   "code": "deneyler/seriler/T71-T80/plan80.py",
+   "detail": "deneyler/seriler/T71-T80/SONUC.md",
+   "keywords": [
+    "merak",
+    "sıkılma",
+    "sönümleme",
+    "iç sinyaller"
+   ]
+  },
+  {
+   "n": 81,
+   "title": "AVUL 0.2 başlangıç denetimi",
+   "question": "Birleşik model önceki kararları koruyarak yeni öğrenmeye başlayabiliyor mu?",
+   "result": "Sekiz öğrencinin tamamında T80 uyumu, kesintiden devam, sağ ve solun değişimi, tek gözlem ve ağ güncellemesi kontrolleri geçti. Uyum denemesi öğrenci başına 1.024 adımdı.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T81.json",
+   "code": "deneyler/AVUL02/AVUL02/run90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı",
+    "Dibekgöz"
+   ]
+  },
+  {
+   "n": 82,
+   "title": "Birleşik ağın ilk karma dersi",
+   "question": "Eski ve yeni yollar birlikte çalışırken alt ağlar öğreniyor mu?",
+   "result": "Sekiz öğrenci 16.384 kararda %63,00 su buldu. Alt ağlar 10.832 kez güncellendi, bu sayı tek başına katkılarını ölçmüyor.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T82.json",
+   "code": "deneyler/AVUL02/AVUL02/avul02.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı"
+   ]
+  },
+  {
+   "n": 83,
+   "title": "Uyuyan bağlarla alt ağların dönüşü",
+   "question": "Önceki ilişki geri geldiğinde hangi yapılar yeniden kullanılıyor?",
+   "result": "Sekiz öğrencide toplam 6 bağlantı uyanışı ve 6 alt ağ geri yüklemesi kaydedildi. Dönüşten sonraki ilk 128 seçimde ortalama su oranı %62,99 oldu.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "bağlam"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T83.json",
+   "code": "deneyler/AVUL02/AVUL02/run90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma"
+   ]
+  },
+  {
+   "n": 84,
+   "title": "Değişen kaynağa uyum",
+   "question": "Öğrenci önceki dersin ardından haber verilmeyen değişime uyum sağlıyor mu?",
+   "result": "Öğrenci başına 2.048 seçimde ortalama su oranı %74,85 oldu. Bu oran değişimden önceki ve sonraki bölümleri birlikte kapsıyor.",
+   "status": "bulgu",
+   "topics": [
+    "bağlam",
+    "ihtiyaç",
+    "güven"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T84.json",
+   "code": "deneyler/AVUL02/AVUL02/run90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md"
+  },
+  {
+   "n": 85,
+   "title": "Eski ilişkinin tersine dönmesi",
+   "question": "Daha önce işe yarayan işaret ters anlam kazanınca başarı nasıl değişiyor?",
+   "result": "Değişimden sonraki ilk 128 seçimde su oranı %64,75, son 3.072 seçimin tamamında %66,11 oldu. İlk 128 seçim bu uzun döneme dahil.",
+   "status": "bulgu",
+   "topics": [
+    "bağlam",
+    "hafıza",
+    "ağ"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T85.json",
+   "code": "deneyler/AVUL02/AVUL02/run90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md"
+  },
+  {
+   "n": 86,
+   "title": "Üç ipucunu birlikte okuma",
+   "question": "İki işaretin oluşturduğu bağ üçüncü bir işaretle birlikte kullanılabiliyor mu?",
+   "result": "Derin okuma yoluyla 16.384 seçimde %66,22 su bulundu. Bu aşama eğitimdi, farklı yöntemler T89’da karşılaştırıldı.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "bağlam"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T86.json",
+   "code": "deneyler/AVUL02/AVUL02/avul02.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı"
+   ]
+  },
+  {
+   "n": 87,
+   "title": "Önceki derslerden karma göreve dönüş",
+   "question": "Farklı görevlerden geçen öğrenci yeniden karma göreve dönebiliyor mu?",
+   "result": "Öğrenci başına birikim 24.576 karara ulaştı. Son karma derste %63,24 su bulundu ve sekiz öğrencide toplam 12 alt ağ geri yüklendi.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "bağlam"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T87.json",
+   "code": "deneyler/AVUL02/AVUL02/run90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı"
+   ]
+  },
+  {
+   "n": 88,
+   "title": "Beş karar yöntemi arasından seçim",
+   "question": "Yeni sınamaya hangi okuma yöntemiyle girilmeli?",
+   "result": "Dört geliştirme görevinde beş aday arasından derin okuma 0,65185 puanla seçildi. Puan su oranından tahmin hatası cezası çıkarılarak hesaplandı.",
+   "status": "aday",
+   "topics": [
+    "ağ",
+    "denetim",
+    "güven"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T88.json",
+   "code": "deneyler/AVUL02/AVUL02/plan90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md"
+  },
+  {
+   "n": 89,
+   "title": "AVUL 0.2 ile T28 karşılaştırması",
+   "question": "Seçilen model yeni akışlarda eski öğrenciyi geçiyor mu?",
+   "result": "16 karma akışta su oranı %63,14, T28’de %57,98 oldu. Üçlü görevde derin okuma %66,53’e, iki sinir yolu kapalı karşılaştırma kolu %65,45’e ulaştı. Bu karşılaştırmada okuma biçimi de değiştiği için farkı yalnız sinir yollarına bağlayamayız.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T89.json",
+   "code": "deneyler/AVUL02/AVUL02/run90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı"
+   ]
+  },
+  {
+   "n": 90,
+   "title": "AVUL 0.2 kabulü ve devam kaydı",
+   "question": "Birleşik modelin sekiz öğrencisi sonraki seriye aktarılabilir mi?",
+   "result": "22 koşulun tamamı geçti ve 8 öğrencinin tümü kayıttan devam etti. AVUL 0.2 bu serinin ölçütleriyle kabul edildi, T28 yedekte kaldı.",
+   "status": "kabul",
+   "topics": [
+    "denetim",
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/AVUL02/AVUL02/plan90.py",
+   "data": "deneyler/seriler/T81-T90/sonuclar/T90.json",
+   "code": "deneyler/AVUL02/AVUL02/plan90.py",
+   "detail": "deneyler/seriler/T81-T90/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı"
+   ]
+  },
+  {
+   "n": 91,
+   "title": "İki seçicinin uyum kontrolü",
+   "question": "Ağ sürekli açık tutulursa yeni seçiciler T90 kararlarını koruyor mu?",
+   "result": "Ağı sürekli açık tutunca sekiz öğrencinin her birinde 512 karar boyunca seçimler, ödüller, tahmin hataları ve önceki modelin son durumu birebir eşleşti.",
+   "status": "denetim",
+   "topics": [
+    "işlem",
+    "denetim",
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T91.json",
+   "code": "deneyler/AVUL02/seri100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı",
+    "hipokampüs",
+    "seçici",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 92,
+   "title": "Hafızayı okuma ve ağı uyandırma",
+   "question": "İki seçici karma görevde hangi işlem yollarına başvuruyor?",
+   "result": "İlk 16.384 kararda tablo 12.953 kez okundu, bunların 5.547’sinde ağır ağ da çalıştı. Zamanlamanın faydası T99’da sınandı.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "işlem",
+    "ağ"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T92.json",
+   "code": "deneyler/AVUL02/scheduler100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "AVUL 0.2",
+    "sinir ağı",
+    "hipokampüs",
+    "seçici",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 93,
+   "title": "Göreve göre ağ çağrısı",
+   "question": "Kural değiştiğinde ve üçlü ilişkide ağ aynı sıklıkta mı çalışıyor?",
+   "result": "Her iki görevde 16.384’er karar alındı. Ağ, kural değişiminde 1.367, üçlü ilişkide 5.011 kez çalıştı.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "işlem",
+    "bağlam"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T93.json",
+   "code": "deneyler/AVUL02/seri100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı",
+    "hipokampüs",
+    "seçici",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 94,
+   "title": "Renk, şekil, büyüklük ve ilk sesler",
+   "question": "Öğrenci görsel ve işitsel sinyalleri zor koşullarda ayırabiliyor mu?",
+   "result": "Etiketli eğitimden sonra 1.440 zor görüntüde üç özellik birlikte %98,61, 1.440 zor seste ses türü %82,36 doğru bulundu. Canlı aygıt kullanılmadı.",
+   "status": "bulgu",
+   "topics": [
+    "duyu",
+    "denetim"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T94.json",
+   "code": "deneyler/AVUL02/duyu100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "duyu",
+    "kamera",
+    "mikrofon",
+    "ses",
+    "nesne"
+   ]
+  },
+  {
+   "n": 95,
+   "title": "Ses ve nesne arasındaki gecikme",
+   "question": "Öğrenci sesi hangi eski görüntüyle eşleştireceğini öğreniyor mu?",
+   "result": "Sekiz öğrenci de kendi sabit gecikmesini buldu ve zor seslerden doğru şekli çağırma oranı %83,47 oldu. Ek denemede gecikme her olayda değişince doğru zamanı seçme %24,93’te kaldı.",
+   "status": "sınırlı",
+   "topics": [
+    "duyu",
+    "hafıza",
+    "bağlam"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T95.json",
+   "code": "deneyler/AVUL02/duyu100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "duyu",
+    "kamera",
+    "mikrofon",
+    "ses",
+    "nesne"
+   ]
+  },
+  {
+   "n": 96,
+   "title": "Sanal açlık, doygunluk ve dinlenme",
+   "question": "Öğrenci enerjisine göre ne zaman besin arayacağını öğreniyor mu?",
+   "result": "6.144 adımda 2.644 arama ve 2.248 besin kazanımı kaydedildi. Eğitim sonunda arama olasılığı %15 enerjide %94,97, %85 enerjide %16,47 olarak hesaplandı.",
+   "status": "bulgu",
+   "topics": [
+    "ihtiyaç",
+    "duyu",
+    "güven"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T96.json",
+   "code": "deneyler/AVUL02/duyu100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "merak",
+    "sıkılma",
+    "sönümleme",
+    "iç sinyaller"
+   ]
+  },
+  {
+   "n": 97,
+   "title": "Ses ipucunun nesne seçimine etkisi",
+   "question": "Doğru ses iki şekil arasından seçim yapmaya yardım ediyor mu?",
+   "result": "4.096 zor sahnede doğru seçim sesle %85,79, sessizken %48,97, sesler karıştırılınca %49,51 oldu. Basit eşleme kuralı %86,45’e ulaştı.",
+   "status": "sınırlı",
+   "topics": [
+    "duyu",
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T97.json",
+   "code": "deneyler/AVUL02/seri100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "duyu",
+    "kamera",
+    "mikrofon",
+    "ses",
+    "nesne"
+   ]
+  },
+  {
+   "n": 98,
+   "title": "Eski derslere dönüş ve ilk seçim kaybı",
+   "question": "Yeni bir ders eski ses ve nesne becerisini nasıl etkiliyor?",
+   "result": "Her öğrenci 10.240 ek karar verdi. Seri sonrası aynı 1.536 sahnede geri bildirim almadan ilk seçim başarısı %84,96’dan %49,09’a indi, ses ve şekil eşlemesi ise değişmedi.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "bağlam",
+    "duyu"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T98.json",
+   "code": "deneyler/AVUL02/nerede100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "duyu",
+    "kamera",
+    "mikrofon",
+    "ses",
+    "nesne",
+    "hipokampüs",
+    "seçici"
+   ]
+  },
+  {
+   "n": 99,
+   "title": "İşlem tasarrufunun ödül karşılığı",
+   "question": "Hafızayı ve ağı gerektiğinde kullanmak hangi bedelle işlem süresini azaltıyor?",
+   "result": "Yöntem başına 311.296 kararda iki seçici karar CPU süresini %69,16 azalttı. Ödül oranı %63,71 ile aynı sayıda çağrıyı rastgele sıralayan kolun 0,72 puan üzerinde, sürekli açık ağın 1,53 puan gerisinde kaldı.",
+   "status": "sınırlı",
+   "topics": [
+    "işlem",
+    "hafıza",
+    "ağ",
+    "denetim"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T99.json",
+   "code": "deneyler/AVUL02/seri100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "uyku",
+    "uyutma",
+    "uyandırma",
+    "geri çağırma",
+    "AVUL 0.2",
+    "sinir ağı",
+    "hipokampüs",
+    "seçici",
+    "CPU",
+    "işlem yükü"
+   ]
+  },
+  {
+   "n": 100,
+   "title": "T100 kararı ve T90’ın korunması",
+   "question": "İki seçicili öğrenci T90’ın yerini alabilir mi?",
+   "result": "Sekiz öğrenci de kayıttan devam etti ama 20 koşuldan 11’i geçti. Dokuz karşılaştırmada ödül kaybı 1 puan sınırını aştığı için T100 araştırma sürümü olarak kaldı.",
+   "status": "olumsuz",
+   "topics": [
+    "denetim",
+    "işlem",
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/AVUL02/seri100.py",
+   "data": "deneyler/seriler/T91-T100/sonuclar/T100.json",
+   "code": "deneyler/AVUL02/seri100.py",
+   "detail": "deneyler/seriler/T91-T100/SONUC.md",
+   "keywords": [
+    "AVUL 0.2",
+    "sinir ağı",
+    "hipokampüs",
+    "seçici",
+    "CPU",
+    "işlem yükü"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "e9891d13e290b4f7a230924912cbcf45fa572615336fb5dc16b2e7950d12ee76",
+ "data": {
+  "common_prefix": 5120,
+  "common_s37_exact": true,
+  "decisions_per_trace": 8192,
+  "eight_t28_unchanged": true,
+  "exploration_flips": 512,
+  "guarded_single_outcomes": 8192,
+  "mirror_exact": true,
+  "never": {
+   "after_any": 0,
+   "after_target": 0,
+   "after_target_delays": [],
+   "all_wakes": 0,
+   "early_target": 0
+  },
+  "never_false_activations": 0,
+  "restart_ticks": [
+   117,
+   611,
+   3511,
+   4913,
+   5127,
+   5191,
+   6807
+  ],
+  "restored_state_exact": true,
+  "restored_trace_exact": true,
+  "returnworld": {
+   "after_any": 1,
+   "after_target": 1,
+   "after_target_delays": [
+    96
+   ],
+   "all_wakes": 1,
+   "early_target": 0
+  },
+  "scope": "Single-root integrity test. False wakes are reported, not filtered.",
+  "seed": 126111001,
+  "streamed_inputs": true,
+  "strict_replay": true,
+  "student": 8701
+ },
+ "previous": "3098bb4c6cb4a6385c12947fd452acbb89f853b7b2107678625b5b6323ed30f7",
+ "stage": 62,
+ "t28_ok": true
+}

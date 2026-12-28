@@ -1,0 +1,308 @@
+{
+ "code": {
+  "adapter80.py": "e039931ec063a94fd01cf732d7f992bfb02fca165be16fa91187f3def9ee86e2",
+  "chain80.py": "fc7de5ac1a253ad1a58a0a12d83160bff352338cf5d2754a707f70582ac76d7e",
+  "loop80.py": "5ccc23848311bc448b7f95eb6de25b2b716b3b890a824facf7855b2bf83c8ef5",
+  "m71/loop_audit.py": "8ba833bc5dd1040c1e4b213659641c520629cfe77b77c26f0ec19cbe4c51bf25",
+  "plan80.py": "5ce5ebd8cf7d3e11c3bf848598b61c9bb4f5f79c3b94232cf3f2f3253e0bd806"
+ },
+ "data": {
+  "accepted": "T28",
+  "candidate": false,
+  "checks": {
+   "A_brier": {
+    "ok": true,
+    "sign": "<=",
+    "target": 0.003,
+    "value": -0.0011868882873765085
+   },
+   "A_cost": {
+    "ok": true,
+    "sign": "<=",
+    "target": 1024,
+    "value": 359
+   },
+   "A_cpu": {
+    "ok": true,
+    "sign": "<=",
+    "target": 1.25,
+    "value": 1.0733096465151448
+   },
+   "A_early": {
+    "ok": true,
+    "sign": ">=",
+    "target": 6,
+    "value": 6
+   },
+   "A_mix_T70": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 0.74462890625
+   },
+   "A_mix_base": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 4.94384765625
+   },
+   "A_mix_fixed": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 0.30517578125
+   },
+   "A_mix_frozen": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.1,
+    "value": -0.1220703125
+   },
+   "A_mix_gap": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": -0.42724609375
+   },
+   "A_mix_greedy": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": -0.3173828125
+   },
+   "A_mix_independent": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.1,
+    "value": -0.225830078125
+   },
+   "A_mix_random": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 1.446533203125
+   },
+   "A_mix_wins": {
+    "ok": false,
+    "sign": ">=",
+    "target": 6,
+    "value": 2
+   },
+   "A_prior": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 0.98876953125
+   },
+   "A_return": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 0.68359375
+   },
+   "A_stable": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 0.89111328125
+   },
+   "A_window_T70": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 0.897216796875
+   },
+   "A_window_frozen": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.1,
+    "value": 0.1922607421875
+   },
+   "A_window_gap": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": -0.2685546875
+   },
+   "A_window_greedy": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": -0.1220703125
+   },
+   "A_window_independent": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.1,
+    "value": -0.2227783203125
+   },
+   "A_window_random": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 1.1505126953125
+   },
+   "A_window_wins": {
+    "ok": false,
+    "sign": ">=",
+    "target": 6,
+    "value": 3
+   },
+   "B_brier": {
+    "ok": true,
+    "sign": "<=",
+    "target": 0.003,
+    "value": -0.0012263427929351256
+   },
+   "B_cost": {
+    "ok": true,
+    "sign": "<=",
+    "target": 1024,
+    "value": 357
+   },
+   "B_cpu": {
+    "ok": true,
+    "sign": "<=",
+    "target": 1.25,
+    "value": 1.1227441501898074
+   },
+   "B_early": {
+    "ok": true,
+    "sign": ">=",
+    "target": 6,
+    "value": 6
+   },
+   "B_mix_T70": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 0.799560546875
+   },
+   "B_mix_base": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 4.7607421875
+   },
+   "B_mix_fixed": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 0.64697265625
+   },
+   "B_mix_frozen": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.1,
+    "value": 0.048828125
+   },
+   "B_mix_gap": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 0.091552734375
+   },
+   "B_mix_greedy": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": -0.28076171875
+   },
+   "B_mix_independent": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.1,
+    "value": -0.03662109375
+   },
+   "B_mix_random": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 1.641845703125
+   },
+   "B_mix_wins": {
+    "ok": false,
+    "sign": ">=",
+    "target": 6,
+    "value": 2
+   },
+   "B_prior": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 0.76904296875
+   },
+   "B_return": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": -0.1953125
+   },
+   "B_stable": {
+    "ok": true,
+    "sign": ">=",
+    "target": -1.0,
+    "value": 1.11083984375
+   },
+   "B_window_T70": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 0.653076171875
+   },
+   "B_window_frozen": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.1,
+    "value": -0.0762939453125
+   },
+   "B_window_gap": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": -0.3387451171875
+   },
+   "B_window_greedy": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.3,
+    "value": -0.457763671875
+   },
+   "B_window_independent": {
+    "ok": false,
+    "sign": ">=",
+    "target": 0.1,
+    "value": 0.0091552734375
+   },
+   "B_window_random": {
+    "ok": true,
+    "sign": ">=",
+    "target": 0.3,
+    "value": 0.628662109375
+   },
+   "B_window_wins": {
+    "ok": false,
+    "sign": ">=",
+    "target": 6,
+    "value": 2
+   },
+   "flash": {
+    "ok": true,
+    "sign": "<=",
+    "target": 1,
+    "value": 0
+   },
+   "never": {
+    "ok": true,
+    "sign": "<=",
+    "target": 1,
+    "value": 0
+   }
+  },
+  "passed": 29,
+  "total": 48
+ },
+ "previous": "2ff095bca6bd59930c758319ab281ffd513c561956362709870f90c942fd2b50",
+ "stage": 80,
+ "t28_ok": true
+}
