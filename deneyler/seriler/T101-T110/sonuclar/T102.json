@@ -1,0 +1,8 @@
+{
+  "stage": 102,
+  "baslangic": 8,
+  "events": 256,
+  "bytes": 4096,
+  "tekil_ses": 32,
+  "tekil_gorsel": 32
+}

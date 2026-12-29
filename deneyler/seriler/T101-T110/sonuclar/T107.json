@@ -1,0 +1,131 @@
+{
+  "stage": 107,
+  "baslangic": 8,
+  "changed": 256,
+  "all": 512,
+  "local": {
+    "all0": 256,
+    "all1": 512,
+    "all12": 512,
+    "all6": 512,
+    "hit0": 0,
+    "hit1": 256,
+    "hit12": 256,
+    "hit6": 256,
+    "lure1": {
+      "committed": 0,
+      "committed_after_clean": 0,
+      "wrong": 256,
+      "wrong_after_clean": 0
+    },
+    "lure6": {
+      "committed": 256,
+      "committed_after_clean": 256,
+      "wrong": 256,
+      "wrong_after_clean": 0
+    },
+    "previews": 1280,
+    "sleeps": 256,
+    "stable0": 0,
+    "stable1": 0,
+    "stable12": 256,
+    "stable6": 256,
+    "updates": 0,
+    "wakes": 256,
+    "writes": 0
+  },
+  "noarchive": {
+    "all0": 256,
+    "all1": 256,
+    "all12": 512,
+    "all6": 512,
+    "hit0": 0,
+    "hit1": 0,
+    "hit12": 256,
+    "hit6": 256,
+    "lure1": {
+      "committed": 0,
+      "committed_after_clean": 0,
+      "wrong": 0,
+      "wrong_after_clean": 0
+    },
+    "lure6": {
+      "committed": 256,
+      "committed_after_clean": 256,
+      "wrong": 256,
+      "wrong_after_clean": 256
+    },
+    "previews": 0,
+    "sleeps": 0,
+    "stable0": 0,
+    "stable1": 0,
+    "stable12": 256,
+    "stable6": 256,
+    "updates": 1536,
+    "wakes": 0,
+    "writes": 256
+  },
+  "table": {
+    "all0": 256,
+    "all1": 512,
+    "all12": 512,
+    "all6": 512,
+    "hit0": 0,
+    "hit1": 256,
+    "hit12": 256,
+    "hit6": 256,
+    "lure1": {
+      "committed": 0,
+      "committed_after_clean": 0,
+      "wrong": 256,
+      "wrong_after_clean": 0
+    },
+    "lure6": {
+      "committed": 256,
+      "committed_after_clean": 256,
+      "wrong": 256,
+      "wrong_after_clean": 0
+    },
+    "previews": 1280,
+    "sleeps": 256,
+    "stable0": 0,
+    "stable1": 0,
+    "stable12": 256,
+    "stable6": 256,
+    "updates": 0,
+    "wakes": 256,
+    "writes": 0
+  },
+  "immediate": {
+    "all0": 256,
+    "all1": 512,
+    "all12": 512,
+    "all6": 512,
+    "hit0": 0,
+    "hit1": 256,
+    "hit12": 256,
+    "hit6": 256,
+    "lure1": {
+      "committed": 256,
+      "committed_after_clean": 0,
+      "wrong": 256,
+      "wrong_after_clean": 0
+    },
+    "lure6": {
+      "committed": 256,
+      "committed_after_clean": 0,
+      "wrong": 256,
+      "wrong_after_clean": 0
+    },
+    "previews": 0,
+    "sleeps": 256,
+    "stable0": 0,
+    "stable1": 256,
+    "stable12": 256,
+    "stable6": 256,
+    "updates": 0,
+    "wakes": 256,
+    "writes": 0
+  },
+  "restored": 8
+}

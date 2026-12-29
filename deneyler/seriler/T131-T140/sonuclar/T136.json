@@ -1,0 +1,22 @@
+{
+ "olcum": {
+  "ara_kayit": 60,
+  "degisti": 1,
+  "dizi": 729,
+  "erken": 0,
+  "etkin_destegi_iki_puani_azaltti": true,
+  "iki_rakip_esit_destek": 128,
+  "ilk_128_sonunda": [
+   5,
+   5
+  ],
+  "kesilme_red": 300,
+  "tam_durum_bayt": 300,
+  "tek_bit_red": 300,
+  "ucuncu_rakip_dogru_yuvaya": 10,
+  "ustunlukla_geciste_ek_olay": 2,
+  "yapi_red": 10,
+  "yedekle_donus": 10
+ },
+ "stage": 136
+}

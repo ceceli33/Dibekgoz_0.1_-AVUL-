@@ -1,0 +1,46 @@
+{
+  "stage": 109,
+  "baslangic": 8,
+  "n": 6144,
+  "ok": 8,
+  "klasik": {
+    "mix": {
+      "actions_diff": 0,
+      "n": 2048,
+      "ok": 8,
+      "reward_total": 1194
+    },
+    "returnworld": {
+      "actions_diff": 0,
+      "n": 2048,
+      "ok": 8,
+      "reward_total": 1201
+    },
+    "triple": {
+      "actions_diff": 0,
+      "n": 2048,
+      "ok": 8,
+      "reward_total": 1229
+    }
+  },
+  "cpu_us": {
+    "1": {
+      "full": 330.08050000000003,
+      "light": 265.9045,
+      "all": 406.438
+    },
+    "128": {
+      "full": 16.721546875,
+      "light": 14.10019140625,
+      "all": 18.717671875
+    }
+  },
+  "tablo": {
+    "same": 6144,
+    "n": 6144,
+    "net_hits": 4134,
+    "table_hits": 4134,
+    "param_bytes": 25344,
+    "table_bytes": 704
+  }
+}

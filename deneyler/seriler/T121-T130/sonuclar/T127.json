@@ -1,0 +1,23 @@
+{
+ "stage": 127,
+ "enerji": {
+  "dogru": 294,
+  "n": 480,
+  "kod_eslesme": 0,
+  "eski": 0,
+  "esit": 32,
+  "gecen_kisi": 3,
+  "sinif_gecti": false,
+  "eski_gecti": true
+ },
+ "ogrenen": {
+  "dogru": 325,
+  "n": 480,
+  "kod_eslesme": 0,
+  "eski": 0,
+  "esit": 0,
+  "gecen_kisi": 3,
+  "sinif_gecti": false,
+  "eski_gecti": true
+ }
+}

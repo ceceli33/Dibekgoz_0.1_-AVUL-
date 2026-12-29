@@ -11,7 +11,9 @@ def read(name):
 for block,cmd in [
         ('T41-T50','say.py results'),('T51-T60','karar.py sonuclar'),
         ('T61-T70','karar70.py sonuclar'),('T71-T80','plan80.py sonuclar'),
-        ('T81-T90','dogrula.py'),('T91-T100','dogrula.py')]:
+        ('T81-T90','dogrula.py'),('T91-T100','dogrula.py'),
+        ('T101-T110','dogrula.py'),('T111-T120','dogrula.py'),
+        ('T121-T130','dogrula.py'),('T131-T140','dogrula.py')]:
     folder=HERE/block
     for line in (folder/'SHA256SUMS').read_text().splitlines():
         digest,name=line.split('  ',1)

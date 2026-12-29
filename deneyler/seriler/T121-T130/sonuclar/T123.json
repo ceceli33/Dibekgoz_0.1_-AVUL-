@@ -1,0 +1,37 @@
+{
+ "stage": 123,
+ "filtre": {
+  "alan": 1010,
+  "ara_kayit": 50,
+  "kesik_red": 1010,
+  "bit_red": 1010,
+  "eski_kimlik_red": 70,
+  "geri_alindi": 10,
+  "yeni_oneriyle_tekrar_ogrenildi": 10,
+  "alan_red": 5,
+  "uzun": {
+   "tur": 1024,
+   "tamam": 23,
+   "oneride_red": 984,
+   "onerildi": 40,
+   "vazgecildi": 17
+  }
+ },
+ "sayac": {
+  "alan": 810,
+  "ara_kayit": 50,
+  "kesik_red": 810,
+  "bit_red": 810,
+  "eski_kimlik_red": 70,
+  "geri_alindi": 10,
+  "yeni_oneriyle_tekrar_ogrenildi": 10,
+  "alan_red": 5,
+  "uzun": {
+   "tur": 1024,
+   "tamam": 1024,
+   "oneride_red": 0,
+   "onerildi": 1024,
+   "vazgecildi": 0
+  }
+ }
+}

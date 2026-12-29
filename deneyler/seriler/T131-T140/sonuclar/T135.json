@@ -1,0 +1,79 @@
+{
+ "ayri_baslangic": 16,
+ "olcum": {
+  "iki": {
+   "n": 16384,
+   "esit": 15235,
+   "ham": 15235,
+   "baglamsiz": 15235,
+   "ogrenilmis": 15390,
+   "fark_pp": 0.946044921875,
+   "kazanan": 15
+  },
+  "uc": {
+   "n": 16384,
+   "esit": 12816,
+   "ham": 12816,
+   "baglamsiz": 12816,
+   "ogrenilmis": 15407,
+   "fark_pp": 15.814208984375,
+   "kazanan": 16
+  },
+  "bagimsiz": {
+   "n": 16384,
+   "esit": 16143,
+   "ham": 16143,
+   "baglamsiz": 16143,
+   "ogrenilmis": 16143,
+   "fark_pp": 0.0,
+   "kazanan": 0
+  },
+  "seyrek": {
+   "n": 16384,
+   "esit": 16211,
+   "ham": 16211,
+   "baglamsiz": 16200,
+   "ogrenilmis": 16116,
+   "fark_pp": -0.579833984375,
+   "kazanan": 1
+  },
+  "kismi40": {
+   "n": 16384,
+   "esit": 12801,
+   "ham": 12801,
+   "baglamsiz": 12801,
+   "ogrenilmis": 15394,
+   "fark_pp": 15.826416015625,
+   "kazanan": 16
+  },
+  "kismi10": {
+   "n": 16384,
+   "esit": 12678,
+   "ham": 12678,
+   "baglamsiz": 12759,
+   "ogrenilmis": 14331,
+   "fark_pp": 10.089111328125,
+   "kazanan": 14
+  },
+  "degisim": {
+   "n": 16384,
+   "esit": 12812,
+   "ham": 12812,
+   "baglamsiz": 12812,
+   "ogrenilmis": 15380,
+   "fark_pp": 15.673828125,
+   "kazanan": 16
+  },
+  "dis_sapma": {
+   "n": 16384,
+   "esit": 12804,
+   "ham": 12804,
+   "baglamsiz": 12804,
+   "ogrenilmis": 12804,
+   "fark_pp": 0.0,
+   "kazanan": 0
+  }
+ },
+ "gecti": true,
+ "stage": 135
+}

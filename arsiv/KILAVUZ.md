@@ -15,6 +15,8 @@ T00 kurulumdur. T01–T40 özgün 5A kararlarıdır. T41–T50, T40’tan sonrak
 Depo kökünde Python 3.10 veya üzeri yeterlidir. Arama internete bağlanmaz. Türkçe harflerin yerine temel Latin harfleri de kullanılabilir. Birden çok sözcük verilirse hepsi eşleşmelidir.
 
 ```sh
+python3 -B arsiv/dizin.py T140
+python3 -B arsiv/dizin.py --konu guven --aralik 101 140
 python3 -B arsiv/dizin.py T95
 python3 -B arsiv/dizin.py S10
 python3 -B arsiv/dizin.py eski bag
@@ -31,10 +33,10 @@ Her yüzlük dilimde bir JSON dosyası, her onluk dilimde bir okuma sayfası var
 |---|---|---|
 | T40 | 0001-0100 | 0031-0040.md#t40 |
 | T100 | 0001-0100 | 0091-0100.md#t100 |
-| Gelecekte T101 | 0101-0200 | 0101-0110.md#t101 |
+| T101 | 0101-0200 | 0101-0110.md#t101 |
 | Gelecekte T1000 | 0901-1000 | 0991-1000.md#t1000 |
 
-T101 ve T1000 burada yalnız adres örneğidir.
+T101–T140 ikinci yüzlükte yer alır. T1000 yalnız adres örneğidir.
 
 ## Yeni sonuç geldiğinde
 

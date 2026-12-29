@@ -1,0 +1,777 @@
+{
+ "title": "Duyu izinden anıyı doğrulamaya",
+ "sections": [
+  "AVUL 0.3 ve sesin zaman kayması",
+  "İlk ses, ilk piksel ve ilk karar",
+  "Yeni örnekler ve kendi hatasını arayan ağ",
+  "Güven, geçici bellek ve bağımsız kanıt"
+ ],
+ "records": [
+  {
+   "n": 101,
+   "title": "Eski görev yolu",
+   "question": "Eski kararlar korunuyor mu?",
+   "result": "Sekiz başlangıçta 1.024 seçim aynı kaldı. Eski görev ayrı bir yolda korundu.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T101.json",
+   "code": "deneyler/seriler/T101-T110/kod/koru.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t101",
+   "keywords": [
+    "AVUL 0.3",
+    "CPU"
+   ]
+  },
+  {
+   "n": 102,
+   "title": "İki duyu galerisi",
+   "question": "32 çift ne kadar alan tutuyor?",
+   "result": "Ses ve görüntü izleri sekizer bayt. Her öğrencide iki galeri 512 bayt tuttu. Ağ ve çalışma alanı ayrıca yer kaplıyor.",
+   "status": "bulgu",
+   "topics": [
+    "duyu",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T102.json",
+   "code": "deneyler/seriler/T101-T110/kod/duyu/sense.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t102",
+   "keywords": [
+    "AVUL 0.3",
+    "CPU"
+   ]
+  },
+  {
+   "n": 103,
+   "title": "Sekiz frekans bandı",
+   "question": "Sabit bant ağırlıkları hangi hatayı azaltıyor?",
+   "result": "Beyaz gürültüde doğru eski kabul 620’den 777’ye, yeni seste yanlış kabul 4’ten 13’e çıktı. Her grupta 1.024 ses vardı.",
+   "status": "sınırlı",
+   "topics": [
+    "duyu",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T103.json",
+   "code": "deneyler/seriler/T101-T110/kod/seri.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t103",
+   "keywords": [
+    "AVUL 0.3",
+    "CPU"
+   ]
+  },
+  {
+   "n": 104,
+   "title": "Çift yönlü bağlantı",
+   "question": "Ses ve görüntü birbirini bulabiliyor mu?",
+   "result": "512 yönlü sorgu doğru eşe ulaştı. Karıştırılan bağlarda yalnız 14 doğru kaldı.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "duyu",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T104.json",
+   "code": "deneyler/seriler/T101-T110/kod/uyku/links.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t104",
+   "keywords": [
+    "AVUL 0.3",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 105,
+   "title": "Ek görüntünün değeri",
+   "question": "İkinci gözlemin yararı öğrenilebilir mi?",
+   "result": "Ağın ikinci eğitiminde 16.384 örnek, eşik seçiminde 6.144 ayrı örnek kullanıldı. T90 kopyası 4.096 seçimde 3.667 olumlu sonuç aldı.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "güven",
+    "duyu"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T105.json",
+   "code": "deneyler/seriler/T101-T110/kod/denetim/gate.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t105",
+   "keywords": [
+    "AVUL 0.3",
+    "CPU"
+   ]
+  },
+  {
+   "n": 106,
+   "title": "Üç yanıltıcı tekrar",
+   "question": "Kalıcı yazı için kaç onay gerekiyor?",
+   "result": "Üç yanlış tekrarda hemen yazma 256 yönü de değiştirdi. Altı destek isteyen yöntem hiçbirini değiştirmedi.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T106.json",
+   "code": "deneyler/seriler/T101-T110/kod/donus.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t106",
+   "keywords": [
+    "AVUL 0.3",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 107,
+   "title": "Eski ilişkiyi uyandırma",
+   "question": "Eski çift geri gelince ne olur?",
+   "result": "Tek ipucuyla 256 geçici doğru, altı gözlem sonunda 256 kalıcı doğru. Bir yanıltıcı ipucu 256 geçici hataya da yol açabildi.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T107.json",
+   "code": "deneyler/seriler/T101-T110/kod/uyku/links.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t107",
+   "keywords": [
+    "AVUL 0.3",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 108,
+   "title": "Görüntü isteme kararı",
+   "question": "Daha az görüntüyle doğru karar verilebilir mi?",
+   "result": "4.096 olayda seçici 900 ek görüntüyle 3.915, periyodik yöntem 1.024 ek görüntüyle 3.762 doğru verdi.",
+   "status": "bulgu",
+   "topics": [
+    "duyu",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T108.json",
+   "code": "deneyler/seriler/T101-T110/kod/zihin.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t108",
+   "keywords": [
+    "AVUL 0.3",
+    "CPU"
+   ]
+  },
+  {
+   "n": 109,
+   "title": "İşlem yükü ve tablo karşılaştırması",
+   "question": "Yerel ağ basit tabloyu geçti mi?",
+   "result": "Tekil sorgu ortancası seçicide 330,08 µs, iki duyuda 406,44 µs. Ayrı 6.144 adımda tablo ve ağın kararları aynıydı.",
+   "status": "sınırlı",
+   "topics": [
+    "işlem",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T109.json",
+   "code": "deneyler/seriler/T101-T110/kod/rakip.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t109",
+   "keywords": [
+    "AVUL 0.3",
+    "CPU"
+   ]
+  },
+  {
+   "n": 110,
+   "title": "AVUL 0.3 kararı",
+   "question": "Zaman kayması kabulü etkiledi mi?",
+   "result": "15 ölçütten 14’ü geçti. Sesi 32 örnek kaydırınca 8.192 sorguda doğru sayısı 7.774’ten 7.054’e indi. T90 korundu.",
+   "status": "olumsuz",
+   "topics": [
+    "duyu",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T101-T110/PLAN.md",
+   "data": "deneyler/seriler/T101-T110/sonuclar/T110.json",
+   "code": "deneyler/seriler/T101-T110/dogrula.py",
+   "detail": "deneyler/seriler/T101-T110/SONUC.md#t110",
+   "keywords": [
+    "AVUL 0.3",
+    "CPU"
+   ]
+  },
+  {
+   "n": 111,
+   "title": "Tanıdık ama yanlış eş",
+   "question": "İki tanıdık parça birlikte doğru mu?",
+   "result": "1.024 yanlış çiftin 955’i kabul edildi. T110’un sekiz başlangıcındaki sonuç tekrarlandı.",
+   "status": "denetim",
+   "topics": [
+    "duyu",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T111.json",
+   "code": "deneyler/seriler/T111-T120/kod/donus110.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t111",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 112,
+   "title": "Dörtte bir görüntü sınırı",
+   "question": "Her dört olayda bir bakmak yeterli mi?",
+   "result": "Dokuz akıştan hiçbiri tüm ölçütleri geçmedi. 24 piksel okumak aktarımı azalttı ama her olayda sensöre baktı.",
+   "status": "olumsuz",
+   "topics": [
+    "duyu",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T112.json",
+   "code": "deneyler/seriler/T111-T120/kod/donus110.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t112",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 113,
+   "title": "Bağlarca olay paketi",
+   "question": "Farklı kanallar aynı yoldan taşınabiliyor mu?",
+   "result": "160 eski ses adresi eşleşti. 288 bozuk paket reddedildi. 1.447 parçalama denetimi geçti.",
+   "status": "denetim",
+   "topics": [
+    "duyu",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T113.json",
+   "code": "deneyler/seriler/T111-T120/kod/duyu.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t113",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 114,
+   "title": "Beş duyusal yol",
+   "question": "Tanıdık örnek Türkçe sözcüğe ulaşıyor mu?",
+   "result": "2.000 sunumda 1.997 doğru sözcük, seste üç çekimser yanıt elde edildi.",
+   "status": "bulgu",
+   "topics": [
+    "duyu",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T114.json",
+   "code": "deneyler/seriler/T111-T120/kod/kos.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t114",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 115,
+   "title": "Yeni kişi ve çizim",
+   "question": "Tanıdık başarı yeni örneğe taşındı mı?",
+   "result": "80’er örnekte yeni konuşmacı 35, el yazısı 46 ve yeni web çizimi 4 doğru verdi.",
+   "status": "olumsuz",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T115.json",
+   "code": "deneyler/seriler/T111-T120/kod/kos.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t115",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 116,
+   "title": "Ayrı kimlikte aynı yanlış",
+   "question": "Aynı yanlış ölçüm tekrar edilince ne oluyor?",
+   "result": "Aynı kaynağı yinelemek zarar vermedi. Farklı kimlikle tekrarlanan ortak hata 80 bağın tamamını bozdu.",
+   "status": "olumsuz",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T116.json",
+   "code": "deneyler/seriler/T111-T120/kod/hipokampus.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t116",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 117,
+   "title": "Bağlamlı eylem öğrenimi",
+   "question": "Ağ iki farklı ihtiyacı ayırıyor mu?",
+   "result": "4.000 kararda ağ 3.994, bağlamsız kol 1.997 doğru verdi. Basit ödül tablosu da 3.994 doğruya ulaştı.",
+   "status": "sınırlı",
+   "topics": [
+    "bağlam",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T117.json",
+   "code": "deneyler/seriler/T111-T120/kod/sinir.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t117",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 118,
+   "title": "Çift ve sıra uyuşmazlığı",
+   "question": "Birbirini tutmayan iki işaret reddediliyor mu?",
+   "result": "Uyumsuz 400 çift reddedildi. İki kanal aynı hatayı gösterdiğinde 400 çiftin hepsi kabul edildi.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "duyu"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T118.json",
+   "code": "deneyler/seriler/T111-T120/kod/hat.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t118",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 119,
+   "title": "Kilobayt düzeyinde kayıt",
+   "question": "Kesinti sonrası aynı seçim geri geliyor mu?",
+   "result": "6.909–6.926 baytta 4.000 karar yeniden açılınca eşleşti. Kod ve işlem belleği bu boyuta girmez.",
+   "status": "denetim",
+   "topics": [
+    "hafıza",
+    "işlem",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T119.json",
+   "code": "deneyler/seriler/T111-T120/kod/hat.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t119",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 120,
+   "title": "Ortak hattın ilk kararı",
+   "question": "Dokuz sınamadan hangileri geçti?",
+   "result": "Altısı geçti. Görüntü bütçesi, yeni örnek ve ortak hata açık kaldı. Ek yoklamada güvenilir sonuçla 28/40, ortak sapmada 0/40 düzeltme oldu.",
+   "status": "olumsuz",
+   "topics": [
+    "denetim",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T111-T120/PLAN.md",
+   "data": "deneyler/seriler/T111-T120/sonuclar/T120.json",
+   "code": "deneyler/seriler/T111-T120/dogrula.py",
+   "detail": "deneyler/seriler/T111-T120/SONUC.md#t120",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 121,
+   "title": "Eski kararların tekrarı",
+   "question": "T120 korunuyor mu?",
+   "result": "48 dosya ve 4.000 karar doğrulandı. Ölçüm yeni bir eğitim başarısı sayılmadı.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T121.json",
+   "code": "deneyler/seriler/T121-T130/dogrula.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t121",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 122,
+   "title": "Tekrar sayılan rapor",
+   "question": "Aynı olay ikinci oy alır mı?",
+   "result": "243 dizi sınandı. 720 karşıt tekrar reddedildi. Aynı gözlemli 128 çiftte son durumlar aynı kaldı.",
+   "status": "denetim",
+   "topics": [
+    "güven",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T122.json",
+   "code": "deneyler/seriler/T121-T130/kod/koru.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t122",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 123,
+   "title": "Eski bağın geri alınması",
+   "question": "Rastgele olay kimliği kaydı nasıl etkiledi?",
+   "result": "Sıralı kimlikle 1.024 güncelleme tamamlandı. Rastgele kimlik filtresi dolunca bu sayı 23’e indi.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T123.json",
+   "code": "deneyler/seriler/T121-T130/kod/koru.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t123",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 124,
+   "title": "Beş doğrulamanın sınırı",
+   "question": "Ek doğrulama sağlam bilgi kaybını durdurdu mu?",
+   "result": "6.400 kayıt ve beş koşulun üçünde geçiş. Bağımsız hatada 109 kayıp 20’ye indi. Ortak hata 80 kayba yol açtı.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T124.json",
+   "code": "deneyler/seriler/T121-T130/kod/koru.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t124",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 125,
+   "title": "Tek görsel ölçümün sınırı",
+   "question": "Aynı ses iki farklı eşe aitse hangi bilgi gerekir?",
+   "result": "Yapay çiftlerde tek sorgu ve tekrardan yararlanan görsel okuma ayrı değerlendirildi. Sonuç tekrara bağlıydı.",
+   "status": "bulgu",
+   "topics": [
+    "duyu",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T125.json",
+   "code": "deneyler/seriler/T121-T130/kod/bakis.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t125",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 126,
+   "title": "Görsel tekrar belleği",
+   "question": "Dörtte bir okuma bütçesi değişen akışa dayanıyor mu?",
+   "result": "Tekrar kullanan yöntem ana akışlarda 12/15 ve ayrılmış akışlarda 9/10 geçiş sağladı. Akış bozulunca 0/6 ve 0/4 kaldı.",
+   "status": "olumsuz",
+   "topics": [
+    "duyu",
+    "hafıza",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T126.json",
+   "code": "deneyler/seriler/T121-T130/kod/bakis.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t126",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 127,
+   "title": "Yeni konuşmacı",
+   "question": "Kişi eğitimden çıkarılınca sonuç değişiyor mu?",
+   "result": "Altı ayrı sınamada toplam doğru 294/480’den 325/480’e çıktı. Yalnız üç kişide %70 eşiği sağlandı.",
+   "status": "sınırlı",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T127.json",
+   "code": "deneyler/seriler/T121-T130/kod/genelle.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t127",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 128,
+   "title": "Biçim ve parlaklık",
+   "question": "Aynı kod iki farklı çizime yarıyor mu?",
+   "result": "Biçim kodu web simgelerinde 10/10, parlaklık 1/10 verdi. El yazısında sonuçlar sırasıyla 521/640 ve 534/640 oldu.",
+   "status": "sınırlı",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T128.json",
+   "code": "deneyler/seriler/T121-T130/kod/genelle.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t128",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 129,
+   "title": "Soru seçmek",
+   "question": "Yanlış anı hangi eylemle ayırt edilir?",
+   "result": "Sekiz geliştirme başlangıcında etkin ve sabit sorular, başvuru ve gecikmeli sonuçlar aynı olaylarda karşılaştırıldı.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T129.json",
+   "code": "deneyler/seriler/T121-T130/kod/deney.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t129",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 130,
+   "title": "Ayrı ortamlarda doğrulama",
+   "question": "Yeni tohumlarda sağlam anılar korundu mu?",
+   "result": "16 başlangıçta etkin yöntem beş ortamın ikisini geçti. 160 ikiz denemede aynı ölçüm aynı kararı üretti.",
+   "status": "olumsuz",
+   "topics": [
+    "güven",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T121-T130/PLAN.md",
+   "data": "deneyler/seriler/T121-T130/sonuclar/T130.json",
+   "code": "deneyler/seriler/T121-T130/kod/deney.py",
+   "detail": "deneyler/seriler/T121-T130/SONUC.md#t130",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 131,
+   "title": "T130 denetimi",
+   "question": "Eski karşılaştırmalar tutarlı mı?",
+   "result": "96.000 karşılaştırma doğrulandı. Son kabul T90 olarak kaldı.",
+   "status": "denetim",
+   "topics": [
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T131.json",
+   "code": "deneyler/seriler/T131-T140/dogrula.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t131",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 132,
+   "title": "Öğrenilen güven",
+   "question": "Ağ gördüğü ödülle uyumu öğreniyor mu?",
+   "result": "8.192 eylemde iki hızlı ağ 7.799, birikimli sayaç 7.806 doğru verdi.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T132.json",
+   "code": "deneyler/seriler/T131-T140/kod/guven.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t132",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 133,
+   "title": "Güven tersine döndüğünde",
+   "question": "Ödül de aynı yanlışı desteklerse ne olur?",
+   "result": "Ortak sapmada ödül oranı %99,83 iken 8.192 eylemin yalnız 14’ü gerçekten doğruydu.",
+   "status": "olumsuz",
+   "topics": [
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T133.json",
+   "code": "deneyler/seriler/T131-T140/kod/guven.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t133",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 134,
+   "title": "Birlikte yanılan kaynaklar",
+   "question": "Üçlü kopyanın bağlantıları bulunur mu?",
+   "result": "96/96 gerçek bağ bulundu. Dış sonuç da aynı hataya katılınca 0/96 gerçek bağ ve 17 yanlış bağ bulundu.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "duyu"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T134.json",
+   "code": "deneyler/seriler/T131-T140/kod/ortak.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t134",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 135,
+   "title": "Kopya oyların ağırlığı",
+   "question": "Kopyalara daha az oy vermek yararlı mı?",
+   "result": "Üçlü kopyada 16.384 kararın 12.816 yerine 15.407’si doğru çıktı. Seyrek hata koşulunda 95 doğru kaybedildi.",
+   "status": "bulgu",
+   "topics": [
+    "güven",
+    "duyu"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T135.json",
+   "code": "deneyler/seriler/T131-T140/kod/ortak.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t135",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 136,
+   "title": "Geçici hipokampüs",
+   "question": "İki rakip aday kesintiden sonra korunuyor mu?",
+   "result": "300 baytlık bellekte 729 işaret dizisinde erken yazma olmadı. 60 kesintinin tamamı aynı sonuçla devam etti.",
+   "status": "denetim",
+   "topics": [
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T136.json",
+   "code": "deneyler/seriler/T131-T140/kod/gecici.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t136",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 137,
+   "title": "Uzayan yanlış baskı",
+   "question": "Birden çok turdaki ortak hata anıyı bozar mı?",
+   "result": "Dört turluk ortak hatada 1.024 sabit kaydın 263’ü bozuldu. Ayrı değişim grubunda 882 temiz geçiş görüldü.",
+   "status": "olumsuz",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T137.json",
+   "code": "deneyler/seriler/T131-T140/kod/gecici.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t137",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  },
+  {
+   "n": 138,
+   "title": "Hangi duyuyu yeniden ölçmeli?",
+   "question": "Duyuyu ve denemeyi seçmek yararlı mı?",
+   "result": "Üç geliştirme koşulu geçti. 5.760 ilk adayın 5.228’i doğru çıktı. İki seçim de rastgele yapılınca 4.943 doğru görüldü.",
+   "status": "bulgu",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T138.json",
+   "code": "deneyler/seriler/T131-T140/kod/birlesik.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t138",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 139,
+   "title": "Bileşenleri ayırma",
+   "question": "On bir yöntem aynı akışta ne verdi?",
+   "result": "Dört başlangıçta beş koşulun dördü geçti. Ortak yanıltma 20 sabit adresin 19’unu bozdu.",
+   "status": "sınırlı",
+   "topics": [
+    "denetim",
+    "güven",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T139.json",
+   "code": "deneyler/seriler/T131-T140/kod/akis.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t139",
+   "keywords": [
+    "Bağlarca",
+    "CPU"
+   ]
+  },
+  {
+   "n": 140,
+   "title": "Bağımsız sonuç ve sağlam anı",
+   "question": "Eylem sonucu da yanıltıldığında koruma sürüyor mu?",
+   "result": "Beş koşuldan dördü geçti. Bağımsız geri bildirimle 0/80, ortak yanıltmada 69/80 sabit kayıt bozuldu. Son kabul T90.",
+   "status": "olumsuz",
+   "topics": [
+    "hafıza",
+    "güven",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T131-T140/PLAN.md",
+   "data": "deneyler/seriler/T131-T140/sonuclar/T140.json",
+   "code": "deneyler/seriler/T131-T140/kod/akis.py",
+   "detail": "deneyler/seriler/T131-T140/SONUC.md#t140",
+   "keywords": [
+    "Bağlarca",
+    "hipokampüs"
+   ]
+  }
+ ]
+}

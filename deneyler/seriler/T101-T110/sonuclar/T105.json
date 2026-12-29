@@ -1,0 +1,10 @@
+{
+  "stage": 105,
+  "baslangic": 8,
+  "initial": 12288,
+  "train": 16384,
+  "calibration": 6144,
+  "core": 4096,
+  "reward": 3667,
+  "changed": 72
+}

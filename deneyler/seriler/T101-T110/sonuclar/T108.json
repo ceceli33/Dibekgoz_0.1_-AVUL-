@@ -1,0 +1,153 @@
+{
+  "stage": 108,
+  "baslangic": 8,
+  "fixed": 231,
+  "spoiled": 49,
+  "core_diff": 2,
+  "kol": {
+    "full": {
+      "consult": 20,
+      "extra": 900,
+      "false": 50,
+      "flip": 2,
+      "n": 4096,
+      "ok": 3915,
+      "old": 2048,
+      "seen_hit": 1917,
+      "top": 1931,
+      "wrong": 10
+    },
+    "solo": {
+      "consult": 288,
+      "extra": 0,
+      "false": 97,
+      "flip": 6,
+      "n": 4096,
+      "ok": 3733,
+      "old": 2048,
+      "seen_hit": 1782,
+      "top": 1931,
+      "wrong": 26
+    },
+    "light": {
+      "consult": 0,
+      "extra": 0,
+      "false": 39,
+      "flip": 0,
+      "n": 4096,
+      "ok": 3580,
+      "old": 2048,
+      "seen_hit": 1571,
+      "top": 1931,
+      "wrong": 8
+    },
+    "uniform": {
+      "consult": 0,
+      "extra": 0,
+      "false": 7,
+      "flip": 0,
+      "n": 4096,
+      "ok": 3470,
+      "old": 2048,
+      "seen_hit": 1429,
+      "top": 1921,
+      "wrong": 5
+    },
+    "periodic": {
+      "consult": 215,
+      "extra": 1024,
+      "false": 95,
+      "flip": 6,
+      "n": 4096,
+      "ok": 3762,
+      "old": 2048,
+      "seen_hit": 1809,
+      "top": 1931,
+      "wrong": 18
+    },
+    "all": {
+      "consult": 0,
+      "extra": 4096,
+      "false": 87,
+      "flip": 0,
+      "n": 4096,
+      "ok": 3842,
+      "old": 2048,
+      "seen_hit": 1881,
+      "top": 1931,
+      "wrong": 1
+    },
+    "nocore": {
+      "consult": 0,
+      "extra": 900,
+      "false": 48,
+      "flip": 0,
+      "n": 4096,
+      "ok": 3917,
+      "old": 2048,
+      "seen_hit": 1917,
+      "top": 1931,
+      "wrong": 10
+    },
+    "gain": {
+      "consult": 20,
+      "extra": 900,
+      "false": 51,
+      "flip": 2,
+      "n": 4096,
+      "ok": 3914,
+      "old": 2048,
+      "seen_hit": 1917,
+      "top": 1931,
+      "wrong": 10
+    },
+    "shift": {
+      "consult": 92,
+      "extra": 938,
+      "false": 40,
+      "flip": 6,
+      "n": 4096,
+      "ok": 3565,
+      "old": 2048,
+      "seen_hit": 1557,
+      "top": 1773,
+      "wrong": 19
+    },
+    "wrong_pair": {
+      "consult": 8,
+      "extra": 392,
+      "false": 2016,
+      "flip": 0,
+      "n": 2048,
+      "ok": 32,
+      "old": 0,
+      "seen_hit": 0,
+      "top": 0,
+      "wrong": 0
+    },
+    "shuffled_link": {
+      "consult": 20,
+      "extra": 900,
+      "false": 50,
+      "flip": 2,
+      "n": 4096,
+      "ok": 2299,
+      "old": 2048,
+      "seen_hit": 301,
+      "top": 5,
+      "wrong": 1626
+    },
+    "shuffled_image": {
+      "consult": 20,
+      "extra": 900,
+      "false": 267,
+      "flip": 2,
+      "n": 4096,
+      "ok": 3401,
+      "old": 2048,
+      "seen_hit": 1620,
+      "top": 1931,
+      "wrong": 195
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+ "stage": 114,
+ "ek_zorluk": {
+  "hiz_yuzde_bir": {
+   "cekimser": 80,
+   "dogru": 0,
+   "kabul": 0,
+   "n": 80,
+   "yanlis": 0
+  },
+  "saga_bir": {
+   "cekimser": 80,
+   "dogru": 0,
+   "kabul": 0,
+   "n": 80,
+   "yanlis": 0
+  },
+  "yazi_farkli": {
+   "cekimser": 80,
+   "dogru": 0,
+   "kabul": 0,
+   "n": 80,
+   "yanlis": 0
+  }
+ },
+ "kollar": {
+  "el_yazisi": {
+   "cekimser": 0,
+   "dogru": 400,
+   "kabul": 400,
+   "n": 400,
+   "yanlis": 0
+  },
+  "kamera": {
+   "cekimser": 0,
+   "dogru": 400,
+   "kabul": 400,
+   "n": 400,
+   "yanlis": 0
+  },
+  "metin": {
+   "cekimser": 0,
+   "dogru": 400,
+   "kabul": 400,
+   "n": 400,
+   "yanlis": 0
+  },
+  "ses": {
+   "cekimser": 3,
+   "dogru": 397,
+   "kabul": 397,
+   "n": 400,
+   "yanlis": 0
+  },
+  "web_png": {
+   "cekimser": 0,
+   "dogru": 400,
+   "kabul": 400,
+   "n": 400,
+   "yanlis": 0
+  }
+ },
+ "uygun": true
+}

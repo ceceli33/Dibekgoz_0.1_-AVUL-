@@ -1,0 +1,77 @@
+{
+ "stage": 115,
+ "genelleme": false,
+ "kollar": {
+  "ayni_kisi_enerji": {
+   "cekimser": 0,
+   "dogru": 73,
+   "kabul": 80,
+   "n": 80,
+   "yanlis": 7
+  },
+  "ayni_kisi_kapili": {
+   "cekimser": 80,
+   "dogru": 0,
+   "kabul": 0,
+   "n": 80,
+   "yanlis": 0
+  },
+  "ayni_kisi_zorunlu": {
+   "cekimser": 0,
+   "dogru": 11,
+   "kabul": 80,
+   "n": 80,
+   "yanlis": 69
+  },
+  "yeni_el_yazisi_kapili": {
+   "cekimser": 77,
+   "dogru": 3,
+   "kabul": 3,
+   "n": 80,
+   "yanlis": 0
+  },
+  "yeni_el_yazisi_zorunlu": {
+   "cekimser": 0,
+   "dogru": 46,
+   "kabul": 80,
+   "n": 80,
+   "yanlis": 34
+  },
+  "yeni_kisi_enerji": {
+   "cekimser": 0,
+   "dogru": 35,
+   "kabul": 80,
+   "n": 80,
+   "yanlis": 45
+  },
+  "yeni_kisi_kapili": {
+   "cekimser": 80,
+   "dogru": 0,
+   "kabul": 0,
+   "n": 80,
+   "yanlis": 0
+  },
+  "yeni_kisi_zorunlu": {
+   "cekimser": 0,
+   "dogru": 13,
+   "kabul": 80,
+   "n": 80,
+   "yanlis": 67
+  },
+  "yeni_web_kapili": {
+   "cekimser": 80,
+   "dogru": 0,
+   "kabul": 0,
+   "n": 80,
+   "yanlis": 0
+  },
+  "yeni_web_zorunlu": {
+   "cekimser": 0,
+   "dogru": 4,
+   "kabul": 80,
+   "n": 80,
+   "yanlis": 76
+  }
+ },
+ "yenilik": true
+}

@@ -1,0 +1,149 @@
+{
+ "stage": 125,
+ "dengeli": {
+  "12504100_normal": {
+   "bir_puan": 175,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 591,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 678.5,
+   "gereken_fark": 417,
+   "tek_tavan_asildi": true,
+   "tekrar_tavan_asildi": false
+  },
+  "12504100_arti32": {
+   "bir_puan": 175,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 591,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 678.5,
+   "gereken_fark": 327,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12504100_karisik": {
+   "bir_puan": 175,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 591,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 678.5,
+   "gereken_fark": 320,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12504100_hizali": {
+   "bir_puan": 175,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 591,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 678.5,
+   "gereken_fark": 375,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12511200_normal": {
+   "bir_puan": 150,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 611,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 686.0,
+   "gereken_fark": 426,
+   "tek_tavan_asildi": true,
+   "tekrar_tavan_asildi": false
+  },
+  "12511200_arti32": {
+   "bir_puan": 150,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 611,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 686.0,
+   "gereken_fark": 337,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12511200_karisik": {
+   "bir_puan": 150,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 611,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 686.0,
+   "gereken_fark": 327,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12511200_hizali": {
+   "bir_puan": 150,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 611,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 686.0,
+   "gereken_fark": 378,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12518300_normal": {
+   "bir_puan": 165,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 598,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 680.5,
+   "gereken_fark": 410,
+   "tek_tavan_asildi": true,
+   "tekrar_tavan_asildi": false
+  },
+  "12518300_arti32": {
+   "bir_puan": 165,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 598,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 680.5,
+   "gereken_fark": 313,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12518300_karisik": {
+   "bir_puan": 165,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 598,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 680.5,
+   "gereken_fark": 332,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  },
+  "12518300_hizali": {
+   "bir_puan": 165,
+   "cift": 1024,
+   "hak": 768,
+   "iki_puan": 598,
+   "tek_tavan": 384.0,
+   "tekil": 1024,
+   "tekrar_tavan": 680.5,
+   "gereken_fark": 378,
+   "tek_tavan_asildi": false,
+   "tekrar_tavan_asildi": false
+  }
+ }
+}

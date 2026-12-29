@@ -2,20 +2,35 @@
 
 **Deneyimden öğrenen küçük bir ağ, ne zaman hafızasına bakacağını ve ne zaman daha çok hesap yapacağını öğrenebilir mi?**
 
-Mustafa Akbaş · AVUL 0.2 · 28 Aralık 2026
+Mustafa Akbaş · Son kabul AVUL 0.2 · Araştırma T140 · 29 Aralık 2026
 
 [**Deney numarasına git**](arsiv/README.md)　·　[**Konuya göre bul**](arsiv/konular.md)　·　[**Karara göre bul**](arsiv/kararlar.md)　·　[**Arama kılavuzu**](arsiv/KILAVUZ.md)
 
 | Nerede kaldık? | Kayıt | Karar |
 |---|---|---|
-| Son deney | [T100](arsiv/0001-0100/0091-0100.md#t100) | 11/20 koşul geçti. İki seçici araştırma aşamasında. |
+| Son deney | [T140](arsiv/0101-0200/0131-0140.md#t140) | 4/5 koşul geçti. Ortak yanıltmada sağlam anılar zarar gördü. |
 | Son kabul | [T90 · AVUL 0.2](deneyler/seriler/T81-T90/SONUC.md) | 22/22 koşul geçti. Sekiz öğrenci de kaldığı yerden devam etti. |
 | Korunan yedek | [T28](deneyler/5A/TURLAR.md#t28) | Yeni bağ kurabilen 5A sürümü. Sonraki modellerin karşılaştırma noktası. |
+
+## AVUL × Bağlarca · Ağ kendi anısını nasıl sorguluyor?
+
+Ses ve el yazısı bir cevaba işaret ediyor. Ağ üçüncü ölçüm için metin, web simgesi veya kamera izlerinden birini, ardından sekiz eylemden birini seçiyor. **Ödül de aynı yanlışı desteklerse ne olur?**
+
+![Eylem sonucu bağımsız kaldığında 80 sabit kaydın hiçbiri bozulmadı. Ortak yanıltmada 69 kayıt bozuldu.](belgeler/t140.svg)
+
+İlk cevap 38.400 kararın 33.585’inde doğruydu (%87,46). Başlangıç anlamını hiç değiştirmemek %83,33, sabit güven katsayısı kullanmak %89,02 doğru verdi. Güncellemeden sonraki kalıcı yanıt %82,73’te kaldı. Daha iyi bir ilk cevap, daha iyi kalıcı kayıt sağlamadı.
+
+[Sonuçlar ve sınırlar](deneyler/seriler/T131-T140/SONUC.md) · [11 yöntemin sayımları](deneyler/seriler/T131-T140/sonuclar/T140.json) · [Deneme kodu](deneyler/seriler/T131-T140/kod/birlesik.py) · [Bağlarca deney kitabı](https://github.com/ceceli33/Ba-larca/blob/main/KITAP.md)
+
+Açık veriyle oluşturulan on tanıdık anlamın kayıtlarını kullandık. Bu bir benzetimdir. Canlı bir kamera, yeni konuşmacı veya açık dünyada bağımsız davranış sınanmadı. Ek soru seçimi öğrenilen olasılıklarla birlikte elle yazılmış kurallar kullanıyor.
 
 ## Ne arıyorsunuz?
 
 | Soru | En kısa yol |
 |---|---|
+| Hangi koşulda anı yanlış değişti? | [T137 · Geçici hipokampüs](arsiv/0101-0200/0131-0140.md#t137) · [T140 · Ortak yanıltma](arsiv/0101-0200/0131-0140.md#t140) |
+| İlk ses ve piksel nasıl bağlanıyor? | [T104 · İki yönlü bağ](arsiv/0101-0200/0101-0110.md#t104) · [T113 · Olay paketi](arsiv/0101-0200/0111-0120.md#t113) · [T119 · Kaydetme](arsiv/0101-0200/0111-0120.md#t119) |
+| Yeni bir kişide ve çizimde sonuç ne oldu? | [T127 · Ses](arsiv/0101-0200/0121-0130.md#t127) · [T128 · Çizim](arsiv/0101-0200/0121-0130.md#t128) |
 | Öğrenci doğru şekli hatırlayıp neden yanlış nesneyi seçiyor? | [T98 · İlk kararın bozulması](deneyler/seriler/T91-T100/SONUC.md#ilk-karar) |
 | Sinir ağı ne zaman uyanmalı? CPU kazancının bedeli ne? | [T92 · Seçici](arsiv/0001-0100/0091-0100.md#t92) · [T99 · İşlem yükü](arsiv/0001-0100/0091-0100.md#t99) |
 | Renk, şekil, ilk ses ve doygunluk nasıl sınandı? | [T94 · Algı](arsiv/0001-0100/0091-0100.md#t94) · [T95 · Ses ve nesne](arsiv/0001-0100/0091-0100.md#t95) · [T96 · Besin arama](arsiv/0001-0100/0091-0100.md#t96) |
@@ -40,18 +55,35 @@ Her onlu sayfada numaraya dokunarak o deneyin sorusuna, sonucuna, ölçüm dosya
 | [T71–T80](arsiv/0001-0100/0071-0080.md) | Keşfi düzenleyen altı iç sinyal | [29/48](deneyler/seriler/T71-T80/SONUC.md) |
 | [T81–T90](arsiv/0001-0100/0081-0090.md) | AVUL 0.2'nin birleşik eğitimi | [22/22](deneyler/seriler/T81-T90/SONUC.md) |
 | [T91–T100](arsiv/0001-0100/0091-0100.md) | Hafıza seçimi, ses ve görüntü | [11/20](deneyler/seriler/T91-T100/SONUC.md) |
+| [T101–T110](arsiv/0101-0200/0101-0110.md) | AVUL 0.3, seçici okuma ve zaman kayması | [14/15](deneyler/seriler/T101-T110/SONUC.md) |
+| [T111–T120](arsiv/0101-0200/0111-0120.md) | İlk ses, ilk piksel ve ilk karar | [6/9](deneyler/seriler/T111-T120/SONUC.md) |
+| [T121–T130](arsiv/0101-0200/0121-0130.md) | Yeni örnekler ve kendi hatasını arama | [2/5 ortam](deneyler/seriler/T121-T130/SONUC.md) |
+| [T131–T140](arsiv/0101-0200/0131-0140.md) | Güven, geçici bellek ve bağımsız kanıt | [4/5 ortam](deneyler/seriler/T131-T140/SONUC.md) |
 
 T41–T50, T40 sonrası pilotun özgün S01–S10 kayıtlarına ulaşmak için kullanılan dizin adlarıdır. Ayrı bir T50 sürüm kabulü yoktur. Kesirler o seride sağlanan koşulları gösterir. Farklı serilerin başarı puanı olarak karşılaştırılamazlar.
 
-## T100'de öğrendiğimiz en önemli şey
+## T100 · Eski beceriyi kullanma
 
 Öğrenci bir sesi doğru şekille eşleştirdi. Başka görevlerden sonra **ses ve şekil eşlemesi korunduğu halde ilk seçim başarısı %84,96’dan %49,09’a düştü.** Eski karar tablosunu, basit ipuçlarını ve seçici ağırlıklarını deneme kopyalarına elle geri koyunca başarı %82,55'e döndü. [1.536 sahnelik kontrol](deneyler/seriler/T91-T100/SONUC.md#ilk-karar)
 
 İki seçici sürekli açık ağa göre karar CPU süresini %69,16 azalttı. Ödül oranı 1,53 puan düştü. Bu süre algılama ve dünya üretimini kapsamıyor. Görüntü ve ses deneylerinde denetimli simülasyon kullanıldı. Canlı kamera ve mikrofonla tanıma henüz sınanmadı.
 
-**Açık soru** · Aynı hafıza bütçesinde eski becerinin hangi durumda kullanılacağını, görevin adı söylenmeden öğrenmek mümkün mü? Bir sonraki karşılaştırmada ilk cevabı ve geri bildirimle toparlanmayı ayrı ölçmek gerekiyor.
+**T100’de kalan soru** · Aynı hafıza bütçesinde eski becerinin hangi durumda kullanılacağını, görevin adı söylenmeden öğrenmek mümkün mü? Bir sonraki karşılaştırmada ilk cevabı ve geri bildirimle toparlanmayı ayrı ölçmek gerekiyor.
+
+## T140’ta kalan soru
+
+İki gözlem aynı hatayı taşıyorsa ağ bağımsız bir denemeyi nasıl bulabilir? Sonradan yaptığımız [bekleme sınamasında](deneyler/seriler/T131-T140/kod/sure.py) sekiz turluk yanıltmada hasar 64’ten sıfıra indi. Yanıltma 12 tur sürdüğünde 80 anıdan 77’si bozuldu.
 
 ## Tekrar ve arşiv
+
+Depo kökünden eğitim başlatmadan dizini ve seri sonuçlarını kontrol edebilirsiniz.
+
+```sh
+python3 -B arsiv/dizin.py --kontrol
+python3 -B deneyler/seriler/kontrol.py
+```
+
+[T101–T110](deneyler/seriler/T101-T110/SONUC.md#tekrar) · [T111–T120](deneyler/seriler/T111-T120/SONUC.md#cpu-ile-tekrar) · [T121–T130](deneyler/seriler/T121-T130/SONUC.md) · [T131–T140](deneyler/seriler/T131-T140/SONUC.md#tekrar)
 
 - [Kayıtları eğitim yapmadan doğrula](deneyler/seriler/README.md) · [5A başlangıcı](deneyler/5A/TEKRAR.md) · [T41–T80 CPU tekrarı](deneyler/seriler/TEKRAR.md) · [T81–T100 CPU tekrarı](deneyler/AVUL02/README.md)
 - [Tüm deneyler](arsiv/README.md) · [T1000’e kadar adres düzeni ve yeni kayıt ekleme](arsiv/KILAVUZ.md) · [Kaynak veri](arsiv/veri/)

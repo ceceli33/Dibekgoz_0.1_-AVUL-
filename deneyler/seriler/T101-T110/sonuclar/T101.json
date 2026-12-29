@@ -1,0 +1,14 @@
+{
+  "stage": 101,
+  "baslangic": 8,
+  "n": 1024,
+  "ok": 8,
+  "klasik": {
+    "mix": {
+      "actions_diff": 0,
+      "n": 1024,
+      "ok": 8,
+      "reward_total": 615
+    }
+  }
+}

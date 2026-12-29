@@ -1,8 +1,8 @@
 # T40 sonrasını incelemek
 
-[Ana sayfa](../../README.md) · [T01–T100 dizini](../../arsiv/README.md) · [Özgün T40 karşılaştırması](../5A/SONUC.md)
+[Ana sayfa](../../README.md) · [T01–T140 dizini](../../arsiv/README.md) · [Özgün T40 karşılaştırması](../5A/SONUC.md)
 
-Her satırda önce raporu, ardından yöntemi ve sayıları açabilirsiniz. Toplam 60 aşama bulunur. T41–T50, özgün S01–S10 adlarıyla eşleşir.
+Her satırda önce raporu, ardından yöntemi ve sayıları açabilirsiniz. Toplam 100 aşama bulunur. T41–T50, özgün S01–S10 adlarıyla eşleşir.
 
 | Araştırma | Yöntem | Ölçüm | Sonuç |
 |---|---|---|---|
@@ -12,6 +12,10 @@ Her satırda önce raporu, ardından yöntemi ve sayıları açabilirsiniz. Topl
 | [T71–T80](T71-T80/SONUC.md) | [Keşif](T71-T80/loop80.py) | [Kayıtlar](T71-T80/sonuclar/) | İç sinyallerin ayrı katkısı açıklığa kavuşmadı. |
 | [T81–T90](T81-T90/SONUC.md) | [AVUL 0.2](../AVUL02/AVUL02/avul02.py) | [Kayıtlar](T81-T90/sonuclar/) | 22/22 koşul, sekiz öğrenci. |
 | [T91–T100](T91-T100/SONUC.md) | [Hafıza ve ağ seçimi](../AVUL02/scheduler100.py) | [Kayıtlar](T91-T100/sonuclar/) | 11/20 koşul, T90 korundu. |
+| [T101–T110](T101-T110/SONUC.md) | [AVUL 0.3](T101-T110/kod/seri.py) | [Kayıtlar](T101-T110/sonuclar/) | 14/15. Sesi 32 örnek kaydırınca performans düştü. |
+| [T111–T120](T111-T120/SONUC.md) | [Duyu hattı](T111-T120/kod/hat.py) | [Kayıtlar](T111-T120/sonuclar/) | 6/9. Görüntü bütçesi, yeni kişi ve ortak yanıltma açık. |
+| [T121–T130](T121-T130/SONUC.md) | [Kendi hatasını sorgulama](T121-T130/kod/sorgu.py) | [Kayıtlar](T121-T130/sonuclar/) | Etkin deneme 2/5 ortamda geçti. |
+| [T131–T140](T131-T140/SONUC.md) | [Geçici bellek ve güven](T131-T140/kod/birlesik.py) | [Kayıtlar](T131-T140/sonuclar/) | 4/5. Ödül de yanıltılınca 69/80 sabit kayıt bozuldu. |
 
 ## Ölçümleri eğitim yapmadan doğrula
 
@@ -22,12 +26,18 @@ python3 -B arsiv/dizin.py --kontrol
 python3 -B deneyler/seriler/kontrol.py
 ```
 
-[İlk pilotun özgün ve açık kayıt özetleri](T41-T50/KAYNAK.json) ayrı tutulur. S01’de yalnız yayımlanan kaynakların özetleri kaldığı için S02–S10 bağlantıları yeniden hesaplandı. T51 eski pilotun özgün özetini taşıyor. T60 ile T61, T70 ile T71 ve T80 ile AVUL 0.2 başlangıcı da karşılaştırılır. T81–T100 kamu kayıtlarında eğitim durumları ve yerel dosya listeleri bulunmaz. Son iki seri için karar hesaplarını yeniden üretecek ölçüler saklandı.
+[İlk pilotun özgün ve açık kayıt özetleri](T41-T50/KAYNAK.json) ayrı tutulur. S01’de yalnız yayımlanan kaynakların özetleri kaldığı için S02–S10 bağlantıları yeniden hesaplandı. T51 eski pilotun özgün özetini taşıyor. T60 ile T61, T70 ile T71 ve T80 ile AVUL 0.2 başlangıcı da karşılaştırılır. T81–T100 kamu kayıtlarında eğitim durumları ve yerel dosya listeleri bulunmaz. T81–T100 için karar hesaplarını yeniden üretecek ölçüler saklandı.
 
 ## Deneyleri tekrarla
 
 [5A başlangıçlarını üret](../5A/TEKRAR.md) · [T41–T80’i çalıştır](TEKRAR.md) · [T81–T100’ü çalıştır](../AVUL02/README.md)
 
 Yayın denetiminde daha önce üretilmiş 5A kayıtlarıyla S01–S10 ölçümleri yeniden elde edildi. T51–T80 için kayıtlı sonuçlar denetlendi ve her onluk gruptan kısa bir işlemci denemesi yapıldı. T81–T100 tekrarında 144 öğrenci kaydının açılmış içeriği özgün kayıtlarla aynı çıktı. Tüm seri bu yayın sırasında sıfırdan yeniden eğitilmedi. CPU süreleri donanıma ve yüke göre değişebilir.
+
+### T101–T140 için CPU tekrarı
+
+[T101](T101-T110/SONUC.md#tekrar) yerel bir T90 tekrarıyla başlar. T111 ve T112 ile T125 ve T126 yerelde üretilen T110 öğrencilerini kullanır. [T113 sonrası duyu galerisi](T111-T120/SONUC.md#cpu-ile-tekrar) açık kaynaklardan ayrı kurulabilir. [T129–T130](T121-T130/SONUC.md) ve [T138–T140](T131-T140/SONUC.md#tekrar) aynı galeriyi kullanır. Bu komutlarla oluşan çalışma kayıtlarını depoya göndermeyin.
+
+Önceki T90 kabulü sürüyor. T130 ve T140 farklı deney tasarımları kullandığı için 2/5 ile 4/5 basit bir performans değişimi olarak yorumlanamaz.
 
 [5A ve AVUL](../../LICENSE.md) · [QHM kaynak lisansı](T51-T60/uyku/LICENSE.md) · [Dibekgöz kaynak lisansı](../AVUL02/AVUL02/lisans/DIBEKGOZ_LICENSE.md)

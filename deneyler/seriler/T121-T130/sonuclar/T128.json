@@ -1,0 +1,53 @@
+{
+ "stage": 128,
+ "uci": {
+  "parlaklik": {
+   "n": 640,
+   "dogru": 534,
+   "esit": 25,
+   "kod_eslesme": 0,
+   "eski": 0,
+   "sinif_gecti": true,
+   "kod_gecti": true,
+   "eski_gecti": true,
+   "bayt": 2008
+  },
+  "bicim": {
+   "n": 640,
+   "dogru": 521,
+   "esit": 19,
+   "kod_eslesme": 0,
+   "eski": 0,
+   "sinif_gecti": true,
+   "kod_gecti": true,
+   "eski_gecti": true,
+   "bayt": 2008
+  }
+ },
+ "noto": {
+  "parlaklik": {
+   "n": 10,
+   "dogru": 1,
+   "esit": 2,
+   "kod_eslesme": 0,
+   "eski": 0,
+   "sinif_gecti": false,
+   "kod_gecti": true,
+   "eski_gecti": true,
+   "bayt": 258
+  },
+  "bicim": {
+   "n": 10,
+   "dogru": 10,
+   "esit": 0,
+   "kod_eslesme": 2,
+   "eski": 0,
+   "sinif_gecti": true,
+   "kod_gecti": false,
+   "eski_gecti": true,
+   "bayt": 258
+  }
+ },
+ "aday_bayt": 5744,
+ "birebir_gecti": true
+}

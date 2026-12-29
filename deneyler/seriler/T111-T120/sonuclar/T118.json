@@ -1,0 +1,31 @@
+{
+ "stage": 118,
+ "ek_farkli_sira_red": 1200,
+ "kollar": {
+  "ortak_sapma": {
+   "cekimser": 0,
+   "dogru": 0,
+   "eylem_dogru": 180,
+   "kabul": 400,
+   "n": 400,
+   "yanlis": 400
+  },
+  "uyum": {
+   "cekimser": 3,
+   "dogru": 397,
+   "eylem_dogru": 397,
+   "kabul": 397,
+   "n": 400,
+   "yanlis": 0
+  },
+  "yanlis_es": {
+   "cekimser": 400,
+   "dogru": 0,
+   "eylem_dogru": 0,
+   "kabul": 0,
+   "n": 400,
+   "yanlis": 0
+  }
+ },
+ "uygun": true
+}

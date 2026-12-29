@@ -1,0 +1,107 @@
+{
+ "stage": 119,
+ "alanlar": [
+  {
+   "bag": 3558,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6926,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6926
+  },
+  {
+   "bag": 3556,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6924,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6924
+  },
+  {
+   "bag": 3541,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6909,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6909
+  },
+  {
+   "bag": 3551,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6919,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6919
+  },
+  {
+   "bag": 3544,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6912,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6912
+  },
+  {
+   "bag": 3555,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6923,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6923
+  },
+  {
+   "bag": 3556,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6924,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6924
+  },
+  {
+   "bag": 3558,
+   "galeri": 800,
+   "gecici": 0,
+   "hipokampus": 1419,
+   "kapsayici": 28,
+   "red": 6926,
+   "sayac": 50,
+   "sinir": 1071,
+   "toplam": 6926
+  }
+ ],
+ "ayni": 4000,
+ "cpu_us": [
+  109.742004,
+  158.68045999999998,
+  193.04407199999997,
+  221.52662,
+  128.229172,
+  90.40281200000001,
+  149.46929999999998,
+  103.59608
+ ],
+ "karar": 4000,
+ "ortanca_us": 138.849236,
+ "uygun": true
+}

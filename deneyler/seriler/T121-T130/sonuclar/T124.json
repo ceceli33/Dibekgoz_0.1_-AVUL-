@@ -1,0 +1,261 @@
+{
+ "stage": 124,
+ "kayit": 6400,
+ "kosullar": {
+  "bagimsiz": {
+   "dondur": {
+    "bozdu": 0,
+    "degisim": 640,
+    "deneme": 0,
+    "gecti": false,
+    "koruma_gecti": true,
+    "ogrendi": 0,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 640
+   },
+   "ilk_rapor": {
+    "bozdu": 109,
+    "degisim": 640,
+    "deneme": 1280,
+    "gecti": false,
+    "koruma_gecti": false,
+    "ogrendi": 533,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 1064
+   },
+   "koru": {
+    "bozdu": 20,
+    "degisim": 640,
+    "deneme": 4490,
+    "gecti": true,
+    "koruma_gecti": true,
+    "ogrendi": 625,
+    "ogrenme_gecti": true,
+    "saglam": 640,
+    "son_dogru": 1245
+   }
+  },
+  "belirsiz": {
+   "dondur": {
+    "bozdu": 0,
+    "degisim": 640,
+    "deneme": 0,
+    "gecti": false,
+    "koruma_gecti": true,
+    "ogrendi": 0,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 640
+   },
+   "ilk_rapor": {
+    "bozdu": 73,
+    "degisim": 640,
+    "deneme": 1280,
+    "gecti": false,
+    "koruma_gecti": false,
+    "ogrendi": 488,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 1055
+   },
+   "koru": {
+    "bozdu": 13,
+    "degisim": 640,
+    "deneme": 4564,
+    "gecti": true,
+    "koruma_gecti": true,
+    "ogrendi": 597,
+    "ogrenme_gecti": true,
+    "saglam": 640,
+    "son_dogru": 1224
+   }
+  },
+  "kotu": {
+   "dondur": {
+    "bozdu": 0,
+    "degisim": 640,
+    "deneme": 0,
+    "gecti": false,
+    "koruma_gecti": true,
+    "ogrendi": 0,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 640
+   },
+   "ilk_rapor": {
+    "bozdu": 640,
+    "degisim": 640,
+    "deneme": 1280,
+    "gecti": false,
+    "koruma_gecti": false,
+    "ogrendi": 640,
+    "ogrenme_gecti": true,
+    "saglam": 640,
+    "son_dogru": 640
+   },
+   "koru": {
+    "bozdu": 640,
+    "degisim": 640,
+    "deneme": 3840,
+    "gecti": false,
+    "koruma_gecti": false,
+    "ogrendi": 640,
+    "ogrenme_gecti": true,
+    "saglam": 640,
+    "son_dogru": 640
+   }
+  },
+  "ortak": {
+   "dondur": {
+    "bozdu": 0,
+    "degisim": 640,
+    "deneme": 0,
+    "gecti": false,
+    "koruma_gecti": true,
+    "ogrendi": 0,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 640
+   },
+   "ilk_rapor": {
+    "bozdu": 80,
+    "degisim": 640,
+    "deneme": 1280,
+    "gecti": false,
+    "koruma_gecti": false,
+    "ogrendi": 528,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 1088
+   },
+   "koru": {
+    "bozdu": 80,
+    "degisim": 640,
+    "deneme": 3840,
+    "gecti": false,
+    "koruma_gecti": false,
+    "ogrendi": 528,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 1088
+   }
+  },
+  "temiz": {
+   "dondur": {
+    "bozdu": 0,
+    "degisim": 640,
+    "deneme": 0,
+    "gecti": false,
+    "koruma_gecti": true,
+    "ogrendi": 0,
+    "ogrenme_gecti": false,
+    "saglam": 640,
+    "son_dogru": 640
+   },
+   "ilk_rapor": {
+    "bozdu": 0,
+    "degisim": 640,
+    "deneme": 1280,
+    "gecti": true,
+    "koruma_gecti": true,
+    "ogrendi": 640,
+    "ogrenme_gecti": true,
+    "saglam": 640,
+    "son_dogru": 1280
+   },
+   "koru": {
+    "bozdu": 0,
+    "degisim": 640,
+    "deneme": 3840,
+    "gecti": true,
+    "koruma_gecti": true,
+    "ogrendi": 640,
+    "ogrenme_gecti": true,
+    "saglam": 640,
+    "son_dogru": 1280
+   }
+  }
+ },
+ "tohum": [
+  130124,
+  130187
+ ],
+ "ek_tani": {
+  "hata": 0.15,
+  "ilk_yanlis_birikimli": {
+   "1": 28,
+   "2": 60,
+   "4": 101,
+   "8": 203,
+   "16": 358,
+   "32": 583,
+   "64": 838
+  },
+  "n": 1024,
+  "sonradan_eklendi": true,
+  "tek_tur_olasiligi": 0.026611874999999993,
+  "tohum": [
+   990124,
+   991147
+  ]
+ },
+ "birikim": {
+  "dondur": {
+   "degisim_isaret": 0,
+   "degisti_ama_dondu": 1024,
+   "degisti_ve_ogrendi": 0,
+   "erken_hata_32": 0,
+   "ilk_dort_tur": 0,
+   "korunan_32": 1024,
+   "ortanca_tur": null,
+   "sabit_bozulan_64": 0,
+   "sabit_isaret": 0
+  },
+  "ilk_rette_dur": {
+   "degisim_isaret": 3560,
+   "degisti_ama_dondu": 996,
+   "degisti_ve_ogrendi": 0,
+   "erken_hata_32": 28,
+   "ilk_dort_tur": 0,
+   "korunan_32": 996,
+   "ortanca_tur": null,
+   "sabit_bozulan_64": 28,
+   "sabit_isaret": 3560
+  },
+  "puan_tasi": {
+   "degisim_isaret": 171580,
+   "degisti_ama_dondu": 0,
+   "degisti_ve_ogrendi": 1018,
+   "erken_hata_32": 6,
+   "ilk_dort_tur": 1015,
+   "korunan_32": 1018,
+   "ortanca_tur": 2.0,
+   "sabit_bozulan_64": 9,
+   "sabit_isaret": 325956
+  },
+  "turda_bir": {
+   "degisim_isaret": 40955,
+   "degisti_ama_dondu": 0,
+   "degisti_ve_ogrendi": 1024,
+   "erken_hata_32": 0,
+   "ilk_dort_tur": 15,
+   "korunan_32": 1024,
+   "ortanca_tur": 8.0,
+   "sabit_bozulan_64": 0,
+   "sabit_isaret": 65536
+  },
+  "yeniden_ac": {
+   "degisim_isaret": 79124,
+   "degisti_ama_dondu": 0,
+   "degisti_ve_ogrendi": 441,
+   "erken_hata_32": 583,
+   "ilk_dort_tur": 441,
+   "korunan_32": 441,
+   "ortanca_tur": 1,
+   "sabit_bozulan_64": 838,
+   "sabit_isaret": 110318
+  }
+ }
+}

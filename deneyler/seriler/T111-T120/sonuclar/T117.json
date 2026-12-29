@@ -1,0 +1,67 @@
+{
+ "stage": 117,
+ "bag_kaydirma": {
+  "baz": {
+   "cekimser": 6,
+   "dogru": 1600,
+   "ilk_isabet": 0.4,
+   "kapsama": 0.9985,
+   "karar_isabet": 0.400600901352028,
+   "yanlis": 2394
+  },
+  "esli": {
+   "baz_cekimser_secim_dogru": 0,
+   "baz_cekimser_secim_yanlis": 0,
+   "ikisi_cekimser": 6,
+   "ikisi_karar": 3994,
+   "kayip": 0,
+   "kazanc": 2394,
+   "net": 2394,
+   "secim_cekimser_baz_dogru": 0,
+   "secim_cekimser_baz_yanlis": 0,
+   "tum_net": 2394
+  },
+  "n": 4000,
+  "secim": {
+   "cekimser": 6,
+   "dogru": 3994,
+   "ilk_isabet": 0.9985,
+   "kapsama": 0.9985,
+   "karar_isabet": 1.0,
+   "yanlis": 0
+  }
+ },
+ "baglamsiz": {
+  "baz": {
+   "cekimser": 6,
+   "dogru": 1997,
+   "ilk_isabet": 0.49925,
+   "kapsama": 0.9985,
+   "karar_isabet": 0.5,
+   "yanlis": 1997
+  },
+  "esli": {
+   "baz_cekimser_secim_dogru": 0,
+   "baz_cekimser_secim_yanlis": 0,
+   "ikisi_cekimser": 6,
+   "ikisi_karar": 3994,
+   "kayip": 0,
+   "kazanc": 1997,
+   "net": 1997,
+   "secim_cekimser_baz_dogru": 0,
+   "secim_cekimser_baz_yanlis": 0,
+   "tum_net": 1997
+  },
+  "n": 4000,
+  "secim": {
+   "cekimser": 6,
+   "dogru": 3994,
+   "ilk_isabet": 0.9985,
+   "kapsama": 0.9985,
+   "karar_isabet": 1.0,
+   "yanlis": 0
+  }
+ },
+ "ek_tablo_dogru": 3994,
+ "uygun": true
+}

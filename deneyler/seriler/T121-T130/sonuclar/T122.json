@@ -1,0 +1,14 @@
+{
+ "stage": 122,
+ "acik_adayda_zit_tekrar_red": 720,
+ "degisim": 51,
+ "dizi": 243,
+ "erken_durma": {
+  "3": 81,
+  "4": 90,
+  "5": 72
+ },
+ "gercek_degisimi_ogrendi": 128,
+ "ortak_sapmada_bozdu": 128,
+ "ozdes_cift": 128
+}

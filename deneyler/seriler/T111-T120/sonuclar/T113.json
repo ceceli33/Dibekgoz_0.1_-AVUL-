@@ -1,0 +1,80 @@
+{
+ "stage": 113,
+ "bozuk": 288,
+ "bozuk_red": 288,
+ "eksik_bos": 5,
+ "eksik_bos_red": 5,
+ "eski_iz": 160,
+ "iz_bayt": 16,
+ "n": 160,
+ "olay_bayt": 32,
+ "png_red": 100,
+ "png_toplam": 100,
+ "uygun": true,
+ "kanal": {
+  "aygit_acildi": false,
+  "bicimler": {
+   "GRAY": {
+    "bayt": 64,
+    "crc_ham_red": 64,
+    "iki_parcaya_bolme": 63,
+    "kanal_kaynak_sira_red": 3,
+    "kesik_red": 63,
+    "ofset_red": 2,
+    "paket_bit_red": 256,
+    "tam_paket": 1,
+    "tasma_red": 1
+   },
+   "PCM": {
+    "bayt": 512,
+    "crc_ham_red": 512,
+    "iki_parcaya_bolme": 511,
+    "kanal_kaynak_sira_red": 3,
+    "kesik_red": 511,
+    "ofset_red": 2,
+    "paket_bit_red": 256,
+    "tam_paket": 1,
+    "tasma_red": 1
+   },
+   "RGB": {
+    "bayt": 192,
+    "crc_ham_red": 192,
+    "iki_parcaya_bolme": 191,
+    "kanal_kaynak_sira_red": 3,
+    "kesik_red": 191,
+    "ofset_red": 2,
+    "paket_bit_red": 256,
+    "tam_paket": 1,
+    "tasma_red": 1
+   },
+   "WAV": {
+    "bayt": 556,
+    "crc_ham_red": 556,
+    "iki_parcaya_bolme": 555,
+    "kanal_kaynak_sira_red": 3,
+    "kesik_red": 555,
+    "ofset_red": 2,
+    "paket_bit_red": 256,
+    "tam_paket": 1,
+    "tasma_red": 1
+   },
+   "YUYV": {
+    "bayt": 128,
+    "crc_ham_red": 128,
+    "iki_parcaya_bolme": 127,
+    "kanal_kaynak_sira_red": 3,
+    "kesik_red": 127,
+    "ofset_red": 2,
+    "paket_bit_red": 256,
+    "tam_paket": 1,
+    "tasma_red": 1
+   }
+  },
+  "bos_sinyal_red": 4,
+  "deney": "kanal-01",
+  "erken_paket": 0,
+  "ic_ice_akis": 5,
+  "sentetik": true,
+  "wav_yapi_red": 13
+ }
+}

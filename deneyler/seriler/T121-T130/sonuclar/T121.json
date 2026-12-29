@@ -1,0 +1,10 @@
+{
+ "stage": 121,
+ "onceki_karar": "YENI_DOGRULAMA_GEREKLI",
+ "acik": [
+  "T112_goruntu",
+  "T115_yeni",
+  "T116_ortak_yanilgi"
+ ],
+ "karar_satiri": 4000
+}
