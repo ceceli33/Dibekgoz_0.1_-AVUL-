@@ -2,7 +2,7 @@
 
 [Ana sayfa](../README.md) · [Konular](konular.md) · [Kararlar](kararlar.md) · [Arama ve yeni kayıt](KILAVUZ.md)
 
-**140 kayıt** · Son kayıt [T140](0101-0200/0131-0140.md#t140) · Son kabul [T90](0001-0100/0081-0090.md#t90) · [T00 kurulum](../deneyler/5A/TURLAR.md#t00)
+**170 kayıt** · Son kayıt [T170](0101-0200/0161-0170.md#t170) · Son kabul [T90](0001-0100/0081-0090.md#t90) · [T00 kurulum](../deneyler/5A/TURLAR.md#t00)
 
 Numarayı biliyorsanız önce yüzlük bölümü, ardından onlu aralığı açın. Her kayıt, deney sorusuna, ölçüme ve koduna götürür. T41–T50 özgün S01–S10 pilotunun arama karşılıklarıdır.
 
@@ -21,7 +21,7 @@ Numarayı biliyorsanız önce yüzlük bölümü, ardından onlu aralığı aç�
 | [T81–T90](0001-0100/0081-0090.md) | AVUL 0.2 ve kabul sınaması |
 | [T91–T100](0001-0100/0091-0100.md) | Hafıza seçimi, ses ve görüntü |
 
-## T101–T140 · Duyu izinden anıyı doğrulamaya
+## T101–T170 · Duyu izinden anıyı doğrulamaya
 
 | Aralık | Araştırma konusu |
 |---|---|
@@ -29,3 +29,6 @@ Numarayı biliyorsanız önce yüzlük bölümü, ardından onlu aralığı aç�
 | [T111–T120](0101-0200/0111-0120.md) | İlk ses, ilk piksel ve ilk karar |
 | [T121–T130](0101-0200/0121-0130.md) | Yeni örnekler ve kendi hatasını arayan ağ |
 | [T131–T140](0101-0200/0131-0140.md) | Güven, geçici bellek ve bağımsız kanıt |
+| [T141–T150](0101-0200/0141-0150.md) | Bağımsız kanıt ve yedek cevap |
+| [T151–T160](0101-0200/0151-0160.md) | AVUL 0.4 ve değişen öğrenme hızı |
+| [T161–T170](0101-0200/0161-0170.md) | Sağlam anıyı korumayı öğrenme |

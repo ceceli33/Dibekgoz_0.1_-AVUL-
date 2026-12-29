@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+/kod/sonuc/
+/kod/*.json
+*.csv
+*.av04
+*.av15
+*.bgt
+*.npz
+*.npy
+*.bin
+*.log
+*.zip
+*.tar*

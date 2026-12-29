@@ -2,17 +2,29 @@
 
 **Deneyimden öğrenen küçük bir ağ, ne zaman hafızasına bakacağını ve ne zaman daha çok hesap yapacağını öğrenebilir mi?**
 
-Mustafa Akbaş · Son kabul AVUL 0.2 · Araştırma T140 · 29 Aralık 2026
+Mustafa Akbaş · Son kabul AVUL 0.2 · Araştırma T170 · 29 Aralık 2026
 
 [**Deney numarasına git**](arsiv/README.md)　·　[**Konuya göre bul**](arsiv/konular.md)　·　[**Karara göre bul**](arsiv/kararlar.md)　·　[**Arama kılavuzu**](arsiv/KILAVUZ.md)
 
 | Nerede kaldık? | Kayıt | Karar |
 |---|---|---|
-| Son deney | [T140](arsiv/0101-0200/0131-0140.md#t140) | 4/5 koşul geçti. Ortak yanıltmada sağlam anılar zarar gördü. |
+| Son deney | [T170 · AVUL 0.4](arsiv/0101-0200/0161-0170.md#t170) | 3/6 ortam geçti. Sağlam anılar daha iyi korundu. Gerçek değişimler daha sık kaçırıldı. |
 | Son kabul | [T90 · AVUL 0.2](deneyler/seriler/T81-T90/SONUC.md) | 22/22 koşul geçti. Sekiz öğrenci de kaldığı yerden devam etti. |
 | Korunan yedek | [T28](deneyler/5A/TURLAR.md#t28) | Yeni bağ kurabilen 5A sürümü. Sonraki modellerin karşılaştırma noktası. |
 
-## AVUL × Bağlarca · Ağ kendi anısını nasıl sorguluyor?
+## T170 · Ağ öğrenirken eski anılarını koruyabiliyor mu?
+
+Bir işaret değiştiğinde ağın iki işi var. Bir yanıltma varsa eski cevabı korumalı. Gerçek bir değişim varsa yeni cevabı öğrenmeli ve işaret eski haline dönünce bunu da fark etmeli. **Aynı 24 başlangıç ve altı ortamda** T160 ile T170’i karşılaştırdık.
+
+![720 sabit adres içinde en az bir kez yanlış okunanlar T160’ta 224, T170’te 119. 720 değişen adreste iki yönlü doğru sayısı 638’den 523’e düştü.](belgeler/t170.svg)
+
+T170’te 119 hasarın 107’si bütün yollar aynı hatayı kopyaladığında ortaya çıktı. Son turda yanlış okunan sabit adres kalmadı. Yalnız son duruma baksaydık önceki hasarı göremeyecektik. İlk eylemlerin 63.385’i doğruydu (69.120 karar).
+
+Ağ kısa ve uzun bağlantıları ile yerel öğrenme katsayılarını deneyim sırasında değiştirdi. Araştırmacılar, ilk kayıtla uyuşan gecikmiş işaretlerde tahmin hatasına 16 kat maliyet verdi. [Aynı süreyle yapılan karşı testte](deneyler/seriler/T161-T170/SONUC.md#t170) bu öncelik kaldırılınca hasar 119’dan 575’e çıktı. Değişimi ve dönüşü birlikte doğru izleyen adres sayısı da 523’ten 676’ya yükseldi. Bunlar on rakamla sınırlı CPU deneyleridir.
+
+[Ortam sonuçları](deneyler/seriler/T161-T170/SONUC.md#t170) · [Sayım](deneyler/seriler/T161-T170/sonuclar/T170.json) · [Öğrenme kodu](deneyler/seriler/T161-T170/kod/ogren17.py) · [Bağlarca ile ortak çalışma](https://github.com/ceceli33/Ba-larca/blob/main/KITAP.md#avul)
+
+## T140 · Ağ kendi anısını nasıl sorguluyor?
 
 Ses ve el yazısı bir cevaba işaret ediyor. Ağ üçüncü ölçüm için metin, web simgesi veya kamera izlerinden birini, ardından sekiz eylemden birini seçiyor. **Ödül de aynı yanlışı desteklerse ne olur?**
 
@@ -59,6 +71,9 @@ Her onlu sayfada numaraya dokunarak o deneyin sorusuna, sonucuna, ölçüm dosya
 | [T111–T120](arsiv/0101-0200/0111-0120.md) | İlk ses, ilk piksel ve ilk karar | [6/9](deneyler/seriler/T111-T120/SONUC.md) |
 | [T121–T130](arsiv/0101-0200/0121-0130.md) | Yeni örnekler ve kendi hatasını arama | [2/5 ortam](deneyler/seriler/T121-T130/SONUC.md) |
 | [T131–T140](arsiv/0101-0200/0131-0140.md) | Güven, geçici bellek ve bağımsız kanıt | [4/5 ortam](deneyler/seriler/T131-T140/SONUC.md) |
+| [T141–T150](arsiv/0101-0200/0141-0150.md) | Bağımsız kanıt ve geçici cevap | [4/6 ortam](deneyler/seriler/T141-T150/SONUC.md) |
+| [T151–T160](arsiv/0101-0200/0151-0160.md) | Yaşarken değişen eylem ağı | [0/6 ortam](deneyler/seriler/T151-T160/SONUC.md) |
+| [T161–T170](arsiv/0101-0200/0161-0170.md) | Sağlam anıyı korumayı öğrenme | [3/6 ortam](deneyler/seriler/T161-T170/SONUC.md) |
 
 T41–T50, T40 sonrası pilotun özgün S01–S10 kayıtlarına ulaşmak için kullanılan dizin adlarıdır. Ayrı bir T50 sürüm kabulü yoktur. Kesirler o seride sağlanan koşulları gösterir. Farklı serilerin başarı puanı olarak karşılaştırılamazlar.
 
@@ -74,6 +89,10 @@ T41–T50, T40 sonrası pilotun özgün S01–S10 kayıtlarına ulaşmak için k
 
 İki gözlem aynı hatayı taşıyorsa ağ bağımsız bir denemeyi nasıl bulabilir? Sonradan yaptığımız [bekleme sınamasında](deneyler/seriler/T131-T140/kod/sure.py) sekiz turluk yanıltmada hasar 64’ten sıfıra indi. Yanıltma 12 tur sürdüğünde 80 anıdan 77’si bozuldu.
 
+## T170’te kalan soru
+
+Ağ, yeni öğrendiği doğru cevabı da ilk anısı kadar iyi koruyabilir mi? [Ek deneyde](deneyler/seriler/T161-T170/kod/ek17.py) güncel anıyı dayanak almak yeni bilgiyi korumayı kolaylaştırdı. Buna karşılık 720 sabit adreste hasar 115’ten 130’a çıktı. Bu denemede farklı başlangıçlar kullanıldı.
+
 ## Tekrar ve arşiv
 
 Depo kökünden eğitim başlatmadan dizini ve seri sonuçlarını kontrol edebilirsiniz.
@@ -83,7 +102,7 @@ python3 -B arsiv/dizin.py --kontrol
 python3 -B deneyler/seriler/kontrol.py
 ```
 
-[T101–T110](deneyler/seriler/T101-T110/SONUC.md#tekrar) · [T111–T120](deneyler/seriler/T111-T120/SONUC.md#cpu-ile-tekrar) · [T121–T130](deneyler/seriler/T121-T130/SONUC.md) · [T131–T140](deneyler/seriler/T131-T140/SONUC.md#tekrar)
+[T101–T110](deneyler/seriler/T101-T110/SONUC.md#tekrar) · [T111–T120](deneyler/seriler/T111-T120/SONUC.md#cpu-ile-tekrar) · [T121–T130](deneyler/seriler/T121-T130/SONUC.md) · [T131–T140](deneyler/seriler/T131-T140/SONUC.md#tekrar) · [T141–T150](deneyler/seriler/T141-T150/SONUC.md) · [T151–T160](deneyler/seriler/T151-T160/SONUC.md) · [T161–T170](deneyler/seriler/T161-T170/SONUC.md)
 
 - [Kayıtları eğitim yapmadan doğrula](deneyler/seriler/README.md) · [5A başlangıcı](deneyler/5A/TEKRAR.md) · [T41–T80 CPU tekrarı](deneyler/seriler/TEKRAR.md) · [T81–T100 CPU tekrarı](deneyler/AVUL02/README.md)
 - [Tüm deneyler](arsiv/README.md) · [T1000’e kadar adres düzeni ve yeni kayıt ekleme](arsiv/KILAVUZ.md) · [Kaynak veri](arsiv/veri/)

@@ -13,7 +13,9 @@ for block,cmd in [
         ('T61-T70','karar70.py sonuclar'),('T71-T80','plan80.py sonuclar'),
         ('T81-T90','dogrula.py'),('T91-T100','dogrula.py'),
         ('T101-T110','dogrula.py'),('T111-T120','dogrula.py'),
-        ('T121-T130','dogrula.py'),('T131-T140','dogrula.py')]:
+        ('T121-T130','dogrula.py'),('T131-T140','dogrula.py'),
+        ('T141-T150','dogrula.py'),('T151-T160','dogrula.py'),
+        ('T161-T170','dogrula.py')]:
     folder=HERE/block
     for line in (folder/'SHA256SUMS').read_text().splitlines():
         digest,name=line.split('  ',1)

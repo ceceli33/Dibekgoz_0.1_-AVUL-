@@ -1,0 +1,38 @@
+{
+ "stage": 169,
+ "esit": {
+  "aday_sayisi": 16,
+  "secim": 6,
+  "maliyet": 1,
+  "adim": 64,
+  "beta": 0.4,
+  "gecis": [],
+  "en_cok_gecis": 0,
+  "toplam": {
+   "hasar": 151,
+   "iki_yon": 174,
+   "sekiz": 131318,
+   "son": 16164
+  }
+ },
+ "koruma": {
+  "aday_sayisi": 64,
+  "secim": 39,
+  "maliyet": 16.0,
+  "adim": 64,
+  "beta": 1.2,
+  "gecis": [
+   "olagan",
+   "sekiz",
+   "onalti",
+   "bir_kopya"
+  ],
+  "en_cok_gecis": 4,
+  "toplam": {
+   "hasar": 27,
+   "iki_yon": 132,
+   "sekiz": 130646,
+   "son": 15622
+  }
+ }
+}

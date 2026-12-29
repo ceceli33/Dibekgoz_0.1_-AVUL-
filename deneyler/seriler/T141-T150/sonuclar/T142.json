@@ -1,0 +1,42 @@
+{
+ "stage": 142,
+ "dunya": 512,
+ "secimler": {
+  "3": {
+   "ilk": 181,
+   "genel": 195,
+   "fark": 380,
+   "kosullu": 237,
+   "temkinli": 0
+  },
+  "6": {
+   "ilk": 181,
+   "genel": 201,
+   "fark": 444,
+   "kosullu": 296,
+   "temkinli": 47
+  },
+  "12": {
+   "ilk": 181,
+   "genel": 208,
+   "fark": 494,
+   "kosullu": 406,
+   "temkinli": 198
+  },
+  "24": {
+   "ilk": 181,
+   "genel": 219,
+   "fark": 511,
+   "kosullu": 478,
+   "temkinli": 399
+  },
+  "48": {
+   "ilk": 181,
+   "genel": 218,
+   "fark": 512,
+   "kosullu": 510,
+   "temkinli": 464
+  }
+ },
+ "gecti": true
+}

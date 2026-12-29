@@ -1,0 +1,67 @@
+{
+ "stage": 164,
+ "puan": 36864,
+ "prova": 9216,
+ "ortam": {
+  "karisik": {
+   "donuk": 27648,
+   "hiz": 29271,
+   "ikisi": 31630,
+   "karistir": 29140,
+   "kaymis": 24035,
+   "kisa": 30364,
+   "rast": 27623,
+   "sira": 27567,
+   "sonuc": 32896,
+   "ters": 27118
+  },
+  "baski": {
+   "donuk": 27648,
+   "hiz": 28522,
+   "ikisi": 30526,
+   "karistir": 28385,
+   "kaymis": 24477,
+   "kisa": 29015,
+   "rast": 27585,
+   "sira": 27551,
+   "sonuc": 32896,
+   "ters": 24916
+  },
+  "sabit": {
+   "donuk": 36864,
+   "hiz": 36864,
+   "ikisi": 36864,
+   "karistir": 36864,
+   "kaymis": 23792,
+   "kisa": 28759,
+   "rast": 36864,
+   "sira": 36864,
+   "sonuc": 33850,
+   "ters": 36864
+  },
+  "kopya": {
+   "donuk": 27648,
+   "hiz": 22078,
+   "ikisi": 23829,
+   "karistir": 22364,
+   "kaymis": 22926,
+   "kisa": 25125,
+   "rast": 27478,
+   "sira": 27502,
+   "sonuc": 25121,
+   "ters": 20521
+  },
+  "degisim": {
+   "donuk": 18432,
+   "hiz": 25372,
+   "ikisi": 28177,
+   "karistir": 25574,
+   "kaymis": 21854,
+   "kisa": 31903,
+   "rast": 18376,
+   "sira": 18370,
+   "sonuc": 31955,
+   "ters": 17735
+  }
+ }
+}

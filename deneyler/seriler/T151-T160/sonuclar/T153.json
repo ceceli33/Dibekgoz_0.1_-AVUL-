@@ -1,0 +1,21 @@
+{
+  "olcum": {
+    "1": {
+      "birlesik": 640,
+      "kabul": 1,
+      "kabul_dogru": 1,
+      "n": 640,
+      "oy": 640,
+      "sekiz_acik": 512
+    },
+    "2": {
+      "birlesik": 1,
+      "kabul": 0,
+      "kabul_dogru": 0,
+      "n": 640,
+      "oy": 2,
+      "sekiz_acik": 15
+    }
+  },
+  "stage": 153
+}

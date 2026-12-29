@@ -1,0 +1,24 @@
+# Yalnız yayımlanan kod, toplu ölçümler ve belgeler izlenir.
+# Yerel günlükleri, öğrenci durumunu ve önbellekleri dizin dışında tut.
+/*
+!/.gitignore
+!/PLAN.md
+!/SONUC.md
+!/SHA256SUMS
+!/dogrula.py
+!/tekrar.sh
+!/requirements.txt
+!/kod/
+!/sonuclar/
+/kod/*
+!/kod/denetle150.py
+!/kod/ek150.py
+!/kod/kanit.py
+!/kod/kontrol141.py
+!/kod/koruma.py
+!/kod/ogrenci.py
+!/kod/ozet.py
+!/kod/seri150.py
+/sonuclar/*
+!/sonuclar/T14[1-9].json
+!/sonuclar/T150.json

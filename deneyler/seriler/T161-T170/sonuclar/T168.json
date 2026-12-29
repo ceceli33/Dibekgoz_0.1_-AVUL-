@@ -1,0 +1,14 @@
+{
+ "stage": 168,
+ "akis": {
+  "soru": 46080,
+  "ayiran": 14007,
+  "olasi": 15033,
+  "gelen": 8986,
+  "istenen": 11049,
+  "kamera": 11436
+ },
+ "ilk_kayip": 0.7180499,
+ "son_kayip": 0.4703668,
+ "turev_kontrolu": true
+}

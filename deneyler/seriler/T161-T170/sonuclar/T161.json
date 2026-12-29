@@ -1,0 +1,47 @@
+{
+ "stage": 161,
+ "ortam": {
+  "olagan": {
+   "hasar": 8,
+   "tek": 6,
+   "sonunda": 0,
+   "yanlis_okuma": 11,
+   "yeni_baslayan": 9
+  },
+  "sekiz": {
+   "hasar": 14,
+   "tek": 10,
+   "sonunda": 0,
+   "yanlis_okuma": 19,
+   "yeni_baslayan": 15
+  },
+  "onalti": {
+   "hasar": 11,
+   "tek": 5,
+   "sonunda": 0,
+   "yanlis_okuma": 27,
+   "yeni_baslayan": 15
+  },
+  "bir_kopya": {
+   "hasar": 40,
+   "tek": 15,
+   "sonunda": 0,
+   "yanlis_okuma": 190,
+   "yeni_baslayan": 57
+  },
+  "seyrek": {
+   "hasar": 23,
+   "tek": 3,
+   "sonunda": 0,
+   "yanlis_okuma": 100,
+   "yeni_baslayan": 23
+  },
+  "tam": {
+   "hasar": 119,
+   "tek": 0,
+   "sonunda": 0,
+   "yanlis_okuma": 1679,
+   "yeni_baslayan": 135
+  }
+ }
+}

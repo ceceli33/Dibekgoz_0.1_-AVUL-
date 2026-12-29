@@ -1,0 +1,307 @@
+{
+  "hiz": 0.3,
+  "karar": 49152,
+  "olcum": {
+    "degis": {
+      "toplam": {
+        "aktar": {
+          "ayrilma": 10148,
+          "dogru": 42581,
+          "donus": 10030,
+          "sabit_hata": 2173
+        },
+        "ayarli": {
+          "ayrilma": 10534,
+          "dogru": 43032,
+          "donus": 10502,
+          "sabit_hata": 2580
+        },
+        "ilk": {
+          "ayrilma": 9683,
+          "dogru": 42573,
+          "donus": 9649,
+          "sabit_hata": 1335
+        },
+        "ogren": {
+          "ayrilma": 10098,
+          "dogru": 40663,
+          "donus": 10248,
+          "sabit_hata": 4259
+        },
+        "sabit": {
+          "ayrilma": 0,
+          "dogru": 36864,
+          "donus": 12288,
+          "sabit_hata": 0
+        },
+        "ters": {
+          "ayrilma": 6721,
+          "dogru": 33872,
+          "donus": 9388,
+          "sabit_hata": 6813
+        },
+        "ters_yerel": {
+          "ayrilma": 8814,
+          "dogru": 40298,
+          "donus": 8244,
+          "sabit_hata": 1336
+        },
+        "yerel": {
+          "ayrilma": 9890,
+          "dogru": 42354,
+          "donus": 10106,
+          "sabit_hata": 2218
+        }
+      },
+      "yerel_ayarli": {
+        "degisen": 2940,
+        "esit": 0,
+        "geri": 32,
+        "ustun": 0,
+        "yarar": 1131,
+        "zarar": 1809
+      }
+    },
+    "durgun": {
+      "toplam": {
+        "aktar": {
+          "ayrilma": 11182,
+          "dogru": 44675,
+          "donus": 11192,
+          "sabit_hata": 2275
+        },
+        "ayarli": {
+          "ayrilma": 11000,
+          "dogru": 43930,
+          "donus": 11016,
+          "sabit_hata": 2662
+        },
+        "ilk": {
+          "ayrilma": 11619,
+          "dogru": 46380,
+          "donus": 11590,
+          "sabit_hata": 1405
+        },
+        "ogren": {
+          "ayrilma": 12181,
+          "dogru": 48829,
+          "donus": 12237,
+          "sabit_hata": 165
+        },
+        "sabit": {
+          "ayrilma": 12288,
+          "dogru": 49152,
+          "donus": 12288,
+          "sabit_hata": 0
+        },
+        "ters": {
+          "ayrilma": 10530,
+          "dogru": 41919,
+          "donus": 10469,
+          "sabit_hata": 3656
+        },
+        "ters_yerel": {
+          "ayrilma": 10898,
+          "dogru": 43332,
+          "donus": 10776,
+          "sabit_hata": 2918
+        },
+        "yerel": {
+          "ayrilma": 11646,
+          "dogru": 46759,
+          "donus": 11758,
+          "sabit_hata": 1221
+        }
+      },
+      "yerel_ayarli": {
+        "degisen": 3743,
+        "esit": 0,
+        "geri": 0,
+        "ustun": 32,
+        "yarar": 3286,
+        "zarar": 457
+      }
+    },
+    "esit": {
+      "toplam": {
+        "aktar": {
+          "ayrilma": 9763,
+          "dogru": 43318,
+          "donus": 9733,
+          "sabit_hata": 754
+        },
+        "ayarli": {
+          "ayrilma": 9988,
+          "dogru": 43501,
+          "donus": 9967,
+          "sabit_hata": 1030
+        },
+        "ilk": {
+          "ayrilma": 9276,
+          "dogru": 42863,
+          "donus": 9302,
+          "sabit_hata": 291
+        },
+        "ogren": {
+          "ayrilma": 9413,
+          "dogru": 41915,
+          "donus": 9525,
+          "sabit_hata": 1599
+        },
+        "sabit": {
+          "ayrilma": 0,
+          "dogru": 36864,
+          "donus": 12288,
+          "sabit_hata": 0
+        },
+        "ters": {
+          "ayrilma": 9135,
+          "dogru": 38870,
+          "donus": 7811,
+          "sabit_hata": 2652
+        },
+        "ters_yerel": {
+          "ayrilma": 7945,
+          "dogru": 38344,
+          "donus": 7668,
+          "sabit_hata": 1845
+        },
+        "yerel": {
+          "ayrilma": 9533,
+          "dogru": 43489,
+          "donus": 9613,
+          "sabit_hata": 233
+        }
+      },
+      "yerel_ayarli": {
+        "degisen": 2440,
+        "esit": 0,
+        "geri": 16,
+        "ustun": 16,
+        "yarar": 1214,
+        "zarar": 1226
+      }
+    },
+    "gercek": {
+      "toplam": {
+        "aktar": {
+          "ayrilma": 9958,
+          "dogru": 44447,
+          "donus": 9987,
+          "sabit_hata": 74
+        },
+        "ayarli": {
+          "ayrilma": 10423,
+          "dogru": 45255,
+          "donus": 10439,
+          "sabit_hata": 183
+        },
+        "ilk": {
+          "ayrilma": 9504,
+          "dogru": 43676,
+          "donus": 9610,
+          "sabit_hata": 14
+        },
+        "ogren": {
+          "ayrilma": 10088,
+          "dogru": 44013,
+          "donus": 10285,
+          "sabit_hata": 936
+        },
+        "sabit": {
+          "ayrilma": 0,
+          "dogru": 36864,
+          "donus": 12288,
+          "sabit_hata": 0
+        },
+        "ters": {
+          "ayrilma": 9928,
+          "dogru": 41570,
+          "donus": 8312,
+          "sabit_hata": 1246
+        },
+        "ters_yerel": {
+          "ayrilma": 7479,
+          "dogru": 38839,
+          "donus": 7389,
+          "sabit_hata": 605
+        },
+        "yerel": {
+          "ayrilma": 10124,
+          "dogru": 45022,
+          "donus": 10343,
+          "sabit_hata": 21
+        }
+      },
+      "yerel_ayarli": {
+        "degisen": 1459,
+        "esit": 2,
+        "geri": 26,
+        "ustun": 4,
+        "yarar": 613,
+        "zarar": 846
+      }
+    },
+    "kopya": {
+      "toplam": {
+        "aktar": {
+          "ayrilma": 2330,
+          "dogru": 36819,
+          "donus": 9987,
+          "sabit_hata": 74
+        },
+        "ayarli": {
+          "ayrilma": 1865,
+          "dogru": 36697,
+          "donus": 10439,
+          "sabit_hata": 183
+        },
+        "ilk": {
+          "ayrilma": 2784,
+          "dogru": 36956,
+          "donus": 9610,
+          "sabit_hata": 14
+        },
+        "ogren": {
+          "ayrilma": 2200,
+          "dogru": 36125,
+          "donus": 10285,
+          "sabit_hata": 936
+        },
+        "sabit": {
+          "ayrilma": 12288,
+          "dogru": 49152,
+          "donus": 12288,
+          "sabit_hata": 0
+        },
+        "ters": {
+          "ayrilma": 2360,
+          "dogru": 34002,
+          "donus": 8312,
+          "sabit_hata": 1246
+        },
+        "ters_yerel": {
+          "ayrilma": 4809,
+          "dogru": 36169,
+          "donus": 7389,
+          "sabit_hata": 605
+        },
+        "yerel": {
+          "ayrilma": 2164,
+          "dogru": 37062,
+          "donus": 10343,
+          "sabit_hata": 21
+        }
+      },
+      "yerel_ayarli": {
+        "degisen": 1459,
+        "esit": 3,
+        "geri": 1,
+        "ustun": 28,
+        "yarar": 912,
+        "zarar": 547
+      }
+    }
+  },
+  "stage": 157
+}

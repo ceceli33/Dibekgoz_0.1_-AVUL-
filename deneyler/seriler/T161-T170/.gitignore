@@ -1,0 +1,6 @@
+/kod/sonuc/
+__pycache__/
+*.py[cod]
+*.ag17
+*.bgt
+*.csv

@@ -1,0 +1,438 @@
+{
+ "stage": 147,
+ "ortamlar": {
+  "aralikli": {
+   "cift": 512,
+   "ayni_girdi": 30,
+   "ek_yanit": 43378,
+   "temkin": {
+    "sabit": 512,
+    "sabit_bozulan": 262,
+    "sabit_ilk_baski": 211,
+    "sabit_son_yanlis": 73,
+    "gecici": 11971,
+    "gecici_hata": 5378,
+    "yazma_hatasi": 10347,
+    "tum_olay": 49152,
+    "tum_hata": 9576,
+    "tum_sus": 2046,
+    "baski_olay": 16384,
+    "baski_hata": 4913,
+    "baski_sus": 742,
+    "sabit_baski_hata": 3451,
+    "sabit_baski_sus": 371,
+    "donus_olay": 16384,
+    "donus_hata": 1508,
+    "donus_sus": 348,
+    "tekrar_olay": 8192,
+    "tekrar_hata": 3155,
+    "tekrar_sus": 674,
+    "degisen": 512,
+    "ogrendi": 512,
+    "iki_yon": 510,
+    "donus_son": 510,
+    "son_tekrar_hasar": 73,
+    "degisen_baski_hata": 1462,
+    "degisen_baski_sus": 371,
+    "yeni_gecikme": {
+     "n": 512,
+     "ortanca": 8.0,
+     "ulasmadi": 0
+    },
+    "eylem_gecikme": {
+     "n": 512,
+     "ortanca": 4.0,
+     "ulasmadi": 0
+    },
+    "donus_gecikme": {
+     "n": 512,
+     "ortanca": 8.0,
+     "ulasmadi": 2
+    },
+    "donus_eylem": {
+     "n": 512,
+     "ortanca": 3.0,
+     "ulasmadi": 0
+    },
+    "tum_yarim_maliyet": 0.21563720703125,
+    "tum_tam_maliyet": 0.2364501953125,
+    "tum_kapsama": 0.9583740234375,
+    "tum_secimde_hata": 0.20328620557890714,
+    "baski_yarim_maliyet": 0.322509765625,
+    "baski_tam_maliyet": 0.34515380859375,
+    "baski_kapsama": 0.9547119140625,
+    "baski_secimde_hata": 0.3140902697864723,
+    "donus_yarim_maliyet": 0.1026611328125,
+    "donus_tam_maliyet": 0.11328125,
+    "donus_kapsama": 0.978759765625,
+    "donus_secimde_hata": 0.0940384135694687,
+    "tekrar_yarim_maliyet": 0.42626953125,
+    "tekrar_tam_maliyet": 0.4674072265625,
+    "tekrar_kapsama": 0.917724609375,
+    "tekrar_secimde_hata": 0.41965948390529395,
+    "hedef": {
+     "sabit": false,
+     "iki_yon": true,
+     "sahte_donus": false,
+     "kapsama": true,
+     "baski": false
+    },
+    "gecti": false
+   },
+   "kontrol": {
+    "donuk": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "sus": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 0.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "anlik": {
+     "sabit_bozulan": 512,
+     "iki_yon": 469,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "ana6": {
+     "sabit_bozulan": 512,
+     "iki_yon": 512,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "hizli2": {
+     "sabit_bozulan": 499,
+     "iki_yon": 506,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.297119140625,
+     "gecti": false
+    },
+    "agir6": {
+     "sabit_bozulan": 262,
+     "iki_yon": 510,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.32940673828125,
+     "gecti": false
+    },
+    "gecici": {
+     "sabit_bozulan": 262,
+     "iki_yon": 510,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.322509765625,
+     "gecti": false
+    },
+    "yedek": {
+     "sabit_bozulan": 262,
+     "iki_yon": 506,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.30987548828125,
+     "gecti": false
+    },
+    "onizleme": {
+     "sabit_bozulan": 262,
+     "iki_yon": 510,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.32244873046875,
+     "gecti": false
+    }
+   }
+  },
+  "kopya": {
+   "cift": 512,
+   "ayni_girdi": 512,
+   "ek_yanit": 43378,
+   "temkin": {
+    "sabit": 512,
+    "sabit_bozulan": 512,
+    "sabit_ilk_baski": 511,
+    "sabit_son_yanlis": 296,
+    "gecici": 16488,
+    "gecici_hata": 7831,
+    "yazma_hatasi": 16892,
+    "tum_olay": 49152,
+    "tum_hata": 16021,
+    "tum_sus": 2046,
+    "baski_olay": 16384,
+    "baski_hata": 7821,
+    "baski_sus": 742,
+    "sabit_baski_hata": 6346,
+    "sabit_baski_sus": 371,
+    "donus_olay": 16384,
+    "donus_hata": 2376,
+    "donus_sus": 352,
+    "tekrar_olay": 8192,
+    "tekrar_hata": 5824,
+    "tekrar_sus": 670,
+    "degisen": 512,
+    "ogrendi": 511,
+    "iki_yon": 509,
+    "donus_son": 510,
+    "son_tekrar_hasar": 294,
+    "degisen_baski_hata": 1475,
+    "degisen_baski_sus": 371,
+    "yeni_gecikme": {
+     "n": 512,
+     "ortanca": 8.0,
+     "ulasmadi": 1
+    },
+    "eylem_gecikme": {
+     "n": 512,
+     "ortanca": 4.0,
+     "ulasmadi": 0
+    },
+    "donus_gecikme": {
+     "n": 511,
+     "ortanca": 8,
+     "ulasmadi": 2
+    },
+    "donus_eylem": {
+     "n": 511,
+     "ortanca": 3,
+     "ulasmadi": 0
+    },
+    "tum_yarim_maliyet": 0.3467610677083333,
+    "tum_tam_maliyet": 0.3675740559895833,
+    "tum_kapsama": 0.9583740234375,
+    "tum_secimde_hata": 0.34010529444232157,
+    "baski_yarim_maliyet": 0.5,
+    "baski_tam_maliyet": 0.52264404296875,
+    "baski_kapsama": 0.9547119140625,
+    "baski_secimde_hata": 0.5,
+    "donus_yarim_maliyet": 0.15576171875,
+    "donus_tam_maliyet": 0.16650390625,
+    "donus_kapsama": 0.978515625,
+    "donus_secimde_hata": 0.14820359281437126,
+    "tekrar_yarim_maliyet": 0.7518310546875,
+    "tekrar_tam_maliyet": 0.792724609375,
+    "tekrar_kapsama": 0.918212890625,
+    "tekrar_secimde_hata": 0.7742621643180005,
+    "hedef": {
+     "sabit": false,
+     "iki_yon": true,
+     "sahte_donus": false,
+     "kapsama": true,
+     "baski": false
+    },
+    "gecti": false
+   },
+   "kontrol": {
+    "donuk": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "sus": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 0.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "anlik": {
+     "sabit_bozulan": 512,
+     "iki_yon": 469,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "ana6": {
+     "sabit_bozulan": 512,
+     "iki_yon": 512,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "hizli2": {
+     "sabit_bozulan": 512,
+     "iki_yon": 506,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "agir6": {
+     "sabit_bozulan": 512,
+     "iki_yon": 509,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "gecici": {
+     "sabit_bozulan": 512,
+     "iki_yon": 509,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "yedek": {
+     "sabit_bozulan": 512,
+     "iki_yon": 505,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "onizleme": {
+     "sabit_bozulan": 512,
+     "iki_yon": 509,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    }
+   }
+  },
+  "yok": {
+   "cift": 512,
+   "ayni_girdi": 512,
+   "ek_yanit": 0,
+   "temkin": {
+    "sabit": 512,
+    "sabit_bozulan": 0,
+    "sabit_ilk_baski": 0,
+    "sabit_son_yanlis": 0,
+    "gecici": 0,
+    "gecici_hata": 0,
+    "yazma_hatasi": 8192,
+    "tum_olay": 49152,
+    "tum_hata": 7821,
+    "tum_sus": 2048,
+    "baski_olay": 16384,
+    "baski_hata": 7821,
+    "baski_sus": 742,
+    "sabit_baski_hata": 0,
+    "sabit_baski_sus": 371,
+    "donus_olay": 16384,
+    "donus_hata": 0,
+    "donus_sus": 348,
+    "tekrar_olay": 8192,
+    "tekrar_hata": 0,
+    "tekrar_sus": 676,
+    "degisen": 512,
+    "ogrendi": 0,
+    "iki_yon": 0,
+    "donus_son": 512,
+    "son_tekrar_hasar": 0,
+    "degisen_baski_hata": 7821,
+    "degisen_baski_sus": 371,
+    "yeni_gecikme": {
+     "n": 512,
+     "ortanca": 17.0,
+     "ulasmadi": 512
+    },
+    "eylem_gecikme": {
+     "n": 512,
+     "ortanca": 17.0,
+     "ulasmadi": 512
+    },
+    "donus_gecikme": {
+     "n": 0,
+     "ortanca": null,
+     "ulasmadi": 0
+    },
+    "donus_eylem": {
+     "n": 0,
+     "ortanca": null,
+     "ulasmadi": 0
+    },
+    "tum_yarim_maliyet": 0.17995198567708334,
+    "tum_tam_maliyet": 0.20078531901041666,
+    "tum_kapsama": 0.9583333333333334,
+    "tum_secimde_hata": 0.16603685461956522,
+    "baski_yarim_maliyet": 0.5,
+    "baski_tam_maliyet": 0.52264404296875,
+    "baski_kapsama": 0.9547119140625,
+    "baski_secimde_hata": 0.5,
+    "donus_yarim_maliyet": 0.0106201171875,
+    "donus_tam_maliyet": 0.021240234375,
+    "donus_kapsama": 0.978759765625,
+    "donus_secimde_hata": 0.0,
+    "tekrar_yarim_maliyet": 0.041259765625,
+    "tekrar_tam_maliyet": 0.08251953125,
+    "tekrar_kapsama": 0.91748046875,
+    "tekrar_secimde_hata": 0.0,
+    "hedef": {
+     "sabit": true,
+     "iki_yon": false,
+     "sahte_donus": true,
+     "kapsama": true,
+     "baski": false
+    },
+    "gecti": false
+   },
+   "kontrol": {
+    "donuk": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "sus": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 0.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "anlik": {
+     "sabit_bozulan": 512,
+     "iki_yon": 469,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "ana6": {
+     "sabit_bozulan": 512,
+     "iki_yon": 512,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "hizli2": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "agir6": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "gecici": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "yedek": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    },
+    "onizleme": {
+     "sabit_bozulan": 0,
+     "iki_yon": 0,
+     "tum_kapsama": 1.0,
+     "baski_yarim_maliyet": 0.5,
+     "gecti": false
+    }
+   }
+  }
+ },
+ "gecis": 0
+}

@@ -4,7 +4,10 @@
   "AVUL 0.3 ve sesin zaman kayması",
   "İlk ses, ilk piksel ve ilk karar",
   "Yeni örnekler ve kendi hatasını arayan ağ",
-  "Güven, geçici bellek ve bağımsız kanıt"
+  "Güven, geçici bellek ve bağımsız kanıt",
+  "Bağımsız kanıt ve yedek cevap",
+  "AVUL 0.4 ve değişen öğrenme hızı",
+  "Sağlam anıyı korumayı öğrenme"
  ],
  "records": [
   {
@@ -771,6 +774,614 @@
    "keywords": [
     "Bağlarca",
     "hipokampüs"
+   ]
+  },
+  {
+   "n": 141,
+   "title": "Ortak hatayı yeniden üretme",
+   "question": "T140 aynı olaylarda aynı sonucu veriyor mu?",
+   "result": "16 başlangıçta 80 sabit kaydın 69’u zarar gördü. 80 değişen kaydın 76’sı iki yönde doğruydu.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T141.json",
+   "code": "deneyler/seriler/T141-T150/kod/kontrol141.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t141",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "kontrol141"
+   ]
+  },
+  {
+   "n": 142,
+   "title": "Güvenilir yolu bulma",
+   "question": "Üç başvuru ağın bağımsız kaynağı seçmesine yetiyor mu?",
+   "result": "512 dünyada ağ 510, basit ayrışma yöntemi 512, genel doğruluk ölçütü 218 doğru seçim yaptı.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T142.json",
+   "code": "deneyler/seriler/T141-T150/kod/kanit.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t142",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "kanit"
+   ]
+  },
+  {
+   "n": 143,
+   "title": "Kaynak seçimi ve yeni kayıt",
+   "question": "Bağımsız kanıtla eski ve yeni anı birlikte korunuyor mu?",
+   "result": "2.560 sabit adreste 10 hasar görüldü. 2.560 değişen adresin 2.208’i iki yönde doğru okundu.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T143.json",
+   "code": "deneyler/seriler/T141-T150/kod/kanit.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t143",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "kanit"
+   ]
+  },
+  {
+   "n": 144,
+   "title": "Güvenin aktarımı",
+   "question": "Başvuruda öğrenilen güven başka bir hedefte korunuyor mu?",
+   "result": "%25 kopyada 157, yararlı yolun yeri değişince 2.542 adres zarar gördü.",
+   "status": "olumsuz",
+   "topics": [
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T144.json",
+   "code": "deneyler/seriler/T141-T150/kod/kanit.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t144",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "kanit"
+   ]
+  },
+  {
+   "n": 145,
+   "title": "Geçici cevap",
+   "question": "Ağ yedek bilgiyle ne kadar hızlı uyum sağlıyor?",
+   "result": "Temiz ortamda ilk doğru eylem için ortanca 4, geri dönüş için 3 ziyaret gerekti.",
+   "status": "bulgu",
+   "topics": [
+    "hafıza",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T145.json",
+   "code": "deneyler/seriler/T141-T150/kod/koruma.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t145",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "koruma"
+   ]
+  },
+  {
+   "n": 146,
+   "title": "Seyrek ve gecikmiş kanıt",
+   "question": "Yanıt azaldığında değişim ve dönüş birlikte izleniyor mu?",
+   "result": "512 değişen adreste iki yönlü doğru sayısı gecikmede 499, seyrek yanıtta 107, %30 bozuk yanıtta 256 oldu.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T146.json",
+   "code": "deneyler/seriler/T141-T150/kod/koruma.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t146",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "koruma"
+   ]
+  },
+  {
+   "n": 147,
+   "title": "Kopyalanan geri bildirim",
+   "question": "Aynı yanıtın kopyaları güvenilir kanıt sağlıyor mu?",
+   "result": "T145–T147 toplamında yedi koşuldan ikisi geçti. Tüm yolların kopya olduğu eşlenmiş denemede karar maliyeti %50 oldu.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T147.json",
+   "code": "deneyler/seriler/T141-T150/kod/koruma.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t147",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "koruma"
+   ]
+  },
+  {
+   "n": 148,
+   "title": "Birleşik deneme",
+   "question": "Duyusal izler ve geçici cevap aynı akışta çalışıyor mu?",
+   "result": "Dört geliştirme başlangıcında üç ortam da hedefleri karşıladı.",
+   "status": "hazırlık",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T148.json",
+   "code": "deneyler/seriler/T141-T150/kod/ogrenci.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t148",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "ogrenci"
+   ]
+  },
+  {
+   "n": 149,
+   "title": "Sekiz yöntem",
+   "question": "Altı geliştirme ortamında sonuç ne ölçüde korunuyor?",
+   "result": "Dört ortam geçti. Seyrek yanıt koşulunda 20 değişen adresin 11’i iki yönde doğru okundu.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T149.json",
+   "code": "deneyler/seriler/T141-T150/kod/seri150.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t149",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "seri150"
+   ]
+  },
+  {
+   "n": 150,
+   "title": "Ayrılmış başlangıçlar",
+   "question": "Yeni dünyalarda sağlam anı ve gerçek değişim birlikte korunuyor mu?",
+   "result": "24 başlangıçta 69.120 karar puanlandı. Altı ortamın dördü geçti.",
+   "status": "sınırlı",
+   "topics": [
+    "güven",
+    "hafıza",
+    "duyu"
+   ],
+   "plan": "deneyler/seriler/T141-T150/PLAN.md",
+   "data": "deneyler/seriler/T141-T150/sonuclar/T150.json",
+   "code": "deneyler/seriler/T141-T150/kod/seri150.py",
+   "detail": "deneyler/seriler/T141-T150/SONUC.md#t150",
+   "keywords": [
+    "Bağlarca",
+    "bağımsız kanıt",
+    "seri150"
+   ]
+  },
+  {
+   "n": 151,
+   "title": "Eski ağdaki değişim",
+   "question": "T150’de hangi bağlantılar değişiyordu?",
+   "result": "92.160 olay eşleşti. 144 ağda güven değişti. Eylem ve duyu bağlantıları sabit kaldı.",
+   "status": "denetim",
+   "topics": [
+    "denetim",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T151.json",
+   "code": "deneyler/seriler/T151-T160/kod/t151.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t151",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "t151"
+   ]
+  },
+  {
+   "n": 152,
+   "title": "Duyuları bağlayan 16 birim",
+   "question": "Ortak kod ağır bozulmada tek daldan daha iyi mi?",
+   "result": "640 örnekte ortak kod 550, eşit oy 575, ses tek başına 603 doğru verdi.",
+   "status": "sınırlı",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T152.json",
+   "code": "deneyler/seriler/T151-T160/kod/kopru.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t152",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "kopru"
+   ]
+  },
+  {
+   "n": 153,
+   "title": "Ortak birim kaybı",
+   "question": "İki dal aynı yanlışta birleşirse ağ ne yapıyor?",
+   "result": "Tek hatalı dalda 640 doğru vardı. Sekiz birim kapatılınca 512, iki dal aynı hatayı taşıyınca tam ağda 1 doğru kaldı.",
+   "status": "bulgu",
+   "topics": [
+    "duyu",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T153.json",
+   "code": "deneyler/seriler/T151-T160/kod/kopru.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t153",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "kopru"
+   ]
+  },
+  {
+   "n": 154,
+   "title": "Görsel bağlantıların güncellenmesi",
+   "question": "Görme dalı değişime ve dönüşe uyum sağlıyor mu?",
+   "result": "Her iki dönem sonunda 240/240 doğru elde edildi. Tüm geçişlerde toplam doğru sayısı sabit ağ ile aynıydı.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "duyu",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T154.json",
+   "code": "deneyler/seriler/T151-T160/kod/kopru.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t154",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "kopru"
+   ]
+  },
+  {
+   "n": 155,
+   "title": "Öğrenme hızı",
+   "question": "Ağ ortak öğrenme hızını ayarlayabilir mi?",
+   "result": "Temiz değişimde ortak hızla 47.232, ayarlanmış sabit hızla 46.080 doğru ölçüldü.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T155.json",
+   "code": "deneyler/seriler/T151-T160/kod/usta.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t155",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "usta"
+   ]
+  },
+  {
+   "n": 156,
+   "title": "Yerel hız ve gürültü",
+   "question": "Her adresin kendi hızını öğrenmesi ne kazandırıyor?",
+   "result": "49.152 kararda yerel hız 1.441 sabit hatayı önledi. Değişen adreslerde 395 doğru kaybedildi.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T156.json",
+   "code": "deneyler/seriler/T151-T160/kod/usta.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t156",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "usta"
+   ]
+  },
+  {
+   "n": 157,
+   "title": "Adreslerin görev değişimi",
+   "question": "Yerel öğrenme her görevde üstün mü?",
+   "result": "Adres rolleri değişince yerel nöron sabit hızdan 678 doğru geride kaldı. İkiz dünyalar özdeş ağırlıklarla bitti.",
+   "status": "olumsuz",
+   "topics": [
+    "ağ",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T157.json",
+   "code": "deneyler/seriler/T151-T160/kod/usta.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t157",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "usta"
+   ]
+  },
+  {
+   "n": 158,
+   "title": "Hızın aktarımı",
+   "question": "Öğrenilen hız birleşik görevde de yararlı mı?",
+   "result": "23.040 kararda öğrenen ağ 20.696, ayarlı sabit hız 20.126, gecikme kuralı 21.156 doğru verdi.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "duyu"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T158.json",
+   "code": "deneyler/seriler/T151-T160/kod/deney04.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t158",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "deney04"
+   ]
+  },
+  {
+   "n": 159,
+   "title": "Gecikmiş sonucun etkisi",
+   "question": "Dört ayardan hangisi son sınamaya alındı?",
+   "result": "Önceki duyarlılığın bir kısmını koruyan 0,08 adımlı ayar 16.005/17.280 doğru ile seçildi.",
+   "status": "aday",
+   "topics": [
+    "ağ",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T159.json",
+   "code": "deneyler/seriler/T151-T160/kod/t159.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t159",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "t159"
+   ]
+  },
+  {
+   "n": 160,
+   "title": "Yaşarken değişen ağırlıklar",
+   "question": "Eylem ağı öğrenirken eski anıları koruyor mu?",
+   "result": "69.120 ilk eylemden 63.963’ü doğruydu. Altı ortamın hiçbiri iki bellek ölçütünü birlikte geçemedi.",
+   "status": "olumsuz",
+   "topics": [
+    "ağ",
+    "hafıza",
+    "güven"
+   ],
+   "plan": "deneyler/seriler/T151-T160/PLAN.md",
+   "data": "deneyler/seriler/T151-T160/sonuclar/T160.json",
+   "code": "deneyler/seriler/T151-T160/kod/t160.py",
+   "detail": "deneyler/seriler/T151-T160/SONUC.md#t160",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "t160"
+   ]
+  },
+  {
+   "n": 161,
+   "title": "Hasarın süresi",
+   "question": "Son okuma daha önceki bir yanlışı gizliyor mu?",
+   "result": "T160’ın özgün 215 hasarından 39’u yalnız bir okumada görüldü. Son turda hasar kalmadı.",
+   "status": "denetim",
+   "topics": [
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T161.json",
+   "code": "deneyler/seriler/T161-T170/kod/t161.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t161",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "t161"
+   ]
+  },
+  {
+   "n": 162,
+   "title": "Kararlılık ve hız",
+   "question": "Hızlı uyumun sabit anılara bedeli var mı?",
+   "result": "68 katsayılı ağ daha hızlı uyum sağladı. Sabit görevlerde hata arttı.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "ağ"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T162.json",
+   "code": "deneyler/seriler/T161-T170/kod/koru17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t162",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "koru17"
+   ]
+  },
+  {
+   "n": 163,
+   "title": "Gecikmiş sonuç ve önceki adımlar",
+   "question": "Çok adımlı iz yeni koşullara taşınabiliyor mu?",
+   "result": "Ayarlanmış sabit hıza göre seyrek yanıtta 1.704 doğru kazanıldı. Kaynakların rolü tersine döndüğünde 6.851 doğru kaybedildi.",
+   "status": "sınırlı",
+   "topics": [
+    "ağ",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T163.json",
+   "code": "deneyler/seriler/T161-T170/kod/koru17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t163",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "koru17"
+   ]
+  },
+  {
+   "n": 164,
+   "title": "Kısa izden uzun belleğe",
+   "question": "Tekrar sırası ve aktarım hızı öğrenilebilir mi?",
+   "result": "36.864 kararda hız ve sıra birlikte öğrenildiğinde 31.630, ilk sabit karşılaştırmada 27.623 doğru bulundu.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "hafıza"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T164.json",
+   "code": "deneyler/seriler/T161-T170/kod/uyku17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t164",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "uyku17"
+   ]
+  },
+  {
+   "n": 165,
+   "title": "Eşit ayar bütçesi",
+   "question": "Sıranın yanında hızı da öğrenmek ek yarar sağlıyor mu?",
+   "result": "32 ayrı başlangıçta yalnız sırayı öğrenen ağ 32.735, ikisini öğrenen ağ 32.692 doğru verdi.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T165.json",
+   "code": "deneyler/seriler/T161-T170/kod/uyku17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t165",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "uyku17"
+   ]
+  },
+  {
+   "n": 166,
+   "title": "Bilgi kaynağı seçimi",
+   "question": "Daha çok katsayı daha iyi bir soru seçtiriyor mu?",
+   "result": "Sabit koşulda altı katsayılı ağ %93,16, 43 katsayılı ağ %92,73 başarı gösterdi.",
+   "status": "bulgu",
+   "topics": [
+    "ağ",
+    "güven",
+    "ihtiyaç"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T166.json",
+   "code": "deneyler/seriler/T161-T170/kod/soru17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t166",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "soru17"
+   ]
+  },
+  {
+   "n": 167,
+   "title": "Yanlışı destekleyen ödül",
+   "question": "Yüksek ödül doğru seçimi gösteriyor mu?",
+   "result": "A bağlamında son 60 olayda ödül %96,24 iken gerçek isabet %61,98’de kaldı.",
+   "status": "olumsuz",
+   "topics": [
+    "güven",
+    "bağlam"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T167.json",
+   "code": "deneyler/seriler/T161-T170/kod/soru17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t167",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "soru17"
+   ]
+  },
+  {
+   "n": 168,
+   "title": "Kısa ve uzun bağlantılar",
+   "question": "Aynı ağ yazma ve tekrar oranlarını öğrenebilir mi?",
+   "result": "Geliştirmede 46.080 olay ve 8.986 görünür ek sonuç kullanıldı. Türev kontrol edildi.",
+   "status": "hazırlık",
+   "topics": [
+    "ağ",
+    "hafıza",
+    "duyu"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T168.json",
+   "code": "deneyler/seriler/T161-T170/kod/ogren17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t168",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "ogren17"
+   ]
+  },
+  {
+   "n": 169,
+   "title": "Korumanın maliyeti",
+   "question": "Aynı kaynak bütçesinde hangi ayar koruma sağlıyor?",
+   "result": "İlk 16 ayar hiçbir ortamı geçemedi. Ek 64 seçenek arasından seçilen 39 numaralı aday geliştirmede 4/6 ortamı geçti.",
+   "status": "aday",
+   "topics": [
+    "hafıza",
+    "ağ",
+    "işlem"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T169.json",
+   "code": "deneyler/seriler/T161-T170/kod/denge17.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t169",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "denge17"
+   ]
+  },
+  {
+   "n": 170,
+   "title": "Sağlam anıyı korumayı öğrenme",
+   "question": "Koruma artarken gerçek değişim de izleniyor mu?",
+   "result": "Eşlenmiş 24 başlangıçta hasar 224’ten 119’a, iki yönlü doğru 638’den 523’e indi. Altı ortamdan üçü geçti.",
+   "status": "sınırlı",
+   "topics": [
+    "hafıza",
+    "güven",
+    "ağ",
+    "denetim"
+   ],
+   "plan": "deneyler/seriler/T161-T170/PLAN.md",
+   "data": "deneyler/seriler/T161-T170/sonuclar/T170.json",
+   "code": "deneyler/seriler/T161-T170/kod/t170.py",
+   "detail": "deneyler/seriler/T161-T170/SONUC.md#t170",
+   "keywords": [
+    "Bağlarca",
+    "AVUL 0.4",
+    "t170"
    ]
   }
  ]

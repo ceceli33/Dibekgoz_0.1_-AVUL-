@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 492" width="920" height="492" role="img" aria-labelledby="title desc">
+<title id="title">Anıyı korumak ve değişimi izlemek</title>
+<desc id="desc">T160 ve T170 aynı 24 başlangıçta karşılaştırıldı. 720 sabit adreste hasar 224’ten 119’a geriledi. 720 değişen adreste değişimi ve geri dönüşü doğru izleme 638’den 523’e indi.</desc>
+<rect width="920" height="492" rx="18" fill="#f4f7fa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#142e43">
+<text x="34" y="44" font-weight="bold" font-size="26">Anıyı korumak ve değişimi izlemek</text>
+<text x="35" y="76" font-size="18" fill="#42586e">24 ortak başlangıç · 6 ortam · Her ölçümde 720 adres</text>
+<text x="34" y="120" font-size="21" font-weight="bold">En az bir kez yanlış okunan sabit adres</text><text x="879" y="120" fill="#42586e" text-anchor="end" font-size="17">Düşük değer iyi</text>
+<text x="35" y="164" font-size="20">T160</text><rect x="122" y="141" width="700" height="29" rx="4" fill="#dfe6ed"/><rect x="122" y="141" width="217.78" height="29" rx="4" fill="#5f748d"/><text x="880" y="164" text-anchor="end" font-size="21" font-weight="bold">224</text>
+<text x="35" y="211" font-size="20">T170</text><rect x="122" y="188" width="700" height="29" rx="4" fill="#dfe6ed"/><rect x="122" y="188" width="115.69" height="29" rx="4" fill="#216967"/><text x="880" y="211" text-anchor="end" font-size="21" font-weight="bold">119</text>
+<text x="34" y="291" font-size="21" font-weight="bold">Değişimi ve dönüşü doğru izleyen adres</text><text x="879" y="291" fill="#42586e" text-anchor="end" font-size="17">Yüksek değer iyi</text>
+<text x="35" y="335" font-size="20">T160</text><rect x="122" y="312" width="700" height="29" rx="4" fill="#dfe6ed"/><rect x="122" y="312" width="620.28" height="29" rx="4" fill="#5f748d"/><text x="880" y="335" text-anchor="end" font-size="21" font-weight="bold">638</text>
+<text x="35" y="382" font-size="20">T170</text><rect x="122" y="359" width="700" height="29" rx="4" fill="#dfe6ed"/><rect x="122" y="359" width="508.47" height="29" rx="4" fill="#a34b16"/><text x="880" y="382" text-anchor="end" font-size="21" font-weight="bold">523</text>
+<path d="M35 421 H885" stroke="#bccbd8"/>
+<text x="35" y="461" font-size="19" font-weight="bold" fill="#216967">105 daha az hasarlı adres</text>
+<text x="880" y="461" font-size="19" font-weight="bold" text-anchor="end" fill="#a34b16">115 daha az iki yönlü doğru</text>
+</g>
+</svg>

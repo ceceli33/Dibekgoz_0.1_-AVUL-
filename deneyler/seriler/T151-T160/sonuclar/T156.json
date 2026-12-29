@@ -1,0 +1,67 @@
+{
+  "hiz": 0.3,
+  "karar": 49152,
+  "olcum": {
+    "karisik": {
+      "toplam": {
+        "aktar": {
+          "ayrilma": 9958,
+          "dogru": 42246,
+          "donus": 9987,
+          "sabit_hata": 2275
+        },
+        "ayarli": {
+          "ayrilma": 10423,
+          "dogru": 42776,
+          "donus": 10439,
+          "sabit_hata": 2662
+        },
+        "ilk": {
+          "ayrilma": 9504,
+          "dogru": 42285,
+          "donus": 9610,
+          "sabit_hata": 1405
+        },
+        "ogren": {
+          "ayrilma": 10003,
+          "dogru": 40415,
+          "donus": 10226,
+          "sabit_hata": 4390
+        },
+        "sabit": {
+          "ayrilma": 0,
+          "dogru": 36864,
+          "donus": 12288,
+          "sabit_hata": 0
+        },
+        "ters": {
+          "ayrilma": 8905,
+          "dogru": 37972,
+          "donus": 7150,
+          "sabit_hata": 2659
+        },
+        "ters_yerel": {
+          "ayrilma": 7479,
+          "dogru": 36526,
+          "donus": 7389,
+          "sabit_hata": 2918
+        },
+        "yerel": {
+          "ayrilma": 10124,
+          "dogru": 43822,
+          "donus": 10343,
+          "sabit_hata": 1221
+        }
+      },
+      "yerel_ayarli": {
+        "degisen": 3202,
+        "esit": 0,
+        "geri": 0,
+        "ustun": 32,
+        "yarar": 2124,
+        "zarar": 1078
+      }
+    }
+  },
+  "stage": 156
+}

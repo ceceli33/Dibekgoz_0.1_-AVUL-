@@ -1,0 +1,62 @@
+{
+ "stage": 162,
+ "karar": 51840,
+ "normal": {
+  "aktar": {
+   "dogru": 44041,
+   "hata_sabit": 1963,
+   "hata_degisim": 1340,
+   "hasar_ilk": 299,
+   "hasar_ikinci": 302
+  },
+  "ayarli": {
+   "dogru": 44133,
+   "hata_sabit": 712,
+   "hata_degisim": 1670,
+   "hasar_ilk": 198,
+   "hasar_ikinci": 192
+  },
+  "canli": {
+   "dogru": 43750,
+   "hata_sabit": 1281,
+   "hata_degisim": 1306,
+   "hasar_ilk": 279,
+   "hasar_ikinci": 275
+  },
+  "donuk_ust": {
+   "dogru": 43734,
+   "hata_sabit": 1075,
+   "hata_degisim": 1683,
+   "hasar_ilk": 202,
+   "hasar_ikinci": 200
+  },
+  "ilk": {
+   "dogru": 25920,
+   "hata_sabit": 4320,
+   "hata_degisim": 4320,
+   "hasar_ilk": 0,
+   "hasar_ikinci": 360
+  },
+  "karisik": {
+   "dogru": 44159,
+   "hata_sabit": 2185,
+   "hata_degisim": 1129,
+   "hasar_ilk": 345,
+   "hasar_ikinci": 341
+  },
+  "sifir": {
+   "dogru": 43506,
+   "hata_sabit": 1268,
+   "hata_degisim": 1464,
+   "hasar_ilk": 242,
+   "hasar_ikinci": 270
+  },
+  "yavas": {
+   "dogru": 30816,
+   "hata_sabit": 820,
+   "hata_degisim": 4436,
+   "hasar_ilk": 74,
+   "hasar_ikinci": 77
+  }
+ }
+}

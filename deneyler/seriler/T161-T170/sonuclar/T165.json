@@ -1,0 +1,42 @@
+{
+ "stage": 165,
+ "puan": 36864,
+ "prova": 9216,
+ "ortam": {
+  "karisik": {
+   "hiz": 29737,
+   "ikisi": 32692,
+   "rast": 27596,
+   "sira": 32735,
+   "sonuc": 32867
+  },
+  "baski": {
+   "hiz": 28380,
+   "ikisi": 30874,
+   "rast": 27531,
+   "sira": 30436,
+   "sonuc": 32867
+  },
+  "sabit": {
+   "hiz": 36825,
+   "ikisi": 36386,
+   "rast": 36864,
+   "sira": 36650,
+   "sonuc": 33821
+  },
+  "kopya": {
+   "hiz": 22077,
+   "ikisi": 23815,
+   "rast": 27376,
+   "sira": 23819,
+   "sonuc": 25189
+  },
+  "degisim": {
+   "hiz": 26541,
+   "ikisi": 29119,
+   "rast": 18316,
+   "sira": 29121,
+   "sonuc": 31947
+  }
+ }
+}
