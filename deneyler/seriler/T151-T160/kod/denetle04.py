@@ -47,7 +47,7 @@ def denetle():
         assert all(z[k]==g[k] for k in ('son','cam','istek'))
         if key[1] in q['gecis']:
             assert z['iki_yon']==g['iki_yon'] and len(kayip[key])==g['hasar']
-            assert g['ust'] and g['alt'] and g['w_son'] and t['son_theta']!=q['ayar']['theta']
+            assert g['ust'] and g['alt'] and g['w_son'] and t['ust_degisti'] is True
     sumz=sum((z for (_,ad),z in say.items() if ad in q['gecis']),Counter())
     for h in q['adlar'][1:]:
         assert sumz['canli']-sumz[h]==sumz[h+'_fayda']-sumz[h+'_zarar']==q['farklar'][h]['fark']

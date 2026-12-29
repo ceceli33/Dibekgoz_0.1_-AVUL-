@@ -42,7 +42,9 @@ def calis(n):
                     kontrol+=sum((x>=0)==bool(y) for x,y in zip(p[t[7]],gt[t[6]]))
             old=dict(sekiz=kontrol,son=r['son'],hasar=r['benzersiz_kayip'],iki_yon=r['iki_yon'],istek=r['istenen'],cam=r['tum_kamera'])
         assert len({(t['istek'],t['cam']) for t in z.values()})==1
-        stats.append(dict(n=n,ortam=ad,z=z,t150=old,kayit=len(paket),yeniden=kes))
+        # Son katsayıları kaydetmeden, başlangıca göre değişimi burada ölç.
+        stats.append(dict(n=n,ortam=ad,z=z,ust_degisti=o.q!=H['theta'],
+                          t150=old,kayit=len(paket),yeniden=kes))
         log.extend(sat)
     return stats,log,ornek
 
