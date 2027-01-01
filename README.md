@@ -2,13 +2,19 @@
 
 **Deneyimden öğrenen küçük bir ağ, ne zaman hafızasına bakacağını ve ne zaman daha çok hesap yapacağını öğrenebilir mi?**
 
-Mustafa Akbaş · Son kabul AVUL 0.2 · Araştırma T170 · 29 Aralık 2026
+Mustafa Akbaş · Son kabul AVUL 0.2 · T serisi T170 · M serisi M11/J12 · 1 Ocak 2027
+
+## Son çalışma · J1 belleği ile 12 tur
+
+[**Deney, sonuçlar ve tekrar kılavuzu**](deneyler/M11_J12/) · [Tek dosyalık CPU paketi](deneyler/AVUL_M11_J12_CPU.zip?raw=true) · [Ölçümleri doğrula](deneyler/M11_J12/sayim.py)
+
+Sekiz örnekten 64 yeni sonuç tahmin eden beş ağ, aynı 440 görev ve üç başlangıçla karşılaştırıldı. J12, 360 ana görevde %15,57 tek soru doğruluğuna ulaştı. Eğitimde bulunmayan iki ailede %5,19 ile küçük Transformer’ın (%5,99) gerisinde kaldı. Hiçbir ağ bir görevin tamamını çözemedi. M11 referans olarak korundu. Bu ayrı araştırma hattı T serisinin kabul kararını değiştirmiyor.
 
 [**Deney numarasına git**](arsiv/README.md)　·　[**Konuya göre bul**](arsiv/konular.md)　·　[**Karara göre bul**](arsiv/kararlar.md)　·　[**Arama kılavuzu**](arsiv/KILAVUZ.md)
 
 | Nerede kaldık? | Kayıt | Karar |
 |---|---|---|
-| Son deney | [T170 · AVUL 0.4](arsiv/0101-0200/0161-0170.md#t170) | 3/6 ortam geçti. Sağlam anılar daha iyi korundu. Gerçek değişimler daha sık kaçırıldı. |
+| Son T deneyi | [T170 · AVUL 0.4](arsiv/0101-0200/0161-0170.md#t170) | 3/6 ortam geçti. Sağlam anılar daha iyi korundu. Gerçek değişimler daha sık kaçırıldı. |
 | Son kabul | [T90 · AVUL 0.2](deneyler/seriler/T81-T90/SONUC.md) | 22/22 koşul geçti. Sekiz öğrenci de kaldığı yerden devam etti. |
 | Korunan yedek | [T28](deneyler/5A/TURLAR.md#t28) | Yeni bağ kurabilen 5A sürümü. Sonraki modellerin karşılaştırma noktası. |
 
