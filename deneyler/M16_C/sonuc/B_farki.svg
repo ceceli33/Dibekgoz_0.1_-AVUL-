@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="485" viewBox="0 0 1020 485" role="img" aria-labelledby="title desc">
+<title id="title">M16-C, B ailesindeki doğruluk farkları</title>
+<desc id="desc">Sıfırın sağında M16-C, solunda karşılaştırıcı daha yüksek doğruluğa sahip. Çizgiler eşli yüzde 95 aralıklarını gösterir.</desc>
+<rect width="1020" height="485" rx="16" fill="#f6f8fc" />
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="28" y="42" text-anchor="start" font-size="26" fill="#16324a" font-weight="700">Doğrusal B ailesinde M16-C ne kadar ilerledi?</text>
+<text x="28" y="75" text-anchor="start" font-size="18" fill="#16324a" font-weight="400">M16-C eksi karşılaştırıcı  ·  Yüzde puan  ·  4.000 adım  ·  Temiz gözlemler</text>
+<line x1="228" y1="107" x2="228" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="228" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">−6</text>
+<line x1="312" y1="107" x2="312" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="312" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">−4</text>
+<line x1="396" y1="107" x2="396" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="396" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">−2</text>
+<line x1="480" y1="107" x2="480" y2="384" stroke="#203a51" stroke-width="2" />
+<text x="480" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">0</text>
+<line x1="564" y1="107" x2="564" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="564" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">2</text>
+<line x1="648" y1="107" x2="648" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="648" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">4</text>
+<line x1="732" y1="107" x2="732" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="732" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">6</text>
+<line x1="816" y1="107" x2="816" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="816" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">8</text>
+<line x1="900" y1="107" x2="900" y2="384" stroke="#aab8ca" stroke-width="1" />
+<text x="900" y="409" text-anchor="middle" font-size="16" fill="#16324a" font-weight="400">10</text>
+<text x="28" y="135" text-anchor="start" font-size="19" fill="#16324a" font-weight="600">M15-C</text>
+<line x1="615.2" y1="129" x2="705.74" y2="129" stroke="#00695f" stroke-width="4" />
+<line x1="615.2" y1="122" x2="615.2" y2="136" stroke="#00695f" stroke-width="2" />
+<line x1="705.74" y1="122" x2="705.74" y2="136" stroke="#00695f" stroke-width="2" />
+<circle cx="659.86" cy="129" r="7" fill="#00695f" />
+<text x="986" y="135" text-anchor="end" font-size="19" fill="#00695f" font-weight="700">+4,28</text>
+<text x="28" y="181" text-anchor="start" font-size="19" fill="#16324a" font-weight="600">M14-C</text>
+<line x1="583.3" y1="175" x2="696.93" y2="175" stroke="#00695f" stroke-width="4" />
+<line x1="583.3" y1="168" x2="583.3" y2="182" stroke="#00695f" stroke-width="2" />
+<line x1="696.93" y1="168" x2="696.93" y2="182" stroke="#00695f" stroke-width="2" />
+<circle cx="639.51" cy="175" r="7" fill="#00695f" />
+<text x="986" y="181" text-anchor="end" font-size="19" fill="#00695f" font-weight="700">+3,80</text>
+<text x="28" y="227" text-anchor="start" font-size="19" fill="#16324a" font-weight="600">G4</text>
+<line x1="260.95" y1="221" x2="376.09" y2="221" stroke="#ad4219" stroke-width="4" />
+<line x1="260.95" y1="214" x2="260.95" y2="228" stroke="#ad4219" stroke-width="2" />
+<line x1="376.09" y1="214" x2="376.09" y2="228" stroke="#ad4219" stroke-width="2" />
+<circle cx="318.67" cy="221" r="7" fill="#ad4219" />
+<text x="986" y="227" text-anchor="end" font-size="19" fill="#ad4219" font-weight="700">−3,84</text>
+<text x="28" y="273" text-anchor="start" font-size="19" fill="#16324a" font-weight="600">Tek kurulum</text>
+<line x1="505.82" y1="267" x2="582.39" y2="267" stroke="#00695f" stroke-width="4" />
+<line x1="505.82" y1="260" x2="505.82" y2="274" stroke="#00695f" stroke-width="2" />
+<line x1="582.39" y1="260" x2="582.39" y2="274" stroke="#00695f" stroke-width="2" />
+<circle cx="543.5" cy="267" r="7" fill="#00695f" />
+<text x="986" y="273" text-anchor="end" font-size="19" fill="#00695f" font-weight="700">+1,51</text>
+<text x="28" y="319" text-anchor="start" font-size="19" fill="#16324a" font-weight="600">Her tur</text>
+<line x1="305.91" y1="313" x2="382.17" y2="313" stroke="#ad4219" stroke-width="4" />
+<line x1="305.91" y1="306" x2="305.91" y2="320" stroke="#ad4219" stroke-width="2" />
+<line x1="382.17" y1="306" x2="382.17" y2="320" stroke="#ad4219" stroke-width="2" />
+<circle cx="344.19" cy="313" r="7" fill="#ad4219" />
+<text x="986" y="319" text-anchor="end" font-size="19" fill="#ad4219" font-weight="700">−3,23</text>
+<text x="28" y="365" text-anchor="start" font-size="19" fill="#16324a" font-weight="600">Transformer</text>
+<line x1="732.17" y1="359" x2="871.32" y2="359" stroke="#00695f" stroke-width="4" />
+<line x1="732.17" y1="352" x2="732.17" y2="366" stroke="#00695f" stroke-width="2" />
+<line x1="871.32" y1="352" x2="871.32" y2="366" stroke="#00695f" stroke-width="2" />
+<circle cx="799.62" cy="359" r="7" fill="#00695f" />
+<text x="986" y="365" text-anchor="end" font-size="19" fill="#00695f" font-weight="700">+7,61</text>
+<text x="28" y="456" text-anchor="start" font-size="17" fill="#16324a" font-weight="400">Noktalar ortalama farkı, çizgiler 20.000 eşli örneklemeden elde edilen %95 aralığı gösterir.</text>
+</g></svg>

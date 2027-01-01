@@ -1,0 +1,198 @@
+{
+  "gates": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "decision": "VETO",
+  "integrity": {
+    "parameters": {
+      "m16": 17366,
+      "once16": 17366,
+      "always16": 17366,
+      "g4": 17366,
+      "m14": 17298,
+      "transform": 17377,
+      "m15": 17318
+    },
+    "deployed_bytes": 79574,
+    "max_grad_error": 3.699542015025954e-10,
+    "max_input_test_error": 1.52587890625e-05,
+    "isolated_max": 0.0,
+    "isolated_disagreements": 0,
+    "peak_allocation_B": [
+      36588,
+      267080,
+      2098860
+    ]
+  },
+  "archive_commitments": {
+    "private_experiment_sha256": "8d23383928e8424e8201d9ad502bf35c044d51fcdb9d092cb3b6a762d9f8ad97",
+    "private_model_sha256": "70f952439017a3db387b5cab8daede84a41a2c6fb99d63eda6eed6ceaa7de9c6",
+    "acceptance_sha256": "e3746ad502e05f450dfeea1e31bf425cd73ca499ca179398c2e7b7948f476cdb",
+    "record100_sha256": "a77d0a5e1582ff75cf4df954b56d20eaaea21051318c8d2be83ac2c760c68af5"
+  },
+  "data_sha256": {
+    "trainpool.npz": "b5784749c98a68cc26f16a91ad60209915ab18009c3a3474467f48cd8add7e98",
+    "yeni.jsonl": "4b21426bb4a762cd2a36449a0e13acc5884491792d6ab9c30b0df9a7ca824ffe",
+    "oldB.jsonl": "ad803a1c6a9bff5fc17375dad2582c2bd71b770066c559622a3d07aa180595d6"
+  },
+  "fixed_stream_sha256": {
+    "111": "c7c5f98482397a0c3d913ae1cbf6e01ef3491504623ccbc30c128095c54d851d",
+    "222": "9955da00e73e9c80dd1c8f1f953868a4cb21c23af4d1697effa4093d5a1fa216",
+    "333": "8409763834f7fcf7b91b16391a60c982854b855820b3991d116fada3e1182a27"
+  },
+  "old_B": {
+    "m16": {
+      "obs": 17.26707175925926,
+      "bad": 10.23582175925926
+    },
+    "once16": {
+      "obs": 15.625,
+      "bad": 9.714988425925926
+    },
+    "always16": {
+      "obs": 21.18778935185185,
+      "bad": 11.595775462962964
+    },
+    "g4": {
+      "obs": 22.489872685185187,
+      "bad": 12.83275462962963
+    },
+    "m14": {
+      "obs": 11.552372685185185,
+      "bad": 8.92650462962963
+    },
+    "transform": {
+      "obs": 7.125289351851852,
+      "bad": 6.8359375
+    },
+    "m15": {
+      "obs": 11.458333333333334,
+      "bad": 8.579282407407407
+    },
+    "recovery": 52.65573770491803
+  },
+  "unseen_directions": {
+    "m16": {
+      "obs": {
+        "correct": 1625,
+        "N": 13824,
+        "pct": 11.754918981481481,
+        "full": 0
+      },
+      "bad": {
+        "correct": 1195,
+        "N": 13824,
+        "pct": 8.644386574074074,
+        "full": 0
+      }
+    },
+    "once16": {
+      "obs": {
+        "correct": 1478,
+        "N": 13824,
+        "pct": 10.691550925925926,
+        "full": 0
+      },
+      "bad": {
+        "correct": 1056,
+        "N": 13824,
+        "pct": 7.638888888888889,
+        "full": 0
+      }
+    },
+    "always16": {
+      "obs": {
+        "correct": 2013,
+        "N": 13824,
+        "pct": 14.561631944444445,
+        "full": 0
+      },
+      "bad": {
+        "correct": 1341,
+        "N": 13824,
+        "pct": 9.700520833333332,
+        "full": 0
+      }
+    },
+    "g4": {
+      "obs": {
+        "correct": 2187,
+        "N": 13824,
+        "pct": 15.8203125,
+        "full": 0
+      },
+      "bad": {
+        "correct": 1510,
+        "N": 13824,
+        "pct": 10.923032407407407,
+        "full": 0
+      }
+    },
+    "m14": {
+      "obs": {
+        "correct": 1179,
+        "N": 13824,
+        "pct": 8.528645833333332,
+        "full": 0
+      },
+      "bad": {
+        "correct": 903,
+        "N": 13824,
+        "pct": 6.532118055555555,
+        "full": 0
+      }
+    },
+    "transform": {
+      "obs": {
+        "correct": 807,
+        "N": 13824,
+        "pct": 5.837673611111112,
+        "full": 0
+      },
+      "bad": {
+        "correct": 741,
+        "N": 13824,
+        "pct": 5.360243055555555,
+        "full": 0
+      }
+    },
+    "m15": {
+      "obs": {
+        "correct": 1235,
+        "N": 13824,
+        "pct": 8.933738425925926,
+        "full": 0
+      },
+      "bad": {
+        "correct": 929,
+        "N": 13824,
+        "pct": 6.720196759259259,
+        "full": 0
+      }
+    }
+  },
+  "B_totals": {
+    "common_clean": 713,
+    "m16": {
+      "both_views": 188,
+      "retained": 477,
+      "common_retained": 222
+    },
+    "g4": {
+      "both_views": 226,
+      "retained": 709,
+      "common_retained": 246
+    }
+  }
+}

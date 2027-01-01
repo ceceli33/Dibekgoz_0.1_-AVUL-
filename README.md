@@ -2,9 +2,17 @@
 
 **Deneyimden öğrenen küçük bir ağ, ne zaman hafızasına bakacağını ve ne zaman daha çok hesap yapacağını öğrenebilir mi?**
 
-Mustafa Akbaş · Son kabul AVUL 0.2 · T serisi T170 · M serisi M11/J12 · 1 Ocak 2027
+Mustafa Akbaş · Son kabul AVUL 0.2 · T serisi T170 · M serisi M16-C · 1 Ocak 2027
 
-## Son çalışma · J1 belleği ile 12 tur
+## M16-C · Dört gruplu bellek ne sıklıkla yenilenmeli?
+
+[**Deney ve çalıştırma kılavuzu**](deneyler/M16_C/) · [CPU paketini indir](deneyler/AVUL_M16_C_CPU.zip?raw=true) · [Yöntem](deneyler/M16_C/YONTEM.md) · [Atıf ve sürüm kaydı](deneyler/M16_C/KAYIT.md)
+
+Yedi küçük ağı aynı sentetik görevlerde üçer başlangıçla karşılaştırdık. M16-C, 12 tur boyunca her turda yeni iletiler üretti. Bağlantıları 1. ve 7. turlarda yeniden kurdu. 4.000 eğitim adımında doğrusal B ailesindeki doğruluk M15-C’de %9,30, M16-C’de %13,59 ve G4’te %17,43 oldu. M16-C, aradaki kaybın %52,72’sini geri aldı. İlk hız ölçümünde M14-C ile medyan süreler çok yakındı. Ek ölçümde M14-C öne geçti.
+
+**Araştırma sonucu · VETO.** M16-C, 12 koşulun 4’ünü geçti. 1.296 temiz görevden hiçbirinde 64 yanıtın tümü doğru çıkmadı. Önceki kabul kararı korunuyor. [Sayım kodu](deneyler/M16_C/sayim.py) arşiv sonuçlarını eğitim gerektirmeden denetler.
+
+## M11/J12 · J1 belleği ile 12 tur
 
 [**Deney, sonuçlar ve tekrar kılavuzu**](deneyler/M11_J12/) · [Tek dosyalık CPU paketi](deneyler/AVUL_M11_J12_CPU.zip?raw=true) · [Ölçümleri doğrula](deneyler/M11_J12/sayim.py)
 
