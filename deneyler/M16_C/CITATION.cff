@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Bu deneyden yararlanırken M16-C sürümünü ve çalıştırdığınız Git kaydını belirtin."
+type: software
+title: "AVUL M16-C · Dört gruplu bellekte bağlantı yenileme"
+authors:
+  - family-names: "Akbaş"
+    given-names: "Mustafa"
+version: "M16-C"
+date-released: 2027-01-01
+repository-code: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-"
+url: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/tree/main/deneyler/M16_C"
+license-url: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/LICENSE.md"
+keywords:
+  - recurrent neural networks
+  - associative memory
+  - reproducibility
+  - CPU

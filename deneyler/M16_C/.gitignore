@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.npz
+!/kod/arsiv.npz
+/deneme/
+/prova/
+/sabit/
+/zaman/
+/tek/
