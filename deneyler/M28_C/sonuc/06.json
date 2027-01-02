@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "sha256": {
+    "motor/bag.py": "d3dfb05beb1593e8599aed11743d90be486e1197d4c622935bd55d39c7956a46",
+    "bellek.py": "de09b7f5ff94d86619389c7dd6e6aa70de7fc1782d111b407ad9f4678fd05791"
+  },
+  "dunya": 32,
+  "olay": 256,
+  "uc_degerler": [
+    -128,
+    127
+  ],
+  "sira_ve_tekrar": true,
+  "bayt": 58031,
+  "tek_bit_reddi": true
+}

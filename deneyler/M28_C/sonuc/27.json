@@ -1,0 +1,42 @@
+{
+  "kabul_disi": true,
+  "kume": "B",
+  "kok": 280127,
+  "dunya": 128,
+  "sahne": "4+2",
+  "cift": 110,
+  "sifir_ortalama": 18,
+  "kurulan_nokta": 440,
+  "sonuc": {
+    "C111": {
+      "ilk": 110,
+      "ters": 110,
+      "birlikte": 110,
+      "karsi_otelenen": 440,
+      "yon_uyum": 440,
+      "ortalama_hata": 0.037558285434162036,
+      "en_buyuk_hata": 0.4160909116577216,
+      "yer_degisim_hatasi_en_cok_bir": 440
+    },
+    "C222": {
+      "ilk": 110,
+      "ters": 110,
+      "birlikte": 110,
+      "karsi_otelenen": 440,
+      "yon_uyum": 440,
+      "ortalama_hata": 0.041766747205966,
+      "en_buyuk_hata": 0.5734964218301494,
+      "yer_degisim_hatasi_en_cok_bir": 436
+    },
+    "C333": {
+      "ilk": 110,
+      "ters": 110,
+      "birlikte": 110,
+      "karsi_otelenen": 440,
+      "yon_uyum": 440,
+      "ortalama_hata": 0.04909206018302751,
+      "en_buyuk_hata": 0.6634316433053098,
+      "yer_degisim_hatasi_en_cok_bir": 436
+    }
+  }
+}

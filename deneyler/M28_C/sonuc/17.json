@@ -1,0 +1,30 @@
+{
+  "uzman": 17,
+  "ok": true,
+  "counts": {
+    "satir": 100,
+    "bag": 100,
+    "kayit": 300,
+    "sonlu_kayip": 600,
+    "kontrol_noktasi": 21,
+    "eslesen_model": 3,
+    "eslesen_dizi": 30,
+    "dondu": 27
+  },
+  "tohumlar": [
+    111,
+    222,
+    333
+  ],
+  "turlar": [
+    1,
+    20,
+    40,
+    60,
+    80,
+    99,
+    100
+  ],
+  "son_ozet": "7e5b51d59e9d899bd18f49479f752b88c7c947d003b3e0d5e07034efe2c8abe3",
+  "teslim": "C111"
+}

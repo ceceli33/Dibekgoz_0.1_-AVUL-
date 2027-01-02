@@ -1,0 +1,27 @@
+{
+  "A": {
+    "dunya": 256,
+    "gecmis": 512,
+    "gecmis_nokta": 57344,
+    "amac_turu": 8,
+    "ilk_etiket": 32256,
+    "son_etiket": 7168,
+    "zayif": 1792,
+    "guclu": 1792,
+    "koordinat": 39424,
+    "hata": 0
+  },
+  "B": {
+    "dunya": 256,
+    "gecmis": 512,
+    "gecmis_nokta": 57344,
+    "amac_turu": 8,
+    "ilk_etiket": 32256,
+    "son_etiket": 7168,
+    "zayif": 1792,
+    "guclu": 1792,
+    "koordinat": 39424,
+    "hata": 0
+  },
+  "ok": true
+}

@@ -1,0 +1,172 @@
+{
+  "uzman": 14,
+  "ok": true,
+  "teslim": "C111",
+  "toplam_bayt": 74630,
+  "parametre": 506,
+  "kaynak": {
+    "motor/__init__.py": 0,
+    "motor/ag.py": 2499,
+    "motor/bag.py": 6471,
+    "motor/hafiza.py": 1219
+  },
+  "tohumlar": {
+    "C111": {
+      "kaynak_bayt": 10189,
+      "agirlik_bayt": 6410,
+      "durum_bayt": 58031,
+      "toplam_bayt": 74630,
+      "ok": true,
+      "parametre": 506,
+      "ornekler": [
+        {
+          "indis": 0,
+          "ilk": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "son": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "durum_bayt": 58031,
+          "soguk_tepe_bayt": 484696,
+          "sicak_tepe_bayt": 111240,
+          "soguk_ms": 2.45264,
+          "p50_ms": 0.18607800000000002,
+          "p95_ms": 0.23469339999999997
+        }
+      ]
+    },
+    "C222": {
+      "kaynak_bayt": 10189,
+      "agirlik_bayt": 6410,
+      "durum_bayt": 58031,
+      "toplam_bayt": 74630,
+      "ok": true,
+      "parametre": 506,
+      "ornekler": [
+        {
+          "indis": 0,
+          "ilk": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "son": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "durum_bayt": 58031,
+          "soguk_tepe_bayt": 482648,
+          "sicak_tepe_bayt": 111240,
+          "soguk_ms": 2.334914,
+          "p50_ms": 0.18962800000000002,
+          "p95_ms": 0.2519957
+        }
+      ]
+    },
+    "C333": {
+      "kaynak_bayt": 10189,
+      "agirlik_bayt": 6410,
+      "durum_bayt": 58031,
+      "toplam_bayt": 74630,
+      "ok": true,
+      "parametre": 506,
+      "ornekler": [
+        {
+          "indis": 0,
+          "ilk": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "son": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "durum_bayt": 58031,
+          "soguk_tepe_bayt": 482648,
+          "sicak_tepe_bayt": 111240,
+          "soguk_ms": 2.257648,
+          "p50_ms": 0.1866295,
+          "p95_ms": 0.24838369999999996
+        }
+      ]
+    }
+  },
+  "sinir_bayt": 1000000,
+  "girdi": "uret(1, 0) içindeki ilk dünya. Her çağrı iki bakışı birlikte içerir. Bu çağrılar doğruluk sınavına girmez.",
+  "bellek": "Yüklemeden sonraki ilk ve ikinci Motor.calis çağrısının tracemalloc ile ölçülen ek tepe baytları. Toplam süreç belleği kapsam dışıdır.",
+  "sure": "Ayrı yüklemeden sonra izleme kapalıyken ilk çağrı ve 100 sıcak çağrının ortancası ile 95. yüzdelik değeri (ms)."
+}

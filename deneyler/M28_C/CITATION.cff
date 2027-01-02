@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "M28-C sürümünü ve incelediğiniz Git kaydının kimliğini belirtin."
+type: software
+title: "AVUL M28-C · Seçici koruma ve kısmi yeniden inşa"
+authors:
+  - family-names: "Akbaş"
+    given-names: "Mustafa"
+version: "M28-C"
+date-released: 2027-01-02
+repository-code: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-"
+url: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/tree/main/deneyler/M28_C"
+license-url: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/LICENSE.md"
+keywords:
+  - associative memory
+  - selective reconstruction
+  - reproducibility
+  - CPU

@@ -1,0 +1,89 @@
+{
+  "kabul_disi": true,
+  "kume": "B",
+  "kok": 280124,
+  "dunya": 128,
+  "secim": "Her gizlenen tür için yalnız iki doğru eylem dizisi farklıysa eşe dahil edilir.",
+  "yontem": "Eksik türün tüm geçmiş olayları, kalan ilk olayla değiştirilir.",
+  "turler": [
+    {
+      "tur": 1,
+      "ayri_hedefli_es": 119,
+      "ayni_girdi": 119,
+      "tekil": 238,
+      "sonuclar": {
+        "111": {
+          "eksik_tekil": 72,
+          "eksik_cift": 0,
+          "tam_tekil": 238,
+          "tam_cift": 119
+        },
+        "222": {
+          "eksik_tekil": 119,
+          "eksik_cift": 0,
+          "tam_tekil": 238,
+          "tam_cift": 119
+        },
+        "333": {
+          "eksik_tekil": 111,
+          "eksik_cift": 0,
+          "tam_tekil": 238,
+          "tam_cift": 119
+        }
+      }
+    },
+    {
+      "tur": 2,
+      "ayri_hedefli_es": 123,
+      "ayni_girdi": 123,
+      "tekil": 246,
+      "sonuclar": {
+        "111": {
+          "eksik_tekil": 76,
+          "eksik_cift": 0,
+          "tam_tekil": 246,
+          "tam_cift": 123
+        },
+        "222": {
+          "eksik_tekil": 123,
+          "eksik_cift": 0,
+          "tam_tekil": 246,
+          "tam_cift": 123
+        },
+        "333": {
+          "eksik_tekil": 110,
+          "eksik_cift": 0,
+          "tam_tekil": 246,
+          "tam_cift": 123
+        }
+      }
+    },
+    {
+      "tur": 3,
+      "ayri_hedefli_es": 120,
+      "ayni_girdi": 120,
+      "tekil": 240,
+      "sonuclar": {
+        "111": {
+          "eksik_tekil": 79,
+          "eksik_cift": 0,
+          "tam_tekil": 240,
+          "tam_cift": 120
+        },
+        "222": {
+          "eksik_tekil": 120,
+          "eksik_cift": 0,
+          "tam_tekil": 240,
+          "tam_cift": 120
+        },
+        "333": {
+          "eksik_tekil": 112,
+          "eksik_cift": 0,
+          "tam_tekil": 240,
+          "tam_cift": 120
+        }
+      }
+    }
+  ],
+  "ok": true
+}

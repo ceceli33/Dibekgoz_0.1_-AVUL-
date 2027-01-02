@@ -1,0 +1,46 @@
+{
+  "kabul_disi": true,
+  "kume": "B",
+  "kok": 280126,
+  "dunya": 128,
+  "sahne": "4+2",
+  "secim": "Yalnız E satırlarından tür belirlenir. Aynı türün ilk olayı o türdeki tüm yuvalara yazılır.",
+  "sonuc": {
+    "C111": {
+      "ozgun": {
+        "eylem": 128,
+        "cizim": 128,
+        "ortalama_hata": 0.009262656647471666
+      },
+      "uc_farkli_olay": {
+        "eylem": 128,
+        "cizim": 128,
+        "ortalama_hata": 0.009520218272557116
+      }
+    },
+    "C222": {
+      "ozgun": {
+        "eylem": 128,
+        "cizim": 128,
+        "ortalama_hata": 0.009089574321278961
+      },
+      "uc_farkli_olay": {
+        "eylem": 128,
+        "cizim": 128,
+        "ortalama_hata": 0.009244924152963237
+      }
+    },
+    "C333": {
+      "ozgun": {
+        "eylem": 128,
+        "cizim": 128,
+        "ortalama_hata": 0.008753757831817524
+      },
+      "uc_farkli_olay": {
+        "eylem": 128,
+        "cizim": 128,
+        "ortalama_hata": 0.00927996282106783
+      }
+    }
+  }
+}

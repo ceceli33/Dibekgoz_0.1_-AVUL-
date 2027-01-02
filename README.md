@@ -2,7 +2,15 @@
 
 **Deneyimden öğrenen küçük bir ağ, ne zaman hafızasına bakacağını ve ne zaman daha çok hesap yapacağını öğrenebilir mi?**
 
-Mustafa Akbaş · T serisi T170 · T serisinde son kabul AVUL 0.2 · M serisi M25-C · 2 Ocak 2027
+Mustafa Akbaş · T serisi T170 · T serisinde son kabul AVUL 0.2 · M serisi M28-C · 2 Ocak 2027
+
+## M28-C · Seçici koruma ve kısmi yeniden inşa
+
+[**Deney ve çalıştırma kılavuzu**](deneyler/M28_C/) · [CPU paketini indir](deneyler/AVUL_M28_C_CPU.zip?raw=true) · [Yöntem](deneyler/M28_C/YONTEM.md) · [Kayıt ve atıf](deneyler/M28_C/KAYIT.md)
+
+Bir çizimin iki değerli parçası değiştiğinde ağ kalan dört parçayı onların çevresinde yeniden kurabilir mi? Bağlarca 9 ile çalışan tek ağ, eğitimde görmediği altı hareketli nokta içeren 512 çizimde iki parçayı korudu ve dördünü doğru konuma taşıdı. Üç ayrı eğitim de bu sonucu verdi. Motorun kaynakları, tek ağırlık dosyası ve dolu kalıcı belleği toplam 74.630 bayt.
+
+**M28-C için önceden belirlenen 12 koşul geçti.** [Ek ölçek sınavında](deneyler/M28_C/sonuc/25.json) hareketler yarıya indiğinde üç eğitimde de 128 çizimin hiçbiri tam doğru çıkmadı. [Hata incelemesi](deneyler/M28_C/sonuc/29.json) 380 zayıf hareketin tümünün sabit sanıldığını gösterdi. Görev sentetiktir. T serisinin önceki kabulü korunuyor.
 
 ## M25-C · Bütünü hatırlamak ve ne zaman duracağını öğrenmek
 

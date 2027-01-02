@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "kaynak": "uret(1,0,n=32)",
+  "kosul": [
+    "ek yok",
+    "F",
+    "-F"
+  ],
+  "tohumlar": {
+    "C111": {
+      "ok": true,
+      "dunya": 32,
+      "motor_cagri": 96,
+      "ek_cagri": 64,
+      "son_eylemi_degisen_dunya": 32,
+      "hata": {
+        "sira": 0,
+        "sayac": 0,
+        "bellek": 0,
+        "ilk": 0,
+        "puan": 0,
+        "yer": 0,
+        "alan": 0
+      }
+    },
+    "C222": {
+      "ok": true,
+      "dunya": 32,
+      "motor_cagri": 96,
+      "ek_cagri": 64,
+      "son_eylemi_degisen_dunya": 32,
+      "hata": {
+        "sira": 0,
+        "sayac": 0,
+        "bellek": 0,
+        "ilk": 0,
+        "puan": 0,
+        "yer": 0,
+        "alan": 0
+      }
+    },
+    "C333": {
+      "ok": true,
+      "dunya": 32,
+      "motor_cagri": 96,
+      "ek_cagri": 64,
+      "son_eylemi_degisen_dunya": 32,
+      "hata": {
+        "sira": 0,
+        "sayac": 0,
+        "bellek": 0,
+        "ilk": 0,
+        "puan": 0,
+        "yer": 0,
+        "alan": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "dunya": 64,
+  "olay": 512,
+  "uc_degerler": [
+    -128,
+    127
+  ],
+  "bayt": 58031,
+  "ayni_kayit": 64,
+  "capraz_yukleme": 256,
+  "sira_ve_tekrar": true,
+  "tek_bit_reddi": 128
+}

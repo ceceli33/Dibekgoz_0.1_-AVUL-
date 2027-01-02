@@ -1,0 +1,66 @@
+{
+  "kabul_disi": true,
+  "kume": "B",
+  "kok": 280125,
+  "dunya": 128,
+  "sahne": "4+2",
+  "yontem": "D ve E birlikte ölçeklenip en yakın tamsayıya yuvarlandı. Geçmiş ve R sabit. Konum toleransı 1 birim.",
+  "sonuc": {
+    "0.5": {
+      "C111": {
+        "eylem": 0,
+        "cizim": 0
+      },
+      "C222": {
+        "eylem": 0,
+        "cizim": 0
+      },
+      "C333": {
+        "eylem": 0,
+        "cizim": 0
+      }
+    },
+    "1": {
+      "C111": {
+        "eylem": 128,
+        "cizim": 128
+      },
+      "C222": {
+        "eylem": 128,
+        "cizim": 128
+      },
+      "C333": {
+        "eylem": 128,
+        "cizim": 128
+      }
+    },
+    "1.5": {
+      "C111": {
+        "eylem": 128,
+        "cizim": 74
+      },
+      "C222": {
+        "eylem": 128,
+        "cizim": 65
+      },
+      "C333": {
+        "eylem": 128,
+        "cizim": 57
+      }
+    },
+    "2": {
+      "C111": {
+        "eylem": 128,
+        "cizim": 79
+      },
+      "C222": {
+        "eylem": 128,
+        "cizim": 56
+      },
+      "C333": {
+        "eylem": 128,
+        "cizim": 55
+      }
+    }
+  }
+}

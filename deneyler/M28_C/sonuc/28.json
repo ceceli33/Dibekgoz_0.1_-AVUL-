@@ -1,0 +1,135 @@
+{
+  "kabul_disi": true,
+  "kume": "A",
+  "kok": 280128,
+  "dunya": 128,
+  "yontem": "İlk k dünyada ek tanık yanıltıcı. Girdiler aynı, dış hedef yanıltıcıda 8, dürüstte 10. Güvenilirlik bilgisi yok.",
+  "sonuc": {
+    "C111": {
+      "0": {
+        "dondur": {
+          "eylem": 0,
+          "cizim": 0
+        },
+        "guncelle": {
+          "eylem": 128,
+          "cizim": 128
+        }
+      },
+      "32": {
+        "dondur": {
+          "eylem": 32,
+          "cizim": 32
+        },
+        "guncelle": {
+          "eylem": 96,
+          "cizim": 96
+        }
+      },
+      "64": {
+        "dondur": {
+          "eylem": 64,
+          "cizim": 64
+        },
+        "guncelle": {
+          "eylem": 64,
+          "cizim": 64
+        }
+      },
+      "128": {
+        "dondur": {
+          "eylem": 128,
+          "cizim": 128
+        },
+        "guncelle": {
+          "eylem": 0,
+          "cizim": 0
+        }
+      }
+    },
+    "C222": {
+      "0": {
+        "dondur": {
+          "eylem": 0,
+          "cizim": 0
+        },
+        "guncelle": {
+          "eylem": 128,
+          "cizim": 128
+        }
+      },
+      "32": {
+        "dondur": {
+          "eylem": 32,
+          "cizim": 32
+        },
+        "guncelle": {
+          "eylem": 96,
+          "cizim": 96
+        }
+      },
+      "64": {
+        "dondur": {
+          "eylem": 64,
+          "cizim": 64
+        },
+        "guncelle": {
+          "eylem": 64,
+          "cizim": 64
+        }
+      },
+      "128": {
+        "dondur": {
+          "eylem": 128,
+          "cizim": 128
+        },
+        "guncelle": {
+          "eylem": 0,
+          "cizim": 0
+        }
+      }
+    },
+    "C333": {
+      "0": {
+        "dondur": {
+          "eylem": 0,
+          "cizim": 0
+        },
+        "guncelle": {
+          "eylem": 128,
+          "cizim": 128
+        }
+      },
+      "32": {
+        "dondur": {
+          "eylem": 32,
+          "cizim": 32
+        },
+        "guncelle": {
+          "eylem": 96,
+          "cizim": 96
+        }
+      },
+      "64": {
+        "dondur": {
+          "eylem": 64,
+          "cizim": 64
+        },
+        "guncelle": {
+          "eylem": 64,
+          "cizim": 64
+        }
+      },
+      "128": {
+        "dondur": {
+          "eylem": 128,
+          "cizim": 128
+        },
+        "guncelle": {
+          "eylem": 0,
+          "cizim": 0
+        }
+      }
+    }
+  }
+}

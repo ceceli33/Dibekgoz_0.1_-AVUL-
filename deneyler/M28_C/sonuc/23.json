@@ -1,0 +1,93 @@
+{
+  "kabul_disi": true,
+  "kume": "A",
+  "kok": 280123,
+  "dunya": 128,
+  "sahne": "4+2",
+  "sonuc": {
+    "0": {
+      "C111": {
+        "eylem": 128,
+        "cizim": 128
+      },
+      "C222": {
+        "eylem": 128,
+        "cizim": 128
+      },
+      "C333": {
+        "eylem": 128,
+        "cizim": 128
+      }
+    },
+    "1": {
+      "C111": {
+        "eylem": 101,
+        "cizim": 84
+      },
+      "C222": {
+        "eylem": 101,
+        "cizim": 84
+      },
+      "C333": {
+        "eylem": 102,
+        "cizim": 87
+      }
+    },
+    "2": {
+      "C111": {
+        "eylem": 65,
+        "cizim": 52
+      },
+      "C222": {
+        "eylem": 64,
+        "cizim": 49
+      },
+      "C333": {
+        "eylem": 64,
+        "cizim": 51
+      }
+    },
+    "3": {
+      "C111": {
+        "eylem": 23,
+        "cizim": 10
+      },
+      "C222": {
+        "eylem": 16,
+        "cizim": 11
+      },
+      "C333": {
+        "eylem": 19,
+        "cizim": 10
+      }
+    },
+    "4": {
+      "C111": {
+        "eylem": 7,
+        "cizim": 1
+      },
+      "C222": {
+        "eylem": 13,
+        "cizim": 3
+      },
+      "C333": {
+        "eylem": 13,
+        "cizim": 2
+      }
+    },
+    "8": {
+      "C111": {
+        "eylem": 0,
+        "cizim": 0
+      },
+      "C222": {
+        "eylem": 0,
+        "cizim": 0
+      },
+      "C333": {
+        "eylem": 0,
+        "cizim": 0
+      }
+    }
+  }
+}

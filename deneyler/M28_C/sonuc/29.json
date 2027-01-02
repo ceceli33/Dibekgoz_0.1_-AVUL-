@@ -1,0 +1,113 @@
+{
+  "kabul_disi": true,
+  "kume": "B",
+  "kok": 280125,
+  "dunya": 128,
+  "sahne": "4+2",
+  "yontem": "İç temsilde d ve E·d ayrı değiştirildi. Yarım ölçek her iki vektörün birlikte küçültüldüğü 25. deneyden gelir. Sürekli konum puanlanmadı. Sabit sayılan hareketler yalnız altı etkin nokta üzerinden hesaplandı.",
+  "sonuc": {
+    "C111": {
+      "yarim": {
+        "eylem": 0,
+        "etkin_dogru": 388,
+        "etkin_sabit_sanilan": 380,
+        "etkin_toplam": 768,
+        "zayif_sabit": 380,
+        "zayif_toplam": 380
+      },
+      "yalniz_d_tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      },
+      "yalniz_izdusum_tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      },
+      "tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      }
+    },
+    "C222": {
+      "yarim": {
+        "eylem": 0,
+        "etkin_dogru": 388,
+        "etkin_sabit_sanilan": 380,
+        "etkin_toplam": 768,
+        "zayif_sabit": 380,
+        "zayif_toplam": 380
+      },
+      "yalniz_d_tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      },
+      "yalniz_izdusum_tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      },
+      "tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      }
+    },
+    "C333": {
+      "yarim": {
+        "eylem": 0,
+        "etkin_dogru": 388,
+        "etkin_sabit_sanilan": 380,
+        "etkin_toplam": 768,
+        "zayif_sabit": 380,
+        "zayif_toplam": 380
+      },
+      "yalniz_d_tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      },
+      "yalniz_izdusum_tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      },
+      "tam": {
+        "eylem": 128,
+        "etkin_dogru": 768,
+        "etkin_sabit_sanilan": 0,
+        "etkin_toplam": 768,
+        "zayif_sabit": 0,
+        "zayif_toplam": 380
+      }
+    }
+  },
+  "iki_ucta_puan_ve_konum_birebir": true
+}
