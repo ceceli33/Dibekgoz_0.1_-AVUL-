@@ -1,0 +1,58 @@
+{
+  "karar": "KABUL",
+  "gecen": 12,
+  "veto": [],
+  "sayimlar": {
+    "111": {
+      "d_gerekli": 2048,
+      "d_gereksiz": 0,
+      "d_tam": 512,
+      "d_son": 4096,
+      "e_tam": 512,
+      "n_gerekli": 256,
+      "n_gereksiz": 0,
+      "n_son": 512,
+      "U": 512,
+      "G2": 512,
+      "G2_ikinci": 512,
+      "G4": 512,
+      "G4_ikinci": 512,
+      "T": 512,
+      "T3": 511
+    },
+    "222": {
+      "d_gerekli": 2048,
+      "d_gereksiz": 0,
+      "d_tam": 512,
+      "d_son": 4096,
+      "e_tam": 512,
+      "n_gerekli": 256,
+      "n_gereksiz": 0,
+      "n_son": 512,
+      "U": 512,
+      "G2": 512,
+      "G2_ikinci": 512,
+      "G4": 512,
+      "G4_ikinci": 512,
+      "T": 512,
+      "T3": 512
+    },
+    "333": {
+      "d_gerekli": 2048,
+      "d_gereksiz": 0,
+      "d_tam": 512,
+      "d_son": 4096,
+      "e_tam": 512,
+      "n_gerekli": 256,
+      "n_gereksiz": 0,
+      "n_son": 512,
+      "U": 512,
+      "G2": 512,
+      "G2_ikinci": 512,
+      "G4": 512,
+      "G4_ikinci": 512,
+      "T": 512,
+      "T3": 512
+    }
+  }
+}

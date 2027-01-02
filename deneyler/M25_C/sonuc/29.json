@@ -1,0 +1,156 @@
+{
+  "resmi_karara_dahil": false,
+  "dunya": 512,
+  "bedel": 0.08,
+  "aciklama": "Her k için aynı 512 N dünyası. Bugün j karşıt tanıdık simge. Geçmişte yalnız j değişir. Yön sayıları ilk işaretten kontrole A→B, B→A. Yanlış durma dahil tüm eylem ve başarı sayıları dünya adedidir.",
+  "yonler": {
+    "0": [
+      0,
+      0
+    ],
+    "1": [
+      256,
+      256
+    ],
+    "2": [
+      512,
+      512
+    ],
+    "3": [
+      768,
+      768
+    ],
+    "4": [
+      1024,
+      1024
+    ]
+  },
+  "seed": {
+    "111": {
+      "0": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 512,
+        "ilk_dogru": 0,
+        "son_dogru": 0
+      },
+      "1": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 512,
+        "ilk_dogru": 0,
+        "son_dogru": 0
+      },
+      "2": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 203,
+        "ilk_dogru": 309,
+        "son_dogru": 309
+      },
+      "3": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 17,
+        "ilk_dogru": 495,
+        "son_dogru": 495
+      },
+      "4": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 5,
+        "ilk_dogru": 507,
+        "son_dogru": 507
+      }
+    },
+    "222": {
+      "0": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 512,
+        "ilk_dogru": 0,
+        "son_dogru": 0
+      },
+      "1": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 512,
+        "ilk_dogru": 0,
+        "son_dogru": 0
+      },
+      "2": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 220,
+        "ilk_dogru": 292,
+        "son_dogru": 292
+      },
+      "3": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 21,
+        "ilk_dogru": 491,
+        "son_dogru": 491
+      },
+      "4": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 4,
+        "ilk_dogru": 508,
+        "son_dogru": 508
+      }
+    },
+    "333": {
+      "0": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 512,
+        "ilk_dogru": 0,
+        "son_dogru": 0
+      },
+      "1": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 512,
+        "ilk_dogru": 0,
+        "son_dogru": 0
+      },
+      "2": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 216,
+        "ilk_dogru": 296,
+        "son_dogru": 296
+      },
+      "3": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 26,
+        "ilk_dogru": 486,
+        "son_dogru": 486
+      },
+      "4": {
+        "dogru_kanal": 0,
+        "baska_kanal": 0,
+        "dur": 512,
+        "yanlis_dur": 5,
+        "ilk_dogru": 507,
+        "son_dogru": 507
+      }
+    }
+  }
+}

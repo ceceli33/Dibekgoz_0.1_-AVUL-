@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "M25-C sürümünü ve incelediğiniz Git kaydının kimliğini belirtin."
+type: software
+title: "AVUL M25-C · Bütünü hatırlamak ve ne zaman duracağını öğrenmek"
+authors:
+  - family-names: "Akbaş"
+    given-names: "Mustafa"
+version: "M25-C"
+date-released: 2027-01-02
+repository-code: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-"
+url: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/tree/main/deneyler/M25_C"
+license-url: "https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/LICENSE.md"
+keywords:
+  - associative memory
+  - active feature acquisition
+  - reproducibility
+  - CPU

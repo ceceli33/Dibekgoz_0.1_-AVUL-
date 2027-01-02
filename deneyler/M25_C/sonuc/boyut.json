@@ -1,0 +1,41 @@
+{
+  "kaynak_bayt": 10491,
+  "agirlik_bayt": 27882,
+  "durum_bayt": 58031,
+  "toplam_bayt": 96404,
+  "parametre": 3129,
+  "n": 200,
+  "isinma": 25,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "C111": {
+    "temiz_1": {
+      "p50_us": 341.5935,
+      "p95_us": 1246.4154999999998,
+      "sicak_tepe": 212368,
+      "soguk_tepe": 1288376,
+      "yukle_tepe": 1416144
+    },
+    "temiz_2": {
+      "p50_us": 328.0775,
+      "p95_us": 390.32824999999997,
+      "sicak_tepe": 212368,
+      "soguk_tepe": 1288072,
+      "yukle_tepe": 1417248
+    },
+    "yeni_kapali": {
+      "p50_us": 442.526,
+      "p95_us": 707.2109999999999,
+      "sicak_tepe": 212368,
+      "soguk_tepe": 1287944,
+      "yukle_tepe": 1411520
+    },
+    "yeni_acik": {
+      "p50_us": 326.165,
+      "p95_us": 371.35705,
+      "sicak_tepe": 212368,
+      "soguk_tepe": 1287944,
+      "yukle_tepe": 1415440
+    }
+  }
+}

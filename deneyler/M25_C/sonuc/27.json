@@ -1,0 +1,114 @@
+{
+  "model": "M24-C",
+  "sinav": "D",
+  "resmi_karara_dahil": false,
+  "bedel": 0.08,
+  "birim": "Yüzde ve net puan. Sayım çiftleri pay ve paydadır.",
+  "seed": {
+    "111": {
+      "d_tam": 0.0,
+      "d_gerekli": 100.0,
+      "d_gereksiz": 100.0,
+      "d_ilk": 76.3427734375,
+      "d_son": 100.0,
+      "d_okuma": 100.0,
+      "d_net": 92.0,
+      "sayim": {
+        "d_tam": [
+          0,
+          512
+        ],
+        "d_gerekli": [
+          2048,
+          2048
+        ],
+        "d_gereksiz": [
+          2048,
+          2048
+        ],
+        "d_ilk": [
+          3127,
+          4096
+        ],
+        "d_son": [
+          4096,
+          4096
+        ],
+        "d_okuma": [
+          4096,
+          4096
+        ]
+      }
+    },
+    "222": {
+      "d_tam": 0.0,
+      "d_gerekli": 100.0,
+      "d_gereksiz": 100.0,
+      "d_ilk": 75.9033203125,
+      "d_son": 100.0,
+      "d_okuma": 100.0,
+      "d_net": 92.0,
+      "sayim": {
+        "d_tam": [
+          0,
+          512
+        ],
+        "d_gerekli": [
+          2048,
+          2048
+        ],
+        "d_gereksiz": [
+          2048,
+          2048
+        ],
+        "d_ilk": [
+          3109,
+          4096
+        ],
+        "d_son": [
+          4096,
+          4096
+        ],
+        "d_okuma": [
+          4096,
+          4096
+        ]
+      }
+    },
+    "333": {
+      "d_tam": 0.0,
+      "d_gerekli": 100.0,
+      "d_gereksiz": 100.0,
+      "d_ilk": 76.0986328125,
+      "d_son": 100.0,
+      "d_okuma": 100.0,
+      "d_net": 92.0,
+      "sayim": {
+        "d_tam": [
+          0,
+          512
+        ],
+        "d_gerekli": [
+          2048,
+          2048
+        ],
+        "d_gereksiz": [
+          2048,
+          2048
+        ],
+        "d_ilk": [
+          3117,
+          4096
+        ],
+        "d_son": [
+          4096,
+          4096
+        ],
+        "d_okuma": [
+          4096,
+          4096
+        ]
+      }
+    }
+  }
+}

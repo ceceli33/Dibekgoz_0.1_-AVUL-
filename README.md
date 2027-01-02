@@ -2,7 +2,15 @@
 
 **Deneyimden öğrenen küçük bir ağ, ne zaman hafızasına bakacağını ve ne zaman daha çok hesap yapacağını öğrenebilir mi?**
 
-Mustafa Akbaş · Son kabul AVUL 0.2 · T serisi T170 · M serisi M16-C · 1 Ocak 2027
+Mustafa Akbaş · T serisi T170 · T serisinde son kabul AVUL 0.2 · M serisi M25-C · 2 Ocak 2027
+
+## M25-C · Bütünü hatırlamak ve ne zaman duracağını öğrenmek
+
+[**Deney ve çalıştırma kılavuzu**](deneyler/M25_C/) · [CPU paketini indir](deneyler/AVUL_M25_C_CPU.zip?raw=true) · [Yöntem](deneyler/M25_C/YONTEM.md) · [Atıf ve sürüm kaydı](deneyler/M25_C/KAYIT.md)
+
+Aynı sahnede soruyu değiştirince ağ yeniden bakma kararını değiştirebiliyor mu? Bağlarca 9 ile çalışan tek ağ, önceki sınavda M24-C ile aynı 4.096 doğru cevaba 4.096 yerine 2.048 ek ölçümle ulaştı. Bu sonuç üç ayrı eğitimde de tekrarlandı. Motorun kaynakları, ağırlıkları ve kayıtlı belleği toplam 96.404 bayt. Geçici bellek ilk çağrıda 1 MB’ı aştı.
+
+**M25-C’nin sentetik sınavında 12/12 KABUL.** Kırmızı takımın ayrı sınavında tanıdık bir ipucu başka bir geçerli ipucuyla değiştirildi. Ağ 512 denemenin tamamında ek ölçüm istemeden yanlış cevap verdi. [Başarısızlık kaydı](deneyler/M25_C/sonuc/25.json) ve [sayım kodu](deneyler/M25_C/sayim.py) pakette yer alıyor. T serisinin önceki kabulü korunuyor.
 
 ## M16-C · Dört gruplu bellek ne sıklıkla yenilenmeli?
 

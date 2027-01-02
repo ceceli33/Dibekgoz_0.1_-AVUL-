@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.npz
+*.bin
+*.log
+*.jsonl
+/deneme/
+/tam/
+/kontrol/
+/kod/egitim/
+/kod/sonuc/
+/kod/uzman/*.json

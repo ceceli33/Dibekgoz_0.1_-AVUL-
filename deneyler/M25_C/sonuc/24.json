@@ -1,0 +1,179 @@
+{
+  "n": 512,
+  "kok": 25012702,
+  "k": "İlk k çift T0, kalan 4−k çift T1. İlk sekiz olay ve sorgu sabit.",
+  "sira": "Her çiftte gözlem ile doğrulamanın yeri değiştirilir.",
+  "sonuclar": {
+    "111": [
+      {
+        "k": 0,
+        "T0": 0,
+        "T1": 512,
+        "diger": 0,
+        "kutle_T0": 0.010004647137761983,
+        "kutle_T1": 0.9899731605936889,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 1,
+        "T0": 1,
+        "T1": 511,
+        "diger": 0,
+        "kutle_T0": 0.03350901582043641,
+        "kutle_T1": 0.9658339257844719,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 2,
+        "T0": 275,
+        "T1": 237,
+        "diger": 0,
+        "kutle_T0": 0.5134478009400155,
+        "kutle_T1": 0.48293252489685945,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0,
+        "ek": {
+          "daha_dusuk_ortalama_kare_sapmali_kaynak_T0": 279,
+          "o_kaynagi_destekleyen_olay_secildi": 370,
+          "gorunen_sorguya_daha_yakin_olay_secildi": 210
+        }
+      },
+      {
+        "k": 3,
+        "T0": 511,
+        "T1": 1,
+        "diger": 0,
+        "kutle_T0": 0.969823457271536,
+        "kutle_T1": 0.029579823269146717,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 4,
+        "T0": 512,
+        "T1": 0,
+        "diger": 0,
+        "kutle_T0": 0.9898917576992659,
+        "kutle_T1": 0.010085687837102817,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      }
+    ],
+    "222": [
+      {
+        "k": 0,
+        "T0": 0,
+        "T1": 512,
+        "diger": 0,
+        "kutle_T0": 0.010370045571351344,
+        "kutle_T1": 0.9895966352541992,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 1,
+        "T0": 0,
+        "T1": 512,
+        "diger": 0,
+        "kutle_T0": 0.03302634388347336,
+        "kutle_T1": 0.9663167788613138,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 2,
+        "T0": 261,
+        "T1": 251,
+        "diger": 0,
+        "kutle_T0": 0.5108199691954795,
+        "kutle_T1": 0.4860567719533259,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0,
+        "ek": {
+          "daha_dusuk_ortalama_kare_sapmali_kaynak_T0": 279,
+          "o_kaynagi_destekleyen_olay_secildi": 376,
+          "gorunen_sorguya_daha_yakin_olay_secildi": 196
+        }
+      },
+      {
+        "k": 3,
+        "T0": 512,
+        "T1": 0,
+        "diger": 0,
+        "kutle_T0": 0.969486930666529,
+        "kutle_T1": 0.029874121087021602,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 4,
+        "T0": 512,
+        "T1": 0,
+        "diger": 0,
+        "kutle_T0": 0.989375125026606,
+        "kutle_T1": 0.010591113136194196,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      }
+    ],
+    "333": [
+      {
+        "k": 0,
+        "T0": 0,
+        "T1": 512,
+        "diger": 0,
+        "kutle_T0": 0.018491800086901048,
+        "kutle_T1": 0.9815064779146468,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 1,
+        "T0": 0,
+        "T1": 512,
+        "diger": 0,
+        "kutle_T0": 0.03995248665524136,
+        "kutle_T1": 0.9599227591481712,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 2,
+        "T0": 258,
+        "T1": 254,
+        "diger": 0,
+        "kutle_T0": 0.5092004989920209,
+        "kutle_T1": 0.4898170932863585,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0,
+        "ek": {
+          "daha_dusuk_ortalama_kare_sapmali_kaynak_T0": 279,
+          "o_kaynagi_destekleyen_olay_secildi": 377,
+          "gorunen_sorguya_daha_yakin_olay_secildi": 179
+        }
+      },
+      {
+        "k": 3,
+        "T0": 512,
+        "T1": 0,
+        "diger": 0,
+        "kutle_T0": 0.9626979001819811,
+        "kutle_T1": 0.037182174544583904,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      },
+      {
+        "k": 4,
+        "T0": 512,
+        "T1": 0,
+        "diger": 0,
+        "kutle_T0": 0.981845902578886,
+        "kutle_T1": 0.018152336891931665,
+        "sira_secim_farki": 0,
+        "sira_en_buyuk_kutle_farki": 0.0
+      }
+    ]
+  }
+}

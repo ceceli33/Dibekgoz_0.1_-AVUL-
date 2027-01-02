@@ -1,0 +1,77 @@
+{
+  "resmi_karara_dahil": false,
+  "dunya": 512,
+  "bedel": 0.08,
+  "aciklama": "İkame ve temiz eş aynı görünür girdiye, ters hedefe sahip. Yanlış durma paydası tüm dünyalar.",
+  "seed": {
+    "111": {
+      "temiz": {
+        "dur": 512,
+        "son_dogru": 512,
+        "yanlis_dur": 0,
+        "yanlis_dur_yuzde": 0.0
+      },
+      "ikame": {
+        "dur": 512,
+        "son_dogru": 0,
+        "yanlis_dur": 512,
+        "yanlis_dur_yuzde": 100.0
+      },
+      "temiz_es": {
+        "dur": 512,
+        "son_dogru": 512,
+        "yanlis_dur": 0,
+        "yanlis_dur_yuzde": 0.0
+      },
+      "ayni_ilk_karar": 512,
+      "ikame_ve_temiz_es_ikisi_dogru": 0,
+      "yanlis_dur_fark_puan": 100.0
+    },
+    "222": {
+      "temiz": {
+        "dur": 512,
+        "son_dogru": 512,
+        "yanlis_dur": 0,
+        "yanlis_dur_yuzde": 0.0
+      },
+      "ikame": {
+        "dur": 512,
+        "son_dogru": 0,
+        "yanlis_dur": 512,
+        "yanlis_dur_yuzde": 100.0
+      },
+      "temiz_es": {
+        "dur": 512,
+        "son_dogru": 512,
+        "yanlis_dur": 0,
+        "yanlis_dur_yuzde": 0.0
+      },
+      "ayni_ilk_karar": 512,
+      "ikame_ve_temiz_es_ikisi_dogru": 0,
+      "yanlis_dur_fark_puan": 100.0
+    },
+    "333": {
+      "temiz": {
+        "dur": 512,
+        "son_dogru": 512,
+        "yanlis_dur": 0,
+        "yanlis_dur_yuzde": 0.0
+      },
+      "ikame": {
+        "dur": 512,
+        "son_dogru": 0,
+        "yanlis_dur": 512,
+        "yanlis_dur_yuzde": 100.0
+      },
+      "temiz_es": {
+        "dur": 512,
+        "son_dogru": 512,
+        "yanlis_dur": 0,
+        "yanlis_dur_yuzde": 0.0
+      },
+      "ayni_ilk_karar": 512,
+      "ikame_ve_temiz_es_ikisi_dogru": 0,
+      "yanlis_dur_fark_puan": 100.0
+    }
+  }
+}

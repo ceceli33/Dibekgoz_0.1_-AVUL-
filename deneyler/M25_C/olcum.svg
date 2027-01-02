@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 325" width="800" height="325" role="img" aria-labelledby="heading alt">
+<title id="heading">Aynı doğruluk için kaç ek ölçüm gerekti?</title>
+<desc id="alt">M24-C dört bin doksan altı, M25-C iki bin kırk sekiz ölçüm aldı. Her ikisi de dört bin doksan altı doğru yanıt verdi. Sahte ipucu sınavında M25-C beş yüz on iki kez yanlış durdu.</desc>
+<rect width="800" height="325" fill="#f6f8fa" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172c3c">
+<text x="30" y="40" font-weight="bold" font-size="23">Aynı doğruluk için kaç ek ölçüm gerekti?</text>
+<text x="30" y="69" font-size="17">D sınavı · İki modelde de 4.096 sorunun tamamı doğru</text>
+<rect x="130" y="102" width="280" height="35" fill="#087567"/>
+<rect x="410" y="102" width="280" height="35" fill="#ad5c0a"/>
+<rect x="130" y="153" width="280" height="35" fill="#087567"/>
+<g font-weight="bold" font-size="18">
+<text x="30" y="126">M24-C</text><text x="705" y="126">4.096</text>
+<text x="30" y="177">M25-C</text><text x="425" y="177">2.048</text></g>
+<g fill="#fff" font-size="16" text-anchor="middle">
+<text x="270" y="125">2.048 gerekli</text><text x="550" y="125">2.048 gereksiz</text>
+<text x="270" y="176">2.048 gerekli</text></g>
+<path d="M30 214H770" stroke="#c5d3de"/>
+<text x="30" y="250" font-size="19" font-weight="bold" fill="#952f21">Ayrı sınav · Tanıdık ama yanlış ipucu</text>
+<text x="30" y="281" font-size="17">M25-C, 512 örneğin tamamında ek ölçüm istemeden yanıldı.</text>
+<text x="30" y="306" font-size="15" fill="#445767">Üç ayrı eğitim de aynı sonucu verdi.</text>
+</g></svg>
