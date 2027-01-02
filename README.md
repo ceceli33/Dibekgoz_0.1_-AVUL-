@@ -8,9 +8,13 @@ Mustafa Akbaş · T serisi T170 · T serisinde son kabul AVUL 0.2 · M serisi M2
 
 [**Deney ve çalıştırma kılavuzu**](deneyler/M28_C/) · [CPU paketini indir](deneyler/AVUL_M28_C_CPU.zip?raw=true) · [Yöntem](deneyler/M28_C/YONTEM.md) · [Kayıt ve atıf](deneyler/M28_C/KAYIT.md)
 
+**Bağlarca 9 ile bağlantı** · [BAG-0012 araştırması](https://github.com/ceceli33/Ba-larca/tree/bag-0012-r01/kayitlar/0001-0100/BAG-0012) · [Vektör ve bellek](https://github.com/ceceli33/Ba-larca/blob/bag-0012-r01/kayitlar/0001-0100/BAG-0012/BELLEK.md) · [Motorun denklemleri](https://github.com/ceceli33/Ba-larca/blob/bag-0012-r01/kayitlar/0001-0100/BAG-0012/MOTOR.md) · [Ek karşılaştırmalar](https://github.com/ceceli33/Ba-larca/blob/bag-0012-r01/kayitlar/0001-0100/BAG-0012/DENEY.md)
+
 Bir çizimin iki değerli parçası değiştiğinde ağ kalan dört parçayı onların çevresinde yeniden kurabilir mi? Bağlarca 9 ile çalışan tek ağ, eğitimde görmediği altı hareketli nokta içeren 512 çizimde iki parçayı korudu ve dördünü doğru konuma taşıdı. Üç ayrı eğitim de bu sonucu verdi. Motorun kaynakları, tek ağırlık dosyası ve dolu kalıcı belleği toplam 74.630 bayt.
 
-**M28-C için önceden belirlenen 12 koşul geçti.** [Ek ölçek sınavında](deneyler/M28_C/sonuc/25.json) hareketler yarıya indiğinde üç eğitimde de 128 çizimin hiçbiri tam doğru çıkmadı. [Hata incelemesi](deneyler/M28_C/sonuc/29.json) 380 zayıf hareketin tümünün sabit sanıldığını gösterdi. Görev sentetiktir. T serisinin önceki kabulü korunuyor.
+**M28-C için önceden belirlenen 12 koşul geçti.** [Ek ölçek sınavında](deneyler/M28_C/sonuc/25.json) hareketler ve ipuçları birlikte yarıya indiğinde üç eğitimde de 128 çizimin hiçbiri tam doğru çıkmadı. [Hata incelemesi](deneyler/M28_C/sonuc/29.json) üç ipucunun ikiye bir ayrıldığı 380 hareketin tamamının sabit sanıldığını gösterdi. Görev sentetiktir. T serisinin önceki kabulü korunuyor.
+
+BAG-0012’de eklenen ayrı kontrol, üreticinin yön kuralını kullanarak yarım ölçekte 128/128 çizimi tamamladı. Bu kontrol ağın kararlarına katılmadı. Bellekten okunan sekiz olayın sırası ağ girişinde ters çevrilince eylemler değişmedi. Yalnız geçmiş sonuçlarının hareketlerle eşleşmesi ters çevrilince her dünyada altı eylem değişti. Araştırma devam ediyor.
 
 ## M25-C · Bütünü hatırlamak ve ne zaman duracağını öğrenmek
 
